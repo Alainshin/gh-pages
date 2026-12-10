@@ -152,6 +152,10 @@
   }
   .tag-chip .x { cursor: pointer; opacity: .5; font-weight: 700; padding: 0 2px; }
   .tag-chip .x:hover { opacity: 1; }
+  .dead-tag {
+    display: inline-block; margin-left: 6px; font-size: 10px; font-weight: 600;
+    color: #fff; background: #9ca3af; padding: 1px 6px; border-radius: 5px; vertical-align: 2px;
+  }
   .tag-editor { margin-top: 10px; }
   .tag-editor input {
     padding: 7px 12px; border: 1px solid var(--border); border-radius: 8px;
@@ -376,11 +380,12 @@
     var icon = a.icon ? '<img class="icon" src="' + esc(a.icon) + '" loading="lazy" alt="">'
       : '<div class="icon"></div>';
     var officialTag = a.is_official ? '<span class="official-tag">官方</span>' : '';
+    var deadTag = a.link_dead ? '<span class="dead-tag">链接失效</span>' : '';
     var regions = (a.regions || []).slice(0, 3).join(' / ') + ((a.regions || []).length > 3 ? '…' : '');
     var tags = (a.tags || []).slice(0, 3).map(function (t) { return '<span class="tag-chip">' + esc(t) + '</span>'; }).join('');
     return '<div class="app-card" data-idx="' + a._idx + '">' +
       '<div class="top">' + icon +
-        '<div class="info"><div class="name">' + esc(a.name) + officialTag + '</div>' +
+        '<div class="info"><div class="name">' + esc(a.name) + officialTag + deadTag + '</div>' +
         '<div class="dev">' + esc(a.developer || '') + '</div></div></div>' +
       '<div class="meta"><span class="platform-badge ' + pClass + '">' + esc(a.platform) + '</span>' +
         '<span>' + (a.release_date ? esc(a.release_date) : '—') + '</span></div>' +
