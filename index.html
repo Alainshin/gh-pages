@@ -232,6 +232,7 @@
 
 <!-- 一级页 -->
 <div id="listPage" class="page">
+  <div id="adminBar" style="display:none;align-items:center;gap:12px;background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:10px 16px;margin-bottom:14px;font-size:13px;"></div>
   <div class="toolbar">
     <div class="search">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2"/></svg>
@@ -281,7 +282,6 @@
   var isAdmin = false;
   var isLocal = false;
   var currentApp = null;
-
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
     return { '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c];
   }); }
@@ -563,6 +563,29 @@
     if (tok) { localStorage.setItem('ip_admin_token', tok.trim()); return tok.trim(); }
     return '';
   }
+  function checkAdmin() {
+    return fetch('/api/auth', { headers: { 'X-Admin-Token': adminToken() } })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        isLocal = true;
+        isAdmin = j.ok === true;
+        renderAdminBar();
+        return isAdmin;
+      })
+      .catch(function () { isLocal = false; isAdmin = false; renderAdminBar(); return false; });
+  }
+  function renderAdminBar() {
+    var bar = document.getElementById('adminBar');
+    if (!bar) return;
+    if (!isLocal) { bar.style.display = 'none'; return; }
+    bar.style.display = 'flex';
+    if (isAdmin) {
+      bar.innerHTML = '<span style="color:#16a34a;font-weight:600;">✓ 已登录管理权限（可编辑标签 / 移除应用）</span>';
+    } else {
+      bar.innerHTML = '<span style="color:#b45309;">当前为本地管理页，尚未验证管理员身份</span>' +
+        '<button class="btn" id="adminLoginBtn" style="padding:5px 14px;font-size:13px;background:#0a84ff;color:#fff;">输入 Token 登录</button>';
+    }
+  }
 
   function saveTags(a, tags) {
     var tok = adminToken();
@@ -582,6 +605,11 @@
   }
 
   document.addEventListener('click', function (e) {
+    if (e.target && e.target.id === 'adminLoginBtn') {
+      var tok = promptToken();
+      if (tok) { checkAdmin().then(function (ok) { if (ok && currentApp) renderDetail(currentApp); }); }
+      return;
+    }
     if (e.target && e.target.id === 'tagAddBtn') {
       if (!currentApp) return;
       var inp = document.getElementById('tagInput');
@@ -645,14 +673,8 @@
     var m = location.hash.match(/^#app=(\d+)$/);
     if (m) { showDetail(parseInt(m[1], 10)); }
 
-    // 检测是否运行在本地管理服务（有 /api 则支持标签编辑）
-    fetch('/api/auth', { headers: { 'X-Admin-Token': adminToken() } })
-      .then(function (r) { return r.json(); })
-      .then(function (j) {
-        isLocal = true;
-        isAdmin = j.ok === true;
-      })
-      .catch(function () { isLocal = false; isAdmin = false; });
+    // 检测是否运行在本地管理服务
+    checkAdmin();
   }
   init();
 })();
