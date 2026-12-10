@@ -135,6 +135,31 @@
   .rating .stars { color: #f59e0b; letter-spacing: 1px; font-size: 12px; }
   .rating .num { font-size: 12px; }
   .price-tag { font-weight: 600; color: var(--text); }
+  .official-tag {
+    display: inline-block; margin-left: 6px; font-size: 10px; font-weight: 600;
+    color: #fff; background: #f59e0b; padding: 1px 6px; border-radius: 5px; vertical-align: 2px;
+  }
+  .app-card .regions {
+    font-size: 11px; color: var(--muted);
+    border-top: 1px solid #f1f2f4; padding-top: 6px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .tag-chip {
+    display: inline-flex; align-items: center; gap: 4px;
+    font-size: 12px; font-weight: 500; color: #0a2540;
+    background: #e8f0fe; border: 1px solid #c7ddfc;
+    padding: 3px 9px; border-radius: 999px; margin: 0 4px 4px 0;
+  }
+  .tag-chip .x { cursor: pointer; opacity: .5; font-weight: 700; padding: 0 2px; }
+  .tag-chip .x:hover { opacity: 1; }
+  .tag-editor { margin-top: 10px; }
+  .tag-editor input {
+    padding: 7px 12px; border: 1px solid var(--border); border-radius: 8px;
+    font-size: 13px; width: 200px; outline: none;
+  }
+  .tag-editor input:focus { border-color: var(--accent); }
+  .tag-edit-btn { font-size: 12px; color: var(--accent); cursor: pointer; margin-left: 8px; font-weight: 600; }
+  .tag-edit-btn:hover { text-decoration: underline; }
 
   .empty { text-align: center; padding: 60px 20px; color: var(--muted); font-size: 14px; }
 
@@ -221,6 +246,8 @@
       <div class="chip" data-p="App Store">App Store</div>
       <div class="chip gp" data-p="Google Play">Google Play</div>
     </div>
+    <span style="font-size:13px;color:var(--muted);font-weight:600;margin-left:6px;">地区</span>
+    <div class="chip-group" id="regionFilter"></div>
     <span style="font-size:13px;color:var(--muted);font-weight:600;margin-left:6px;">排序</span>
     <div class="chip-group" id="sortFilter">
       <div class="chip active" data-s="new">上架新→旧</div>
@@ -228,6 +255,12 @@
       <div class="chip" data-s="rating">评分</div>
       <div class="chip" data-s="count">评价数</div>
     </div>
+  </div>
+  <div class="toolbar" style="margin-bottom: 18px;">
+    <label style="display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);font-weight:600;cursor:pointer;">
+      <input type="checkbox" id="showOfficial" style="width:16px;height:16px;cursor:pointer;">
+      显示官方应用（Bandai 等正版开发商）
+    </label>
   </div>
   <div id="listContainer"></div>
 </div>
@@ -244,7 +277,10 @@
 <script>
 (function () {
   var APPS = window.APPS || [];
-  var state = { ip: 'all', platform: 'all', sort: 'new', q: '' };
+  var state = { ip: 'all', platform: 'all', region: 'all', sort: 'new', q: '', showOfficial: false };
+  var isAdmin = false;
+  var isLocal = false;
+  var currentApp = null;
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
     return { '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c];
@@ -272,11 +308,23 @@
     return out;
   }
 
+  function uniqueRegions() {
+    var seen = {}, out = [];
+    APPS.forEach(function (a) {
+      (a.regions || []).forEach(function (r) {
+        if (!seen[r]) { seen[r] = 1; out.push(r); }
+      });
+    });
+    return out;
+  }
+
   function filtered() {
     var q = state.q.trim().toLowerCase();
     return APPS.filter(function (a) {
+      if (!state.showOfficial && a.is_official) return false;
       if (state.ip !== 'all' && a.ip !== state.ip) return false;
       if (state.platform !== 'all' && a.platform !== state.platform) return false;
+      if (state.region !== 'all' && (a.regions || []).indexOf(state.region) === -1) return false;
       if (q) {
         var hay = (a.name + ' ' + a.developer + ' ' + a.ip_zh).toLowerCase();
         if (hay.indexOf(q) === -1) return false;
@@ -314,26 +362,41 @@
     el.innerHTML = html;
   }
 
+  function renderRegionFilter() {
+    var el = document.getElementById('regionFilter');
+    var html = '<div class="chip' + (state.region === 'all' ? ' active' : '') + '" data-r="all">全部地区</div>';
+    uniqueRegions().forEach(function (r) {
+      html += '<div class="chip' + (state.region === r ? ' active' : '') + '" data-r="' + esc(r) + '">' + esc(r) + '</div>';
+    });
+    el.innerHTML = html;
+  }
+
   function appCard(a) {
     var pClass = a.platform === 'App Store' ? 'ios' : 'gp';
     var icon = a.icon ? '<img class="icon" src="' + esc(a.icon) + '" loading="lazy" alt="">'
       : '<div class="icon"></div>';
+    var officialTag = a.is_official ? '<span class="official-tag">官方</span>' : '';
+    var regions = (a.regions || []).slice(0, 3).join(' / ') + ((a.regions || []).length > 3 ? '…' : '');
+    var tags = (a.tags || []).slice(0, 3).map(function (t) { return '<span class="tag-chip">' + esc(t) + '</span>'; }).join('');
     return '<div class="app-card" data-idx="' + a._idx + '">' +
       '<div class="top">' + icon +
-        '<div class="info"><div class="name">' + esc(a.name) + '</div>' +
+        '<div class="info"><div class="name">' + esc(a.name) + officialTag + '</div>' +
         '<div class="dev">' + esc(a.developer || '') + '</div></div></div>' +
       '<div class="meta"><span class="platform-badge ' + pClass + '">' + esc(a.platform) + '</span>' +
         '<span>' + (a.release_date ? esc(a.release_date) : '—') + '</span></div>' +
       '<div class="meta"><span class="rating"><span class="stars">' + stars(a.rating) + '</span>' +
         '<span class="num">' + (a.rating !== '' && a.rating != null ? Number(a.rating).toFixed(2) : '—') + '</span></span>' +
         '<span class="price-tag">' + esc(a.price || 'Free') + '</span></div>' +
+      (tags ? '<div class="tags">' + tags + '</div>' : '') +
+      '<div class="regions">' + esc(regions) + '</div>' +
       '</div>';
   }
 
   function renderList() {
     var list = sortList(filtered());
     var c = document.getElementById('listContainer');
-    document.getElementById('statPill').textContent = '共 ' + list.length + ' 款应用 · ' + uniqueIPs().length + ' 个 IP';
+    var total = APPS.length;
+    document.getElementById('statPill').textContent = '共 ' + list.length + ' / ' + total + ' 款应用 · ' + uniqueIPs().length + ' 个 IP';
 
     if (!list.length) { c.innerHTML = '<div class="empty">无匹配结果</div>'; return; }
 
@@ -378,9 +441,10 @@
     var rows = [
       ['平台', a.platform],
       ['IP', a.ip_zh + '（' + a.ip + '）'],
-      ['商店地区', a.regions || '—'],
+      ['商店地区', (a.regions || []).join(', ') || '—'],
       ['上架时间', a.release_date || '待补'],
       ['开发商', a.developer || '—'],
+      ['官方应用', a.is_official ? '是（正版授权开发商）' : '否（伪 IP 衍生应用）'],
       ['评分', (a.rating !== '' && a.rating != null ? Number(a.rating).toFixed(2) : '—') + ' / 5'],
       ['评价数', a.rating_count != null && a.rating_count !== '' ? String(a.rating_count) : '—'],
       ['价格', a.price || 'Free'],
@@ -392,6 +456,22 @@
 
     var btn = a.url
       ? '<a class="btn primary ' + pClass + '" href="' + esc(a.url) + '" target="_blank" rel="noopener">在商店中查看 ↗</a>'
+      : '';
+
+    var tagsHtml = '';
+    var editable = isAdmin && isLocal;
+    if (a.tags && a.tags.length) {
+      tagsHtml = '<div class="section-title">标签</div><div id="tagsBox">' +
+        a.tags.map(function (t, i) {
+          return '<span class="tag-chip">' + esc(t) + (editable ? '<span class="x" data-i="' + i + '">×</span>' : '') + '</span>';
+        }).join('') +
+        '</div>';
+    } else {
+      tagsHtml = '<div class="section-title">标签</div><div id="tagsBox"><span style="color:var(--muted);font-size:13px;">暂无标签</span></div>';
+    }
+    var editHtml = editable
+      ? '<div class="tag-editor"><input id="tagInput" type="text" placeholder="输入标签，如：研发方 XXX / 换皮 / 疑似马甲…">' +
+        '<button class="btn ghost" id="tagAddBtn" style="padding:7px 14px;">添加</button></div>'
       : '';
 
     document.getElementById('detailContainer').innerHTML =
@@ -408,6 +488,7 @@
             '<span class="platform-badge ' + pClass + '" style="font-size:13px;padding:6px 14px;align-self:center;">' + esc(a.platform) + '</span></div>' +
         '</div></div></div>' +
       shotsHtml +
+      tagsHtml + editHtml +
       '<div class="section-title">应用信息</div>' +
       '<table class="info-table">' + infoRows + '</table>';
   }
@@ -415,6 +496,7 @@
   function showDetail(idx) {
     var a = APPS[idx];
     if (!a) return;
+    currentApp = a;
     document.getElementById('listPage').style.display = 'none';
     document.getElementById('detailPage').style.display = 'block';
     renderDetail(a);
@@ -452,9 +534,67 @@
     document.querySelectorAll('#sortFilter .chip').forEach(function (x) { x.classList.toggle('active', x === c); });
     renderList();
   });
+  document.getElementById('regionFilter').addEventListener('click', function (e) {
+    var c = e.target.closest('.chip'); if (!c) return;
+    state.region = c.getAttribute('data-r');
+    document.querySelectorAll('#regionFilter .chip').forEach(function (x) { x.classList.toggle('active', x === c); });
+    renderList();
+  });
+  document.getElementById('showOfficial').addEventListener('change', function (e) {
+    state.showOfficial = e.target.checked;
+    renderList();
+  });
   var t;
   document.getElementById('searchInput').addEventListener('input', function (e) {
     clearTimeout(t); t = setTimeout(function () { state.q = e.target.value; renderList(); }, 150);
+  });
+
+  function adminToken() {
+    return localStorage.getItem('ip_admin_token') || '';
+  }
+  function promptToken() {
+    var tok = prompt('请输入管理 Token（见 admin_token.txt）：');
+    if (tok) { localStorage.setItem('ip_admin_token', tok.trim()); return tok.trim(); }
+    return '';
+  }
+
+  function saveTags(a, tags) {
+    var tok = adminToken();
+    if (!tok) tok = promptToken();
+    if (!tok) { alert('未提供 Token，无法保存'); return; }
+    fetch('/api/tags', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-Admin-Token': tok },
+      body: JSON.stringify({ platform: a.platform, id: a.id, tags: tags })
+    }).then(function (r) {
+      if (r.status === 401) { alert('Token 错误'); return; }
+      if (!r.ok) { r.json().then(function (j) { alert('保存失败：' + (j.detail || r.status)); }); return; }
+      a.tags = tags;
+      renderDetail(a);
+      renderList();
+    }).catch(function (e) { alert('保存失败（网络错误）'); });
+  }
+
+  document.addEventListener('click', function (e) {
+    if (e.target && e.target.id === 'tagAddBtn') {
+      if (!currentApp) return;
+      var inp = document.getElementById('tagInput');
+      var v = (inp.value || '').trim();
+      if (!v) return;
+      var tags = (currentApp.tags || []).slice();
+      tags.push(v);
+      saveTags(currentApp, tags);
+      return;
+    }
+    var x = e.target.closest('.tag-chip .x');
+    if (x) {
+      if (!currentApp) return;
+      var idx = parseInt(x.getAttribute('data-i'), 10);
+      var tags = (currentApp.tags || []).slice();
+      tags.splice(idx, 1);
+      saveTags(currentApp, tags);
+      return;
+    }
   });
 
   window.addEventListener('popstate', function (e) {
@@ -469,9 +609,19 @@
 
   function init() {
     renderIPFilter();
+    renderRegionFilter();
     renderList();
     var m = location.hash.match(/^#app=(\d+)$/);
     if (m) { showDetail(parseInt(m[1], 10)); }
+
+    // 检测是否运行在本地管理服务（有 /api 则支持标签编辑）
+    fetch('/api/auth', { headers: { 'X-Admin-Token': adminToken() } })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        isLocal = true;
+        isAdmin = j.ok === true;
+      })
+      .catch(function () { isLocal = false; isAdmin = false; });
   }
   init();
 })();
