@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IP 竞品监控</title>
+<style>
+  :root {
+    --bg: #f5f6f8;
+    --card: #ffffff;
+    --border: #e5e7eb;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --accent: #0a84ff;
+    --green: #34c759;
+    --ios: #007aff;
+    --gp: #00c853;
+    --radius: 14px;
+    --shadow: 0 1px 3px rgba(0,0,0,.06), 0 6px 20px rgba(0,0,0,.04);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+
+  /* ---------- 顶部栏 ---------- */
+  .topbar {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(255,255,255,.85); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar-inner {
+    max-width: 1080px; margin: 0 auto; padding: 14px 20px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand .logo {
+    width: 34px; height: 34px; border-radius: 9px;
+    background: linear-gradient(135deg, #0a84ff, #34c759);
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-weight: 700; font-size: 16px;
+  }
+  .brand h1 { font-size: 18px; font-weight: 700; }
+  .brand .sub { font-size: 12px; color: var(--muted); }
+  .stat-pill {
+    font-size: 13px; color: var(--muted);
+    background: #fff; border: 1px solid var(--border);
+    padding: 5px 12px; border-radius: 999px;
+  }
+  .stat-pill b { color: var(--text); }
+
+  /* ---------- 一级页 ---------- */
+  .page { max-width: 1080px; margin: 0 auto; padding: 20px; }
+  .toolbar {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+    margin-bottom: 18px;
+  }
+  .search {
+    flex: 1; min-width: 200px; position: relative;
+  }
+  .search input {
+    width: 100%; padding: 10px 14px 10px 36px;
+    border: 1px solid var(--border); border-radius: 12px;
+    font-size: 14px; background: var(--card); outline: none;
+  }
+  .search input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(10,132,255,.12); }
+  .search svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); opacity: .45; }
+  .chip-group { display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip {
+    padding: 7px 14px; border-radius: 999px; font-size: 13px; cursor: pointer;
+    border: 1px solid var(--border); background: var(--card); color: var(--muted);
+    user-select: none; transition: all .15s; white-space: nowrap;
+  }
+  .chip:hover { border-color: #cbd5e1; }
+  .chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .chip.gp.active { background: var(--gp); border-color: var(--gp); }
+
+  /* IP 分组块 */
+  .ip-block { margin-bottom: 26px; }
+  .ip-header {
+    display: flex; align-items: center; gap: 10px; margin-bottom: 12px;
+    padding-bottom: 8px; border-bottom: 1px solid var(--border);
+  }
+  .ip-header h2 { font-size: 17px; font-weight: 700; }
+  .ip-header .tag {
+    font-size: 11px; color: var(--muted); background: #eef1f5;
+    padding: 2px 8px; border-radius: 6px;
+  }
+  .platform-col { margin-bottom: 14px; }
+  .platform-title {
+    font-size: 13px; font-weight: 600; color: var(--muted);
+    margin-bottom: 8px; display: flex; align-items: center; gap: 8px;
+  }
+  .platform-title .dot { width: 8px; height: 8px; border-radius: 50%; }
+  .platform-title .dot.ios { background: var(--ios); }
+  .platform-title .dot.gp { background: var(--gp); }
+
+  .app-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px;
+  }
+  .app-card {
+    background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 14px; cursor: pointer; transition: all .18s; display: flex; flex-direction: column; gap: 10px;
+    box-shadow: var(--shadow);
+  }
+  .app-card:hover { transform: translateY(-3px); box-shadow: 0 8px 26px rgba(0,0,0,.09); border-color: #d1d8e0; }
+  .app-card .top { display: flex; gap: 12px; align-items: flex-start; }
+  .app-card .icon {
+    width: 56px; height: 56px; border-radius: 12px; object-fit: cover; flex-shrink: 0;
+    background: #eef1f5; box-shadow: 0 2px 6px rgba(0,0,0,.08);
+  }
+  .app-card .info { flex: 1; min-width: 0; }
+  .app-card .name {
+    font-size: 14px; font-weight: 600; line-height: 1.3;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .app-card .dev {
+    font-size: 12px; color: var(--muted); margin-top: 3px;
+    display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .app-card .meta {
+    display: flex; align-items: center; justify-content: space-between;
+    font-size: 12px; color: var(--muted);
+  }
+  .platform-badge {
+    font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 6px; color: #fff;
+  }
+  .platform-badge.ios { background: var(--ios); }
+  .platform-badge.gp { background: var(--gp); }
+  .rating { display: flex; align-items: center; gap: 4px; font-weight: 600; color: #f59e0b; }
+  .rating .stars { color: #f59e0b; letter-spacing: 1px; font-size: 12px; }
+  .rating .num { font-size: 12px; }
+  .price-tag { font-weight: 600; color: var(--text); }
+
+  .empty { text-align: center; padding: 60px 20px; color: var(--muted); font-size: 14px; }
+
+  /* ---------- 二级页（仿商店页） ---------- */
+  .detail-hero {
+    background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 24px; box-shadow: var(--shadow); margin-bottom: 20px;
+  }
+  .detail-head { display: flex; gap: 18px; align-items: flex-start; flex-wrap: wrap; }
+  .detail-icon {
+    width: 110px; height: 110px; border-radius: 22px; object-fit: cover;
+    box-shadow: 0 4px 16px rgba(0,0,0,.14); flex-shrink: 0; background: #eef1f5;
+  }
+  .detail-info { flex: 1; min-width: 240px; }
+  .detail-name { font-size: 24px; font-weight: 700; line-height: 1.2; }
+  .detail-dev { font-size: 15px; color: var(--muted); margin-top: 4px; }
+  .detail-rating-row {
+    display: flex; align-items: center; gap: 12px; margin-top: 14px; flex-wrap: wrap;
+  }
+  .big-score { font-size: 32px; font-weight: 700; color: #f59e0b; line-height: 1; }
+  .big-stars { color: #f59e0b; font-size: 18px; letter-spacing: 2px; }
+  .rating-count { font-size: 13px; color: var(--muted); }
+  .detail-actions { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px;
+    border-radius: 999px; font-size: 14px; font-weight: 600; cursor: pointer; border: none;
+  }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn.primary.gp { background: var(--gp); }
+  .btn.ghost { background: #eef1f5; color: var(--text); }
+  .btn.back { background: transparent; border: 1px solid var(--border); color: var(--text); }
+  .btn:hover { opacity: .9; }
+
+  .section-title { font-size: 16px; font-weight: 700; margin: 24px 0 12px; }
+  .shots-scroll {
+    display: flex; gap: 12px; overflow-x: auto; padding-bottom: 8px;
+  }
+  .shots-scroll img {
+    height: 300px; border-radius: 14px; border: 1px solid var(--border);
+    flex-shrink: 0; background: #eef1f5; box-shadow: var(--shadow);
+  }
+  .shots-scroll::-webkit-scrollbar { height: 8px; }
+  .shots-scroll::-webkit-scrollbar-thumb { background: #d1d8e0; border-radius: 4px; }
+
+  .info-table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); box-shadow: var(--shadow); }
+  .info-table td { padding: 12px 16px; font-size: 13px; border-bottom: 1px solid #f1f2f4; vertical-align: top; }
+  .info-table tr:last-child td { border-bottom: none; }
+  .info-table td.k { width: 140px; color: var(--muted); font-weight: 600; background: #fafbfc; }
+
+  .back-bar { max-width: 1080px; margin: 0 auto; padding: 14px 20px 0; }
+  .back-bar a { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; }
+
+  footer { text-align: center; padding: 30px 20px; color: var(--muted); font-size: 12px; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="logo">IP</div>
+      <div>
+        <h1>IP 竞品监控</h1>
+        <div class="sub">App Store + Google Play · 英语区</div>
+      </div>
+    </div>
+    <div class="stat-pill" id="statPill"></div>
+  </div>
+</div>
+
+<!-- 一级页 -->
+<div id="listPage" class="page">
+  <div class="toolbar">
+    <div class="search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2"/></svg>
+      <input id="searchInput" type="text" placeholder="搜索应用名 / 开发商…">
+    </div>
+    <div class="chip-group" id="ipFilter"></div>
+  </div>
+  <div class="toolbar" style="margin-bottom: 18px;">
+    <span style="font-size:13px;color:var(--muted);font-weight:600;">平台</span>
+    <div class="chip-group" id="platformFilter">
+      <div class="chip active" data-p="all">全部</div>
+      <div class="chip" data-p="App Store">App Store</div>
+      <div class="chip gp" data-p="Google Play">Google Play</div>
+    </div>
+    <span style="font-size:13px;color:var(--muted);font-weight:600;margin-left:6px;">排序</span>
+    <div class="chip-group" id="sortFilter">
+      <div class="chip active" data-s="new">上架新→旧</div>
+      <div class="chip" data-s="old">上架旧→新</div>
+      <div class="chip" data-s="rating">评分</div>
+      <div class="chip" data-s="count">评价数</div>
+    </div>
+  </div>
+  <div id="listContainer"></div>
+</div>
+
+<!-- 二级页 -->
+<div id="detailPage" style="display:none;">
+  <div class="back-bar"><a href="#" id="backLink">‹ 返回列表</a></div>
+  <div class="page" id="detailContainer"></div>
+</div>
+
+<footer>数据来源：iTunes Search API / Google Play · 采集缓存于 database/IP监控/data/</footer>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  var APPS = window.APPS || [];
+  var state = { ip: 'all', platform: 'all', sort: 'new', q: '' };
+
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+    return { '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c];
+  }); }
+
+  function stars(r) {
+    var v = parseFloat(r); if (isNaN(v)) return '—';
+    var full = Math.floor(v), half = (v - full) >= 0.5;
+    var s = '';
+    for (var i = 0; i < 5; i++) s += i < full ? '★' : (i === full && half ? '⯨' : '☆');
+    return s;
+  }
+
+  function fmtCount(c) {
+    var n = parseInt(String(c).replace(/,/g, ''), 10);
+    if (isNaN(n)) return c == null ? '' : String(c);
+    if (n >= 1000000) return (n / 1000000).toFixed(1).replace(/\.0$/, '') + 'M';
+    if (n >= 1000) return (n / 1000).toFixed(1).replace(/\.0$/, '') + 'K';
+    return String(n);
+  }
+
+  function uniqueIPs() {
+    var seen = {}, out = [];
+    APPS.forEach(function (a) { if (!seen[a.ip]) { seen[a.ip] = 1; out.push({ ip: a.ip, zh: a.ip_zh }); } });
+    return out;
+  }
+
+  function filtered() {
+    var q = state.q.trim().toLowerCase();
+    return APPS.filter(function (a) {
+      if (state.ip !== 'all' && a.ip !== state.ip) return false;
+      if (state.platform !== 'all' && a.platform !== state.platform) return false;
+      if (q) {
+        var hay = (a.name + ' ' + a.developer + ' ' + a.ip_zh).toLowerCase();
+        if (hay.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+  }
+
+  function sortList(list) {
+    var s = state.sort;
+    list = list.slice();
+    list.sort(function (x, y) {
+      if (s === 'new' || s === 'old') {
+        var kx = x.sort_key || '', ky = y.sort_key || '';
+        if (kx && !ky) return -1;
+        if (!kx && ky) return 1;
+        if (kx && ky) {
+          var c = kx < ky ? -1 : (kx > ky ? 1 : 0);
+          return s === 'new' ? -c : c;
+        }
+      }
+      if (s === 'rating') { var rx = parseFloat(x.rating)||0, ry = parseFloat(y.rating)||0; return ry - rx; }
+      if (s === 'count') { var cx = parseInt(String(x.rating_count).replace(/,/g,''))||0, cy = parseInt(String(y.rating_count).replace(/,/g,''))||0; return cy - cx; }
+      return 0;
+    });
+    return list;
+  }
+
+  function renderIPFilter() {
+    var el = document.getElementById('ipFilter');
+    var html = '<div class="chip' + (state.ip === 'all' ? ' active' : '') + '" data-ip="all">全部 IP</div>';
+    uniqueIPs().forEach(function (o) {
+      html += '<div class="chip' + (state.ip === o.ip ? ' active' : '') + '" data-ip="' + o.ip + '">' + esc(o.zh) + '</div>';
+    });
+    el.innerHTML = html;
+  }
+
+  function appCard(a) {
+    var pClass = a.platform === 'App Store' ? 'ios' : 'gp';
+    var icon = a.icon ? '<img class="icon" src="' + esc(a.icon) + '" loading="lazy" alt="">'
+      : '<div class="icon"></div>';
+    return '<div class="app-card" data-idx="' + a._idx + '">' +
+      '<div class="top">' + icon +
+        '<div class="info"><div class="name">' + esc(a.name) + '</div>' +
+        '<div class="dev">' + esc(a.developer || '') + '</div></div></div>' +
+      '<div class="meta"><span class="platform-badge ' + pClass + '">' + esc(a.platform) + '</span>' +
+        '<span>' + (a.release_date ? esc(a.release_date) : '—') + '</span></div>' +
+      '<div class="meta"><span class="rating"><span class="stars">' + stars(a.rating) + '</span>' +
+        '<span class="num">' + (a.rating !== '' && a.rating != null ? Number(a.rating).toFixed(2) : '—') + '</span></span>' +
+        '<span class="price-tag">' + esc(a.price || 'Free') + '</span></div>' +
+      '</div>';
+  }
+
+  function renderList() {
+    var list = sortList(filtered());
+    var c = document.getElementById('listContainer');
+    document.getElementById('statPill').textContent = '共 ' + list.length + ' 款应用 · ' + uniqueIPs().length + ' 个 IP';
+
+    if (!list.length) { c.innerHTML = '<div class="empty">无匹配结果</div>'; return; }
+
+    var groups = {};
+    list.forEach(function (a) { (groups[a.ip] = groups[a.ip] || []).push(a); });
+
+    var html = '';
+    Object.keys(groups).forEach(function (ip) {
+      var arr = groups[ip];
+      var zh = arr[0].ip_zh || ip;
+      html += '<div class="ip-block"><div class="ip-header"><h2>' + esc(zh) + '</h2>' +
+        '<span class="tag">' + esc(ip) + ' · ' + arr.length + ' 款</span></div>';
+
+      if (state.platform === 'all') {
+        ['App Store', 'Google Play'].forEach(function (p) {
+          var sub = arr.filter(function (a) { return a.platform === p; });
+          if (!sub.length) return;
+          var pc = p === 'App Store' ? 'ios' : 'gp';
+          html += '<div class="platform-col"><div class="platform-title"><span class="dot ' + pc + '"></span>' + p + '（' + sub.length + '）</div>';
+          html += '<div class="app-grid">' + sub.map(appCard).join('') + '</div></div>';
+        });
+      } else {
+        var pc = state.platform === 'App Store' ? 'ios' : 'gp';
+        html += '<div class="platform-col"><div class="platform-title"><span class="dot ' + pc + '"></span>' + state.platform + '（' + arr.length + '）</div>';
+        html += '<div class="app-grid">' + arr.map(appCard).join('') + '</div></div>';
+      }
+      html += '</div>';
+    });
+    c.innerHTML = html;
+  }
+
+  function renderDetail(a) {
+    document.getElementById('statPill').textContent = a.platform + ' · ' + (a.release_date || '上架时间未知');
+    var pClass = a.platform === 'App Store' ? 'ios' : 'gp';
+    var icon = a.icon ? '<img class="detail-icon" src="' + esc(a.icon) + '" alt="">' : '<div class="detail-icon"></div>';
+    var shotsHtml = '';
+    if (a.shots && a.shots.length) {
+      shotsHtml = '<div class="section-title">应用截图</div><div class="shots-scroll">' +
+        a.shots.map(function (s) { return '<img src="' + esc(s) + '" loading="lazy" alt="截图">'; }).join('') +
+        '</div>';
+    }
+    var rows = [
+      ['平台', a.platform],
+      ['IP', a.ip_zh + '（' + a.ip + '）'],
+      ['商店地区', a.regions || '—'],
+      ['上架时间', a.release_date || '待补'],
+      ['开发商', a.developer || '—'],
+      ['评分', (a.rating !== '' && a.rating != null ? Number(a.rating).toFixed(2) : '—') + ' / 5'],
+      ['评价数', a.rating_count != null && a.rating_count !== '' ? String(a.rating_count) : '—'],
+      ['价格', a.price || 'Free'],
+      ['商店链接', a.url ? '<a href="' + esc(a.url) + '" target="_blank" rel="noopener">' + esc(a.url) + '</a>' : '—']
+    ];
+    var infoRows = rows.map(function (r) {
+      return '<tr><td class="k">' + r[0] + '</td><td>' + r[1] + '</td></tr>';
+    }).join('');
+
+    var btn = a.url
+      ? '<a class="btn primary ' + pClass + '" href="' + esc(a.url) + '" target="_blank" rel="noopener">在商店中查看 ↗</a>'
+      : '';
+
+    document.getElementById('detailContainer').innerHTML =
+      '<div class="detail-hero"><div class="detail-head">' + icon +
+        '<div class="detail-info">' +
+          '<div class="detail-name">' + esc(a.name) + '</div>' +
+          '<div class="detail-dev">' + esc(a.developer || '') + '</div>' +
+          '<div class="detail-rating-row">' +
+            '<span class="big-score">' + (a.rating !== '' && a.rating != null ? Number(a.rating).toFixed(1) : '—') + '</span>' +
+            '<span><span class="big-stars">' + stars(a.rating) + '</span>' +
+            '<div class="rating-count">' + (a.rating_count != null && a.rating_count !== '' ? fmtCount(a.rating_count) + ' 个评分' : '暂无评分') + '</div></span>' +
+          '</div>' +
+          '<div class="detail-actions">' + btn +
+            '<span class="platform-badge ' + pClass + '" style="font-size:13px;padding:6px 14px;align-self:center;">' + esc(a.platform) + '</span></div>' +
+        '</div></div></div>' +
+      shotsHtml +
+      '<div class="section-title">应用信息</div>' +
+      '<table class="info-table">' + infoRows + '</table>';
+  }
+
+  function showDetail(idx) {
+    var a = APPS[idx];
+    if (!a) return;
+    document.getElementById('listPage').style.display = 'none';
+    document.getElementById('detailPage').style.display = 'block';
+    renderDetail(a);
+    window.scrollTo(0, 0);
+    if (history.pushState) history.pushState({ detail: idx }, '', '#app=' + idx);
+  }
+  function showList() {
+    document.getElementById('detailPage').style.display = 'none';
+    document.getElementById('listPage').style.display = 'block';
+    renderList();
+    if (history.pushState) history.pushState({ detail: null }, '', '#');
+  }
+
+  document.addEventListener('click', function (e) {
+    var card = e.target.closest('.app-card');
+    if (card) { showDetail(parseInt(card.getAttribute('data-idx'), 10)); return; }
+  });
+  document.getElementById('backLink').addEventListener('click', function (e) {
+    e.preventDefault(); showList();
+  });
+
+  document.getElementById('ipFilter').addEventListener('click', function (e) {
+    var c = e.target.closest('.chip'); if (!c) return;
+    state.ip = c.getAttribute('data-ip'); renderIPFilter(); renderList();
+  });
+  document.getElementById('platformFilter').addEventListener('click', function (e) {
+    var c = e.target.closest('.chip'); if (!c) return;
+    state.platform = c.getAttribute('data-p');
+    document.querySelectorAll('#platformFilter .chip').forEach(function (x) { x.classList.toggle('active', x === c); });
+    renderList();
+  });
+  document.getElementById('sortFilter').addEventListener('click', function (e) {
+    var c = e.target.closest('.chip'); if (!c) return;
+    state.sort = c.getAttribute('data-s');
+    document.querySelectorAll('#sortFilter .chip').forEach(function (x) { x.classList.toggle('active', x === c); });
+    renderList();
+  });
+  var t;
+  document.getElementById('searchInput').addEventListener('input', function (e) {
+    clearTimeout(t); t = setTimeout(function () { state.q = e.target.value; renderList(); }, 150);
+  });
+
+  window.addEventListener('popstate', function (e) {
+    if (e.state && e.state.detail != null) {
+      document.getElementById('listPage').style.display = 'none';
+      document.getElementById('detailPage').style.display = 'block';
+      renderDetail(APPS[e.state.detail]);
+    } else {
+      showList();
+    }
+  });
+
+  function init() {
+    renderIPFilter();
+    renderList();
+    var m = location.hash.match(/^#app=(\d+)$/);
+    if (m) { showDetail(parseInt(m[1], 10)); }
+  }
+  init();
+})();
+</script>
+</body>
+</html>
