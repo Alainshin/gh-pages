@@ -282,6 +282,7 @@
 <script>
 (function () {
   var APPS = window.APPS || [];
+  var IP_LIST = [];
   var state = { ip: 'all', platform: 'all', region: 'all', sort: 'new', q: '', showOfficial: false };
   var isAdmin = false;
   var isLocal = false;
@@ -463,8 +464,22 @@
       ? '<a class="btn primary ' + pClass + '" href="' + esc(a.url) + '" target="_blank" rel="noopener">在商店中查看 ↗</a>'
       : '';
 
-    var tagsHtml = '';
     var editable = isAdmin && isLocal;
+    var removeBtn = editable
+      ? '<button class="btn" id="removeAppBtn" style="background:#fee2e2;color:#b91c1c;">移除该应用</button>'
+      : '';
+    var moveHtml = editable
+      ? '<span style="font-size:13px;color:var(--muted);">移动到：</span>' +
+        '<select id="moveIpSelect" style="padding:7px 10px;border:1px solid var(--border);border-radius:8px;font-size:13px;">' +
+        '<option value="">选择 IP…</option>' +
+        IP_LIST.map(function (o) {
+          return '<option value="' + esc(o.key) + '"' + (o.key === a.ip ? ' selected' : '') + '>' + esc(o.zh) + '</option>';
+        }).join('') +
+        '</select>' +
+        '<button class="btn ghost" id="moveAppBtn" style="padding:7px 14px;">移动</button>'
+      : '';
+
+    var tagsHtml = '';
     if (a.tags && a.tags.length) {
       tagsHtml = '<div class="section-title">标签</div><div id="tagsBox">' +
         a.tags.map(function (t, i) {
@@ -479,11 +494,6 @@
         '<button class="btn ghost" id="tagAddBtn" style="padding:7px 14px;">添加</button></div>'
       : '';
 
-    var removeHtml = editable
-      ? '<div class="section-title" style="margin-top:24px;">管理</div>' +
-        '<button class="btn" id="removeAppBtn" style="background:#fee2e2;color:#b91c1c;">移除该应用</button>'
-      : '';
-
     document.getElementById('detailContainer').innerHTML =
       '<div class="detail-hero"><div class="detail-head">' + icon +
         '<div class="detail-info">' +
@@ -494,19 +504,22 @@
             '<span><span class="big-stars">' + stars(a.rating) + '</span>' +
             '<div class="rating-count">' + (a.rating_count != null && a.rating_count !== '' ? fmtCount(a.rating_count) + ' 个评分' : '暂无评分') + '</div></span>' +
           '</div>' +
-          '<div class="detail-actions">' + btn +
+          '<div class="detail-actions">' + btn + removeBtn +
             '<span class="platform-badge ' + pClass + '" style="font-size:13px;padding:6px 14px;align-self:center;">' + esc(a.platform) + '</span></div>' +
+          (moveHtml ? '<div class="detail-actions" style="margin-top:8px;">' + moveHtml + '</div>' : '') +
         '</div></div></div>' +
       shotsHtml +
       tagsHtml + editHtml +
       '<div class="section-title">应用信息</div>' +
-      '<table class="info-table">' + infoRows + '</table>' +
-      removeHtml;
+      '<table class="info-table">' + infoRows + '</table>';
   }
+
+  var listScrollPos = 0;
 
   function showDetail(idx) {
     var a = APPS[idx];
     if (!a) return;
+    listScrollPos = window.pageYOffset || document.documentElement.scrollTop || 0;
     currentApp = a;
     document.getElementById('listPage').style.display = 'none';
     document.getElementById('detailPage').style.display = 'block';
@@ -518,6 +531,7 @@
     document.getElementById('detailPage').style.display = 'none';
     document.getElementById('listPage').style.display = 'block';
     renderList();
+    window.scrollTo(0, listScrollPos);
     if (history.pushState) history.pushState({ detail: null }, '', '#');
   }
 
@@ -640,7 +654,41 @@
       removeApp(currentApp);
       return;
     }
+    if (e.target && e.target.id === 'moveAppBtn') {
+      if (!currentApp) return;
+      var sel = document.getElementById('moveIpSelect');
+      var target = sel.value;
+      if (!target) { alert('请选择目标 IP'); return; }
+      if (target === currentApp.ip) { alert('已在目标 IP 下'); return; }
+      moveApp(currentApp, target);
+      return;
+    }
   });
+
+  function moveApp(a, targetIp) {
+    var tok = adminToken();
+    if (!tok) tok = promptToken();
+    if (!tok) { alert('未提供 Token，无法移动'); return; }
+    fetch('/api/apps/move', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-Admin-Token': tok },
+      body: JSON.stringify({ platform: a.platform, id: a.id, target_ip: targetIp })
+    }).then(function (r) {
+      if (r.status === 401) { alert('Token 错误'); return; }
+      if (!r.ok) { r.json().then(function (j) { alert('移动失败：' + (j.detail || r.status)); }); return; }
+      // 重新加载数据
+      return fetch('/api/apps').then(function (rr) { return rr.json(); });
+    }).then(function (apps) {
+      if (apps) {
+        window.APPS = apps;
+        // 重新注入索引
+        APPS.forEach(function (x, i) { x._idx = i; });
+        renderList();
+        showList();
+        alert('已移动');
+      }
+    }).catch(function (e) { alert('移动失败（网络错误）'); });
+  }
 
   function removeApp(a) {
     var tok = adminToken();
@@ -677,6 +725,11 @@
     renderList();
     var m = location.hash.match(/^#app=(\d+)$/);
     if (m) { showDetail(parseInt(m[1], 10)); }
+
+    // 加载 IP 列表（供移动下拉使用）
+    fetch('/api/ips').then(function (r) { return r.json(); }).then(function (list) {
+      IP_LIST = list;
+    }).catch(function () {});
 
     // 检测是否运行在本地管理服务
     checkAdmin();

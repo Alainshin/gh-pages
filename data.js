@@ -3,125 +3,6 @@ window.APPS = [
   "ip": "bleach",
   "ip_zh": "死神",
   "platform": "App Store",
-  "name": "MU: Soul Reaper",
-  "id": "6547838464",
-  "url": "https://apps.apple.com/us/app/mu-soul-reaper/id6547838464?uo=4",
-  "regions": [
-   "美国"
-  ],
-  "release_date": "2026-11-23",
-  "sort_key": "2026-11-23",
-  "developer": "Employees Only Shop Inc.",
-  "rating": 2.41667,
-  "rating_count": 12,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/bleach/ios_6547838464/icon.jpg",
-  "shots": [
-   "images/bleach/ios_6547838464/shot1.jpg",
-   "images/bleach/ios_6547838464/shot2.jpg",
-   "images/bleach/ios_6547838464/shot3.jpg",
-   "images/bleach/ios_6547838464/shot4.jpg",
-   "images/bleach/ios_6547838464/shot5.jpg"
-  ],
-  "_idx": 0
- },
- {
-  "ip": "bleach",
-  "ip_zh": "死神",
-  "platform": "App Store",
-  "name": "Soul Reaper: Hayatta Kal",
-  "id": "6825521077",
-  "url": "https://apps.apple.com/us/app/soul-reaper-hayatta-kal/id6825521077?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2026-11-05",
-  "sort_key": "2026-11-05",
-  "developer": "EBRU YUNUSOGLU",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/bleach/ios_6825521077/icon.jpg",
-  "shots": [
-   "images/bleach/ios_6825521077/shot1.jpg",
-   "images/bleach/ios_6825521077/shot2.jpg",
-   "images/bleach/ios_6825521077/shot3.jpg",
-   "images/bleach/ios_6825521077/shot4.jpg",
-   "images/bleach/ios_6825521077/shot5.jpg"
-  ],
-  "_idx": 1
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "App Store",
-  "name": "悟空与唐僧",
-  "id": "6778747825",
-  "url": "https://apps.apple.com/hk/app/%E6%82%9F%E7%A9%BA%E4%B8%8E%E5%94%90%E5%83%A7/id6778747825?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2026-11-02",
-  "sort_key": "2026-11-02",
-  "developer": "Beijing Mihuan Games Technology Co., Ltd",
-  "rating": 3.75,
-  "rating_count": 8,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/ios_6778747825/icon.jpg",
-  "shots": [
-   "images/dragon_ball/ios_6778747825/shot1.jpg",
-   "images/dragon_ball/ios_6778747825/shot2.jpg",
-   "images/dragon_ball/ios_6778747825/shot3.jpg",
-   "images/dragon_ball/ios_6778747825/shot4.jpg",
-   "images/dragon_ball/ios_6778747825/shot5.jpg"
-  ],
-  "_idx": 2
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Sakura Taxi: City Lights",
-  "id": "6820687290",
-  "url": "https://apps.apple.com/us/app/sakura-taxi-city-lights/id6820687290?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2026-10-30",
-  "sort_key": "2026-10-30",
-  "developer": "David Karivalis",
-  "rating": 5,
-  "rating_count": 1,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6820687290/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6820687290/shot1.jpg",
-   "images/naruto/ios_6820687290/shot2.jpg",
-   "images/naruto/ios_6820687290/shot3.jpg",
-   "images/naruto/ios_6820687290/shot4.jpg",
-   "images/naruto/ios_6820687290/shot5.jpg"
-  ],
-  "_idx": 3
- },
- {
-  "ip": "bleach",
-  "ip_zh": "死神",
-  "platform": "App Store",
   "name": "BLEACH Mirrors High",
   "id": "6758332966",
   "url": "https://apps.apple.com/us/app/bleach-mirrors-high/id6758332966?uo=4",
@@ -147,7 +28,7 @@ window.APPS = [
    "images/bleach/ios_6758332966/shot4.jpg",
    "images/bleach/ios_6758332966/shot5.jpg"
   ],
-  "_idx": 4
+  "_idx": 0
  },
  {
   "ip": "bleach",
@@ -176,68 +57,7 @@ window.APPS = [
    "images/bleach/ios_6747328897/shot4.jpg",
    "images/bleach/ios_6747328897/shot5.jpg"
   ],
-  "_idx": 5
- },
- {
-  "ip": "demon_slayer",
-  "ip_zh": "鬼灭之刃",
-  "platform": "App Store",
-  "name": "RENGOKU: Time Attack Pachinko",
-  "id": "6758652751",
-  "url": "https://apps.apple.com/us/app/rengoku-time-attack-pachinko/id6758652751?uo=4",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "2026-10-25",
-  "sort_key": "2026-10-25",
-  "developer": "Fuji Bit Inc.",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/demon_slayer/ios_6758652751/icon.jpg",
-  "shots": [
-   "images/demon_slayer/ios_6758652751/shot1.jpg",
-   "images/demon_slayer/ios_6758652751/shot2.jpg",
-   "images/demon_slayer/ios_6758652751/shot3.jpg",
-   "images/demon_slayer/ios_6758652751/shot4.jpg",
-   "images/demon_slayer/ios_6758652751/shot5.jpg"
-  ],
-  "_idx": 6
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "App Store",
-  "name": "Shenron E-Games",
-  "id": "6821924904",
-  "url": "https://apps.apple.com/us/app/shenron-e-games/id6821924904?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2026-10-21",
-  "sort_key": "2026-10-21",
-  "developer": "vincent terrisse",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/ios_6821924904/icon.jpg",
-  "shots": [
-   "images/dragon_ball/ios_6821924904/shot1.jpg",
-   "images/dragon_ball/ios_6821924904/shot2.jpg",
-   "images/dragon_ball/ios_6821924904/shot3.jpg",
-   "images/dragon_ball/ios_6821924904/shot4.jpg",
-   "images/dragon_ball/ios_6821924904/shot5.jpg"
-  ],
-  "_idx": 7
+  "_idx": 1
  },
  {
   "ip": "pokemon",
@@ -268,37 +88,7 @@ window.APPS = [
    "images/pokemon/ios_6741503079/shot4.jpg",
    "images/pokemon/ios_6741503079/shot5.jpg"
   ],
-  "_idx": 8
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Nami Nami - Water Filling Game",
-  "id": "6759441965",
-  "url": "https://apps.apple.com/us/app/nami-nami-water-filling-game/id6759441965?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2026-03-22",
-  "sort_key": "2026-03-22",
-  "developer": "SHIMATEKU, INC.",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_6759441965/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_6759441965/shot1.jpg",
-   "images/one_piece/ios_6759441965/shot2.jpg",
-   "images/one_piece/ios_6759441965/shot3.jpg",
-   "images/one_piece/ios_6759441965/shot4.jpg",
-   "images/one_piece/ios_6759441965/shot5.jpg"
-  ],
-  "_idx": 9
+  "_idx": 2
  },
  {
   "ip": "naruto",
@@ -329,7 +119,7 @@ window.APPS = [
    "images/naruto/ios_6745524419/shot4.jpg",
    "images/naruto/ios_6745524419/shot5.jpg"
   ],
-  "_idx": 10
+  "_idx": 3
  },
  {
   "ip": "naruto",
@@ -358,7 +148,7 @@ window.APPS = [
    "images/naruto/ios_6745006459/shot3.jpg",
    "images/naruto/ios_6745006459/shot4.jpg"
   ],
-  "_idx": 11
+  "_idx": 4
  },
  {
   "ip": "bleach",
@@ -387,7 +177,7 @@ window.APPS = [
    "images/bleach/ios_6751220183/shot4.jpg",
    "images/bleach/ios_6751220183/shot5.jpg"
   ],
-  "_idx": 12
+  "_idx": 5
  },
  {
   "ip": "bleach",
@@ -417,11 +207,11 @@ window.APPS = [
    "images/bleach/ios_6745081346/shot4.jpg",
    "images/bleach/ios_6745081346/shot5.jpg"
   ],
-  "_idx": 13
+  "_idx": 6
  },
  {
-  "ip": "bleach",
-  "ip_zh": "死神",
+  "ip": "misc",
+  "ip_zh": "杂项",
   "platform": "App Store",
   "name": "異界三國：死神契約",
   "id": "6745937584",
@@ -447,7 +237,7 @@ window.APPS = [
    "images/bleach/ios_6745937584/shot4.jpg",
    "images/bleach/ios_6745937584/shot5.jpg"
   ],
-  "_idx": 14
+  "_idx": 7
  },
  {
   "ip": "dragon_ball",
@@ -478,7 +268,7 @@ window.APPS = [
    "images/dragon_ball/ios_6744439943/shot4.jpg",
    "images/dragon_ball/ios_6744439943/shot5.jpg"
   ],
-  "_idx": 15
+  "_idx": 8
  },
  {
   "ip": "dragon_ball",
@@ -509,7 +299,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.bandainamcoent.dbgekishinsquadra/shot4.jpg",
    "images/dragon_ball/gp_com.bandainamcoent.dbgekishinsquadra/shot5.jpg"
   ],
-  "_idx": 16
+  "_idx": 9
  },
  {
   "ip": "pokemon",
@@ -539,7 +329,7 @@ window.APPS = [
    "images/pokemon/ios_6741408067/shot4.jpg",
    "images/pokemon/ios_6741408067/shot5.jpg"
   ],
-  "_idx": 17
+  "_idx": 10
  },
  {
   "ip": "jujutsu_kaisen",
@@ -570,7 +360,7 @@ window.APPS = [
    "images/jujutsu_kaisen/ios_6475925341/shot4.jpg",
    "images/jujutsu_kaisen/ios_6475925341/shot5.jpg"
   ],
-  "_idx": 18
+  "_idx": 11
  },
  {
   "ip": "pokemon",
@@ -601,7 +391,7 @@ window.APPS = [
    "images/pokemon/ios_6479970832/shot4.jpg",
    "images/pokemon/ios_6479970832/shot5.jpg"
   ],
-  "_idx": 19
+  "_idx": 12
  },
  {
   "ip": "naruto",
@@ -629,152 +419,7 @@ window.APPS = [
    "images/naruto/ios_6479512734/shot2.jpg",
    "images/naruto/ios_6479512734/shot3.jpg"
   ],
-  "_idx": 20
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Wire Ninja SASUKE",
-  "id": "6593693372",
-  "url": "https://apps.apple.com/us/app/wire-ninja-sasuke/id6593693372?uo=4",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "2024-08-05",
-  "sort_key": "2024-08-05",
-  "developer": "Kazumichi Egashira",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6593693372/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6593693372/shot1.jpg",
-   "images/naruto/ios_6593693372/shot2.jpg",
-   "images/naruto/ios_6593693372/shot3.jpg",
-   "images/naruto/ios_6593693372/shot4.jpg"
-  ],
-  "_idx": 21
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Sakura Cop Police Officer Game",
-  "id": "6476554272",
-  "url": "https://apps.apple.com/us/app/sakura-cop-police-officer-game/id6476554272?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2024-07-21",
-  "sort_key": "2024-07-21",
-  "developer": "Survival Games Production",
-  "rating": 3.94074,
-  "rating_count": 270,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6476554272/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6476554272/shot1.jpg",
-   "images/naruto/ios_6476554272/shot2.jpg",
-   "images/naruto/ios_6476554272/shot3.jpg",
-   "images/naruto/ios_6476554272/shot4.jpg"
-  ],
-  "_idx": 22
- },
- {
-  "ip": "jujutsu_kaisen",
-  "ip_zh": "咒术回战",
-  "platform": "App Store",
-  "name": "GojoTapChallenge",
-  "id": "6517355715",
-  "url": "https://apps.apple.com/us/app/gojotapchallenge/id6517355715?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2024-07-14",
-  "sort_key": "2024-07-14",
-  "developer": "Unscripted engineering",
-  "rating": 2.71429,
-  "rating_count": 7,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/jujutsu_kaisen/ios_6517355715/icon.jpg",
-  "shots": [
-   "images/jujutsu_kaisen/ios_6517355715/shot1.jpg",
-   "images/jujutsu_kaisen/ios_6517355715/shot2.jpg"
-  ],
-  "_idx": 23
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Escape Game Sakura AdutiCastle",
-  "id": "6477727188",
-  "url": "https://apps.apple.com/us/app/escape-game-sakura-aduticastle/id6477727188?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2024-02-23",
-  "sort_key": "2024-02-23",
-  "developer": "Takuya Ohmura",
-  "rating": 4.73913,
-  "rating_count": 23,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6477727188/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6477727188/shot1.jpg",
-   "images/naruto/ios_6477727188/shot2.jpg",
-   "images/naruto/ios_6477727188/shot3.jpg",
-   "images/naruto/ios_6477727188/shot4.jpg"
-  ],
-  "_idx": 24
- },
- {
-  "ip": "bleach",
-  "ip_zh": "死神",
-  "platform": "App Store",
-  "name": "Fright Chasers: Soul Reaper",
-  "id": "6456408059",
-  "url": "https://apps.apple.com/us/app/fright-chasers-soul-reaper/id6456408059?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2023-08-17",
-  "sort_key": "2023-08-17",
-  "developer": "Friendly Fox Games Limited",
-  "rating": 4.65789,
-  "rating_count": 722,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/bleach/ios_6456408059/icon.jpg",
-  "shots": [
-   "images/bleach/ios_6456408059/shot1.jpg",
-   "images/bleach/ios_6456408059/shot2.jpg",
-   "images/bleach/ios_6456408059/shot3.jpg",
-   "images/bleach/ios_6456408059/shot4.jpg",
-   "images/bleach/ios_6456408059/shot5.jpg"
-  ],
-  "_idx": 25
+  "_idx": 13
  },
  {
   "ip": "pokemon",
@@ -805,37 +450,7 @@ window.APPS = [
    "images/pokemon/ios_1579464667/shot4.jpg",
    "images/pokemon/ios_1579464667/shot5.jpg"
   ],
-  "_idx": 26
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "海賊王戰艦：放置養成",
-  "id": "6449081140",
-  "url": "https://apps.apple.com/hk/app/%E6%B5%B7%E8%B3%8A%E7%8E%8B%E6%88%B0%E8%89%A6-%E6%94%BE%E7%BD%AE%E9%A4%8A%E6%88%90/id6449081140?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2023-06-15",
-  "sort_key": "2023-06-15",
-  "developer": "Dreamplaygames Inc.",
-  "rating": 3.36364,
-  "rating_count": 11,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_6449081140/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_6449081140/shot1.jpg",
-   "images/one_piece/ios_6449081140/shot2.jpg",
-   "images/one_piece/ios_6449081140/shot3.jpg",
-   "images/one_piece/ios_6449081140/shot4.jpg",
-   "images/one_piece/ios_6449081140/shot5.jpg"
-  ],
-  "_idx": 27
+  "_idx": 14
  },
  {
   "ip": "pokemon",
@@ -864,181 +479,7 @@ window.APPS = [
    "images/pokemon/ios_1557962344/shot4.jpg",
    "images/pokemon/ios_1557962344/shot5.jpg"
   ],
-  "_idx": 28
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Sakura School Girl Games",
-  "id": "1632789803",
-  "url": "https://apps.apple.com/us/app/sakura-school-girl-games/id1632789803?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2022-07-19",
-  "sort_key": "2022-07-19",
-  "developer": "Abdul Rahman Muhammad Zahid Mahmood",
-  "rating": 2,
-  "rating_count": 2,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1632789803/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1632789803/shot1.jpg",
-   "images/naruto/ios_1632789803/shot2.jpg",
-   "images/naruto/ios_1632789803/shot3.jpg"
-  ],
-  "_idx": 29
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Anime High School Sakura Girl",
-  "id": "1600463330",
-  "url": "https://apps.apple.com/us/app/anime-high-school-sakura-girl/id1600463330?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2022-07-08",
-  "sort_key": "2022-07-08",
-  "developer": "Muhammad  Ahmad Shabbir",
-  "rating": 4.17936,
-  "rating_count": 223,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1600463330/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1600463330/shot1.jpg",
-   "images/naruto/ios_1600463330/shot2.jpg",
-   "images/naruto/ios_1600463330/shot3.jpg",
-   "images/naruto/ios_1600463330/shot4.jpg"
-  ],
-  "_idx": 30
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "App Store",
-  "name": "召唤神龙2022",
-  "id": "1604692381",
-  "url": "https://apps.apple.com/hk/app/%E5%8F%AC%E5%94%A4%E7%A5%9E%E9%BE%992022/id1604692381?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2022-01-21",
-  "sort_key": "2022-01-21",
-  "developer": "Beijing Meadow Science Co.,Ltd.",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/ios_1604692381/icon.jpg",
-  "shots": [
-   "images/dragon_ball/ios_1604692381/shot1.jpg",
-   "images/dragon_ball/ios_1604692381/shot2.jpg",
-   "images/dragon_ball/ios_1604692381/shot3.jpg",
-   "images/dragon_ball/ios_1604692381/shot4.jpg"
-  ],
-  "_idx": 31
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "App Store",
-  "name": "召唤神龙-合成神龙",
-  "id": "1602770896",
-  "url": "https://apps.apple.com/hk/app/%E5%8F%AC%E5%94%A4%E7%A5%9E%E9%BE%99-%E5%90%88%E6%88%90%E7%A5%9E%E9%BE%99/id1602770896?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2022-01-19",
-  "sort_key": "2022-01-19",
-  "developer": "赛楠 韩",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/ios_1602770896/icon.jpg",
-  "shots": [
-   "images/dragon_ball/ios_1602770896/shot1.jpg",
-   "images/dragon_ball/ios_1602770896/shot2.jpg",
-   "images/dragon_ball/ios_1602770896/shot3.jpg"
-  ],
-  "_idx": 32
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "App Store",
-  "name": "召唤神龙 - 万宁大招版",
-  "id": "1604567003",
-  "url": "https://apps.apple.com/hk/app/%E5%8F%AC%E5%94%A4%E7%A5%9E%E9%BE%99-%E4%B8%87%E5%AE%81%E5%A4%A7%E6%8B%9B%E7%89%88/id1604567003?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2022-01-12",
-  "sort_key": "2022-01-12",
-  "developer": "其跃 吴",
-  "rating": 4.84211,
-  "rating_count": 38,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/ios_1604567003/icon.jpg",
-  "shots": [
-   "images/dragon_ball/ios_1604567003/shot1.jpg",
-   "images/dragon_ball/ios_1604567003/shot2.jpg",
-   "images/dragon_ball/ios_1604567003/shot3.jpg",
-   "images/dragon_ball/ios_1604567003/shot4.jpg",
-   "images/dragon_ball/ios_1604567003/shot5.jpg"
-  ],
-  "_idx": 33
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "App Store",
-  "name": "召唤神龙!",
-  "id": "1602522935",
-  "url": "https://apps.apple.com/hk/app/%E5%8F%AC%E5%94%A4%E7%A5%9E%E9%BE%99/id1602522935?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2022-01-01",
-  "sort_key": "2022-01-01",
-  "developer": "楷存 陈",
-  "rating": 3.5,
-  "rating_count": 2,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/ios_1602522935/icon.jpg",
-  "shots": [
-   "images/dragon_ball/ios_1602522935/shot1.jpg",
-   "images/dragon_ball/ios_1602522935/shot2.jpg",
-   "images/dragon_ball/ios_1602522935/shot3.jpg",
-   "images/dragon_ball/ios_1602522935/shot4.jpg",
-   "images/dragon_ball/ios_1602522935/shot5.jpg"
-  ],
-  "_idx": 34
+  "_idx": 15
  },
  {
   "ip": "naruto",
@@ -1069,7 +510,7 @@ window.APPS = [
    "images/naruto/ios_1480516829/shot4.jpg",
    "images/naruto/ios_1480516829/shot5.jpg"
   ],
-  "_idx": 35
+  "_idx": 16
  },
  {
   "ip": "pokemon",
@@ -1100,67 +541,7 @@ window.APPS = [
    "images/pokemon/ios_1512321575/shot4.jpg",
    "images/pokemon/ios_1512321575/shot5.jpg"
   ],
-  "_idx": 36
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Sakura High School Girl Life",
-  "id": "1557836582",
-  "url": "https://apps.apple.com/us/app/sakura-high-school-girl-life/id1557836582?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2021-09-09",
-  "sort_key": "2021-09-09",
-  "developer": "Usama Majeed",
-  "rating": 4.33864,
-  "rating_count": 4583,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1557836582/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1557836582/shot1.jpg",
-   "images/naruto/ios_1557836582/shot2.jpg",
-   "images/naruto/ios_1557836582/shot3.jpg",
-   "images/naruto/ios_1557836582/shot4.jpg",
-   "images/naruto/ios_1557836582/shot5.jpg"
-  ],
-  "_idx": 37
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "KakashiKarasu",
-  "id": "1554180902",
-  "url": "https://apps.apple.com/us/app/kakashikarasu/id1554180902?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2021-02-18",
-  "sort_key": "2021-02-18",
-  "developer": "Norio Haga",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "$0.99",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1554180902/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1554180902/shot1.jpg",
-   "images/naruto/ios_1554180902/shot2.jpg",
-   "images/naruto/ios_1554180902/shot3.jpg",
-   "images/naruto/ios_1554180902/shot4.jpg",
-   "images/naruto/ios_1554180902/shot5.jpg"
-  ],
-  "_idx": 38
+  "_idx": 17
  },
  {
   "ip": "bleach",
@@ -1188,7 +569,7 @@ window.APPS = [
    "images/bleach/ios_1499958524/shot3.jpg",
    "images/bleach/ios_1499958524/shot4.jpg"
   ],
-  "_idx": 39
+  "_idx": 18
  },
  {
   "ip": "pokemon",
@@ -1219,7 +600,7 @@ window.APPS = [
    "images/pokemon/ios_1496738228/shot4.jpg",
    "images/pokemon/ios_1496738228/shot5.jpg"
   ],
-  "_idx": 40
+  "_idx": 19
  },
  {
   "ip": "pokemon",
@@ -1250,34 +631,7 @@ window.APPS = [
    "images/pokemon/ios_1512331079/shot4.jpg",
    "images/pokemon/ios_1512331079/shot5.jpg"
   ],
-  "_idx": 41
- },
- {
-  "ip": "demon_slayer",
-  "ip_zh": "鬼灭之刃",
-  "platform": "App Store",
-  "name": "鬼滅之刃剪影測驗",
-  "id": "1503430349",
-  "url": "https://apps.apple.com/hk/app/%E9%AC%BC%E6%BB%85%E4%B9%8B%E5%88%83%E5%89%AA%E5%BD%B1%E6%B8%AC%E9%A9%97/id1503430349?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2020-03-20",
-  "sort_key": "2020-03-20",
-  "developer": "TAKAHARU INOUE",
-  "rating": 3.25,
-  "rating_count": 8,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/demon_slayer/ios_1503430349/icon.jpg",
-  "shots": [
-   "images/demon_slayer/ios_1503430349/shot1.jpg",
-   "images/demon_slayer/ios_1503430349/shot2.jpg"
-  ],
-  "_idx": 42
+  "_idx": 20
  },
  {
   "ip": "bleach",
@@ -1306,7 +660,7 @@ window.APPS = [
    "images/bleach/ios_1480815980/shot4.jpg",
    "images/bleach/ios_1480815980/shot5.jpg"
   ],
-  "_idx": 43
+  "_idx": 21
  },
  {
   "ip": "pokemon",
@@ -1337,124 +691,7 @@ window.APPS = [
    "images/pokemon/ios_1442061397/shot4.jpg",
    "images/pokemon/ios_1442061397/shot5.jpg"
   ],
-  "_idx": 44
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "《航海王：皇家海軍》",
-  "id": "1463380174",
-  "url": "https://apps.apple.com/hk/app/%E8%88%AA%E6%B5%B7%E7%8E%8B-%E7%9A%87%E5%AE%B6%E6%B5%B7%E8%BB%8D/id1463380174?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2019-07-01",
-  "sort_key": "2019-07-01",
-  "developer": "AZUR INTERACTIVE GAMES LIMITED",
-  "rating": 4.88298,
-  "rating_count": 188,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1463380174/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1463380174/shot1.jpg",
-   "images/one_piece/ios_1463380174/shot2.jpg",
-   "images/one_piece/ios_1463380174/shot3.jpg",
-   "images/one_piece/ios_1463380174/shot4.jpg",
-   "images/one_piece/ios_1463380174/shot5.jpg"
-  ],
-  "_idx": 45
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Card Collector: Naruto Edition",
-  "id": "1460633152",
-  "url": "https://apps.apple.com/us/app/card-collector-naruto-edition/id1460633152?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2019-05-27",
-  "sort_key": "2019-05-27",
-  "developer": "Claudio Atilano",
-  "rating": 3.0274,
-  "rating_count": 73,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1460633152/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1460633152/shot1.jpg",
-   "images/naruto/ios_1460633152/shot2.jpg",
-   "images/naruto/ios_1460633152/shot3.jpg",
-   "images/naruto/ios_1460633152/shot4.jpg"
-  ],
-  "_idx": 46
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "我要当火影！",
-  "id": "1457932850",
-  "url": "https://apps.apple.com/hk/app/%E6%88%91%E8%A6%81%E5%BD%93%E7%81%AB%E5%BD%B1/id1457932850?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2019-04-12",
-  "sort_key": "2019-04-12",
-  "developer": "Nijigennomori INC.",
-  "rating": 3.85714,
-  "rating_count": 7,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1457932850/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1457932850/shot1.jpg",
-   "images/naruto/ios_1457932850/shot2.jpg",
-   "images/naruto/ios_1457932850/shot3.jpg",
-   "images/naruto/ios_1457932850/shot4.jpg"
-  ],
-  "_idx": 47
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "SAKURA School Simulator",
-  "id": "1439434588",
-  "url": "https://apps.apple.com/us/app/sakura-school-simulator/id1439434588?uo=4",
-  "regions": [
-   "美国"
-  ],
-  "release_date": "2019-01-23",
-  "sort_key": "2019-01-23",
-  "developer": "GARUSOFT K.K.",
-  "rating": 4.33551,
-  "rating_count": 26065,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1439434588/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1439434588/shot1.jpg",
-   "images/naruto/ios_1439434588/shot2.jpg",
-   "images/naruto/ios_1439434588/shot3.jpg",
-   "images/naruto/ios_1439434588/shot4.jpg",
-   "images/naruto/ios_1439434588/shot5.jpg"
-  ],
-  "_idx": 48
+  "_idx": 22
  },
  {
   "ip": "pokemon",
@@ -1485,7 +722,7 @@ window.APPS = [
    "images/pokemon/ios_1345187641/shot4.jpg",
    "images/pokemon/ios_1345187641/shot5.jpg"
   ],
-  "_idx": 49
+  "_idx": 23
  },
  {
   "ip": "dragon_ball",
@@ -1516,7 +753,7 @@ window.APPS = [
    "images/dragon_ball/ios_1358222641/shot4.jpg",
    "images/dragon_ball/ios_1358222641/shot5.jpg"
   ],
-  "_idx": 50
+  "_idx": 24
  },
  {
   "ip": "dragon_ball",
@@ -1547,7 +784,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.bandainamcoent.dblegends_ww/shot4.jpg",
    "images/dragon_ball/gp_com.bandainamcoent.dblegends_ww/shot5.jpg"
   ],
-  "_idx": 51
+  "_idx": 25
  },
  {
   "ip": "dragon_ball",
@@ -1577,7 +814,7 @@ window.APPS = [
    "images/dragon_ball/ios_1325374077/shot4.jpg",
    "images/dragon_ball/ios_1325374077/shot5.jpg"
   ],
-  "_idx": 52
+  "_idx": 26
  },
  {
   "ip": "naruto",
@@ -1608,7 +845,7 @@ window.APPS = [
    "images/naruto/ios_1300146617/shot4.jpg",
    "images/naruto/ios_1300146617/shot5.jpg"
   ],
-  "_idx": 53
+  "_idx": 27
  },
  {
   "ip": "pokemon",
@@ -1638,120 +875,7 @@ window.APPS = [
    "images/pokemon/ios_1162679453/shot4.jpg",
    "images/pokemon/ios_1162679453/shot5.jpg"
   ],
-  "_idx": 54
- },
- {
-  "ip": "pokemon",
-  "ip_zh": "宝可梦",
-  "platform": "App Store",
-  "name": "偉大的發現 - 對於 口袋妖怪去！",
-  "id": "1151728018",
-  "url": "https://apps.apple.com/hk/app/%E5%81%89%E5%A4%A7%E7%9A%84%E7%99%BC%E7%8F%BE-%E5%B0%8D%E6%96%BC-%E5%8F%A3%E8%A2%8B%E5%A6%96%E6%80%AA%E5%8E%BB/id1151728018?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2016-09-16",
-  "sort_key": "2016-09-16",
-  "developer": "Aishvarya Sadasivam",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/pokemon/ios_1151728018/icon.jpg",
-  "shots": [
-   "images/pokemon/ios_1151728018/shot1.jpg",
-   "images/pokemon/ios_1151728018/shot2.jpg",
-   "images/pokemon/ios_1151728018/shot3.jpg",
-   "images/pokemon/ios_1151728018/shot4.jpg"
-  ],
-  "_idx": 55
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "App Store",
-  "name": "古印加祖瑪 - 神龙特别版",
-  "id": "1150731995",
-  "url": "https://apps.apple.com/hk/app/%E5%8F%A4%E5%8D%B0%E5%8A%A0%E7%A5%96%E7%91%AA-%E7%A5%9E%E9%BE%99%E7%89%B9%E5%88%AB%E7%89%88/id1150731995?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2016-09-15",
-  "sort_key": "2016-09-15",
-  "developer": "让 沈",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/ios_1150731995/icon.jpg",
-  "shots": [
-   "images/dragon_ball/ios_1150731995/shot1.jpg",
-   "images/dragon_ball/ios_1150731995/shot2.jpg",
-   "images/dragon_ball/ios_1150731995/shot3.jpg",
-   "images/dragon_ball/ios_1150731995/shot4.jpg"
-  ],
-  "_idx": 56
- },
- {
-  "ip": "pokemon",
-  "ip_zh": "宝可梦",
-  "platform": "App Store",
-  "name": "Pokedex Master for Pokemon GO",
-  "id": "1137885408",
-  "url": "https://apps.apple.com/us/app/pokedex-master-for-pokemon-go/id1137885408?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2016-09-07",
-  "sort_key": "2016-09-07",
-  "developer": "Duong Bac",
-  "rating": 4.09999,
-  "rating_count": 10,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/pokemon/ios_1137885408/icon.jpg",
-  "shots": [
-   "images/pokemon/ios_1137885408/shot1.jpg",
-   "images/pokemon/ios_1137885408/shot2.jpg",
-   "images/pokemon/ios_1137885408/shot3.jpg",
-   "images/pokemon/ios_1137885408/shot4.jpg"
-  ],
-  "_idx": 57
- },
- {
-  "ip": "pokemon",
-  "ip_zh": "宝可梦",
-  "platform": "App Store",
-  "name": "Poke Spotter - Realtime Map for Pokemon Go",
-  "id": "1135285358",
-  "url": "https://apps.apple.com/us/app/poke-spotter-realtime-map-for-pokemon-go/id1135285358?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2016-07-26",
-  "sort_key": "2016-07-26",
-  "developer": "Matthew Davies",
-  "rating": 4,
-  "rating_count": 4,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/pokemon/ios_1135285358/icon.jpg",
-  "shots": [
-   "images/pokemon/ios_1135285358/shot1.jpg"
-  ],
-  "_idx": 58
+  "_idx": 28
  },
  {
   "ip": "pokemon",
@@ -1782,37 +906,7 @@ window.APPS = [
    "images/pokemon/ios_1094591345/shot4.jpg",
    "images/pokemon/ios_1094591345/shot5.jpg"
   ],
-  "_idx": 59
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "App Store",
-  "name": "公仔制作機 for 七龍珠",
-  "id": "1109652523",
-  "url": "https://apps.apple.com/hk/app/%E5%85%AC%E4%BB%94%E5%88%B6%E4%BD%9C%E6%A9%9F-for-%E4%B8%83%E9%BE%8D%E7%8F%A0/id1109652523?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2016-05-04",
-  "sort_key": "2016-05-04",
-  "developer": "Kozo Terai",
-  "rating": 3,
-  "rating_count": 2,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/ios_1109652523/icon.jpg",
-  "shots": [
-   "images/dragon_ball/ios_1109652523/shot1.jpg",
-   "images/dragon_ball/ios_1109652523/shot2.jpg",
-   "images/dragon_ball/ios_1109652523/shot3.jpg",
-   "images/dragon_ball/ios_1109652523/shot4.jpg",
-   "images/dragon_ball/ios_1109652523/shot5.jpg"
-  ],
-  "_idx": 60
+  "_idx": 29
  },
  {
   "ip": "bleach",
@@ -1843,95 +937,7 @@ window.APPS = [
    "images/bleach/ios_1003168863/shot4.jpg",
    "images/bleach/ios_1003168863/shot5.jpg"
   ],
-  "_idx": 61
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "App Store",
-  "name": "龍珠祖瑪 - 新版",
-  "id": "1059140993",
-  "url": "https://apps.apple.com/hk/app/%E9%BE%8D%E7%8F%A0%E7%A5%96%E7%91%AA-%E6%96%B0%E7%89%88/id1059140993?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2015-12-15",
-  "sort_key": "2015-12-15",
-  "developer": "崇林 莫",
-  "rating": 4.5,
-  "rating_count": 2,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/ios_1059140993/icon.jpg",
-  "shots": [
-   "images/dragon_ball/ios_1059140993/shot1.jpg",
-   "images/dragon_ball/ios_1059140993/shot2.jpg",
-   "images/dragon_ball/ios_1059140993/shot3.jpg",
-   "images/dragon_ball/ios_1059140993/shot4.jpg",
-   "images/dragon_ball/ios_1059140993/shot5.jpg"
-  ],
-  "_idx": 62
- },
- {
-  "ip": "pokemon",
-  "ip_zh": "宝可梦",
-  "platform": "App Store",
-  "name": "神奇寶貝笨拙忍者運行：2D免費遊戲",
-  "id": "1059619757",
-  "url": "https://apps.apple.com/hk/app/%E7%A5%9E%E5%A5%87%E5%AF%B6%E8%B2%9D%E7%AC%A8%E6%8B%99%E5%BF%8D%E8%80%85%E9%81%8B%E8%A1%8C-2d%E5%85%8D%E8%B2%BB%E9%81%8A%E6%88%B2/id1059619757?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2015-11-24",
-  "sort_key": "2015-11-24",
-  "developer": "Thanagorn Marukcanon",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/pokemon/ios_1059619757/icon.jpg",
-  "shots": [
-   "images/pokemon/ios_1059619757/shot1.jpg",
-   "images/pokemon/ios_1059619757/shot2.jpg",
-   "images/pokemon/ios_1059619757/shot3.jpg",
-   "images/pokemon/ios_1059619757/shot4.jpg"
-  ],
-  "_idx": 63
- },
- {
-  "ip": "pokemon",
-  "ip_zh": "宝可梦",
-  "platform": "App Store",
-  "name": "Matching Game for Pikachu Edition - Xep hinh Pikachu kawai Onet Twin",
-  "id": "1038551375",
-  "url": "https://apps.apple.com/us/app/matching-game-for-pikachu-edition-xep-hinh-pikachu/id1038551375?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2015-10-20",
-  "sort_key": "2015-10-20",
-  "developer": "Pham Phuc Anh",
-  "rating": 2.25,
-  "rating_count": 4,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/pokemon/ios_1038551375/icon.jpg",
-  "shots": [
-   "images/pokemon/ios_1038551375/shot1.jpg",
-   "images/pokemon/ios_1038551375/shot2.jpg",
-   "images/pokemon/ios_1038551375/shot3.jpg",
-   "images/pokemon/ios_1038551375/shot4.jpg"
-  ],
-  "_idx": 64
+  "_idx": 30
  },
  {
   "ip": "pokemon",
@@ -1960,7 +966,7 @@ window.APPS = [
    "images/pokemon/ios_1014919815/shot2.jpg",
    "images/pokemon/ios_1014919815/shot3.jpg"
   ],
-  "_idx": 65
+  "_idx": 31
  },
  {
   "ip": "dragon_ball",
@@ -1991,7 +997,7 @@ window.APPS = [
    "images/dragon_ball/ios_951627425/shot4.jpg",
    "images/dragon_ball/ios_951627425/shot5.jpg"
   ],
-  "_idx": 66
+  "_idx": 32
  },
  {
   "ip": "dragon_ball",
@@ -2022,7 +1028,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkanww/shot4.jpg",
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkanww/shot5.jpg"
   ],
-  "_idx": 67
+  "_idx": 33
  },
  {
   "ip": "dragon_ball",
@@ -2053,7 +1059,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkan/shot4.jpg",
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkan/shot5.jpg"
   ],
-  "_idx": 68
+  "_idx": 34
  },
  {
   "ip": "pokemon",
@@ -2082,157 +1088,7 @@ window.APPS = [
    "images/pokemon/ios_905931708/shot3.jpg",
    "images/pokemon/ios_905931708/shot4.jpg"
   ],
-  "_idx": 69
- },
- {
-  "ip": "demon_slayer",
-  "ip_zh": "鬼灭之刃",
-  "platform": "App Store",
-  "name": "丧尸三国志-炼狱",
-  "id": "876325479",
-  "url": "https://apps.apple.com/hk/app/%E4%B8%A7%E5%B0%B8%E4%B8%89%E5%9B%BD%E5%BF%97-%E7%82%BC%E7%8B%B1/id876325479?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2014-06-11",
-  "sort_key": "2014-06-11",
-  "developer": "志军 黄",
-  "rating": 5,
-  "rating_count": 1,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/demon_slayer/ios_876325479/icon.jpg",
-  "shots": [
-   "images/demon_slayer/ios_876325479/shot1.jpg",
-   "images/demon_slayer/ios_876325479/shot2.jpg",
-   "images/demon_slayer/ios_876325479/shot3.jpg",
-   "images/demon_slayer/ios_876325479/shot4.jpg",
-   "images/demon_slayer/ios_876325479/shot5.jpg"
-  ],
-  "_idx": 70
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "App Store",
-  "name": "龍珠祖瑪™",
-  "id": "762020254",
-  "url": "https://apps.apple.com/hk/app/%E9%BE%8D%E7%8F%A0%E7%A5%96%E7%91%AA/id762020254?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2013-11-23",
-  "sort_key": "2013-11-23",
-  "developer": "XIAN YUAN LUO",
-  "rating": 2,
-  "rating_count": 1,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/ios_762020254/icon.jpg",
-  "shots": [
-   "images/dragon_ball/ios_762020254/shot1.jpg",
-   "images/dragon_ball/ios_762020254/shot2.jpg",
-   "images/dragon_ball/ios_762020254/shot3.jpg",
-   "images/dragon_ball/ios_762020254/shot4.jpg",
-   "images/dragon_ball/ios_762020254/shot5.jpg"
-  ],
-  "_idx": 71
- },
- {
-  "ip": "bleach",
-  "ip_zh": "死神",
-  "platform": "App Store",
-  "name": "死神 - 蒼白劍士的傳說",
-  "id": "698299228",
-  "url": "https://apps.apple.com/hk/app/%E6%AD%BB%E7%A5%9E-%E8%92%BC%E7%99%BD%E5%8A%8D%E5%A3%AB%E7%9A%84%E5%82%B3%E8%AA%AA/id698299228?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2013-09-20",
-  "sort_key": "2013-09-20",
-  "developer": "David Peroutka",
-  "rating": 4.22222,
-  "rating_count": 9,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/bleach/ios_698299228/icon.jpg",
-  "shots": [
-   "images/bleach/ios_698299228/shot1.jpg",
-   "images/bleach/ios_698299228/shot2.jpg",
-   "images/bleach/ios_698299228/shot3.jpg",
-   "images/bleach/ios_698299228/shot4.jpg",
-   "images/bleach/ios_698299228/shot5.jpg"
-  ],
-  "_idx": 72
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "App Store",
-  "name": "神龍之塔 - 龍之魂",
-  "id": "538339878",
-  "url": "https://apps.apple.com/hk/app/%E7%A5%9E%E9%BE%8D%E4%B9%8B%E5%A1%94-%E9%BE%8D%E4%B9%8B%E9%AD%82/id538339878?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2012-11-20",
-  "sort_key": "2012-11-20",
-  "developer": "TOPGAME GLOBAL LIMITED",
-  "rating": 3.6,
-  "rating_count": 5,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/ios_538339878/icon.jpg",
-  "shots": [
-   "images/dragon_ball/ios_538339878/shot1.jpg",
-   "images/dragon_ball/ios_538339878/shot2.jpg",
-   "images/dragon_ball/ios_538339878/shot3.jpg",
-   "images/dragon_ball/ios_538339878/shot4.jpg",
-   "images/dragon_ball/ios_538339878/shot5.jpg"
-  ],
-  "_idx": 73
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "忍者必须死之疾风传",
-  "id": "532434850",
-  "url": "https://apps.apple.com/hk/app/%E5%BF%8D%E8%80%85%E5%BF%85%E9%A1%BB%E6%AD%BB%E4%B9%8B%E7%96%BE%E9%A3%8E%E4%BC%A0/id532434850?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2012-07-20",
-  "sort_key": "2012-07-20",
-  "developer": "Hangzhou Yanhun Network Technology Co., Ltd.",
-  "rating": 4,
-  "rating_count": 8,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": true,
-  "tags": [],
-  "icon": "images/naruto/ios_532434850/icon.jpg",
-  "shots": [
-   "images/naruto/ios_532434850/shot1.jpg",
-   "images/naruto/ios_532434850/shot2.jpg",
-   "images/naruto/ios_532434850/shot3.jpg",
-   "images/naruto/ios_532434850/shot4.jpg",
-   "images/naruto/ios_532434850/shot5.jpg"
-  ],
-  "_idx": 74
+  "_idx": 35
  },
  {
   "ip": "bleach",
@@ -2263,7 +1119,7 @@ window.APPS = [
    "images/bleach/gp_com.bandainamcoent.bleach_mh_ww/shot4.jpg",
    "images/bleach/gp_com.bandainamcoent.bleach_mh_ww/shot5.jpg"
   ],
-  "_idx": 75
+  "_idx": 36
  },
  {
   "ip": "bleach",
@@ -2286,7 +1142,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.bandainamcoent.bleach_mh/icon.jpg",
   "shots": [],
-  "_idx": 76
+  "_idx": 37
  },
  {
   "ip": "bleach",
@@ -2316,7 +1172,7 @@ window.APPS = [
    "images/bleach/gp_com.koramgame.bleach.global/shot4.jpg",
    "images/bleach/gp_com.koramgame.bleach.global/shot5.jpg"
   ],
-  "_idx": 77
+  "_idx": 38
  },
  {
   "ip": "bleach",
@@ -2339,7 +1195,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.koramgame.ggplay.bleachjp/icon.jpg",
   "shots": [],
-  "_idx": 78
+  "_idx": 39
  },
  {
   "ip": "bleach",
@@ -2369,7 +1225,7 @@ window.APPS = [
    "images/bleach/gp_com.crunchyroll.bleachsoulres/shot4.jpg",
    "images/bleach/gp_com.crunchyroll.bleachsoulres/shot5.jpg"
   ],
-  "_idx": 79
+  "_idx": 40
  },
  {
   "ip": "bleach",
@@ -2400,7 +1256,7 @@ window.APPS = [
    "images/bleach/gp_com.klab.bleach/shot4.jpg",
    "images/bleach/gp_com.klab.bleach/shot5.jpg"
   ],
-  "_idx": 80
+  "_idx": 41
  },
  {
   "ip": "bleach",
@@ -2424,7 +1280,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.nxcmzka.kjrjnm/icon.jpg",
   "shots": [],
-  "_idx": 81
+  "_idx": 42
  },
  {
   "ip": "bleach",
@@ -2448,7 +1304,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.kehsjfwg.mwejgik/icon.jpg",
   "shots": [],
-  "_idx": 82
+  "_idx": 43
  },
  {
   "ip": "bleach",
@@ -2472,7 +1328,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.bleachib.sa/icon.jpg",
   "shots": [],
-  "_idx": 83
+  "_idx": 44
  },
  {
   "ip": "bleach",
@@ -2496,7 +1352,36 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.bladetw.bd/icon.jpg",
   "shots": [],
-  "_idx": 84
+  "_idx": 45
+ },
+ {
+  "ip": "jujutsu_kaisen",
+  "ip_zh": "咒术回战",
+  "platform": "Google Play",
+  "name": "Culling Game: Sendai Colony",
+  "id": "com.Anni.yw.gp10",
+  "url": "https://play.google.com/store/apps/details?id=com.Anni.yw.gp10",
+  "regions": [
+   "美国"
+  ],
+  "release_date": "",
+  "sort_key": "",
+  "developer": "Lakipadada Group",
+  "rating": 3.87,
+  "rating_count": "163",
+  "price": "Free",
+  "is_official": false,
+  "link_dead": false,
+  "tags": [],
+  "icon": "images/jujutsu_kaisen/gp_com.Anni.yw.gp10/icon.jpg",
+  "shots": [
+   "images/jujutsu_kaisen/gp_com.Anni.yw.gp10/shot1.jpg",
+   "images/jujutsu_kaisen/gp_com.Anni.yw.gp10/shot2.jpg",
+   "images/jujutsu_kaisen/gp_com.Anni.yw.gp10/shot3.jpg",
+   "images/jujutsu_kaisen/gp_com.Anni.yw.gp10/shot4.jpg",
+   "images/jujutsu_kaisen/gp_com.Anni.yw.gp10/shot5.jpg"
+  ],
+  "_idx": 46
  },
  {
   "ip": "dragon_ball",
@@ -2527,7 +1412,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.dp2.gp.apk/shot4.jpg",
    "images/dragon_ball/gp_com.dp2.gp.apk/shot5.jpg"
   ],
-  "_idx": 85
+  "_idx": 47
  },
  {
   "ip": "dragon_ball",
@@ -2558,7 +1443,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.saiyan.goku.saiyanbattlez7/shot4.jpg",
    "images/dragon_ball/gp_com.saiyan.goku.saiyanbattlez7/shot5.jpg"
   ],
-  "_idx": 86
+  "_idx": 48
  },
  {
   "ip": "demon_slayer",
@@ -2588,7 +1473,7 @@ window.APPS = [
    "images/demon_slayer/gp_com.owlmflp.acmlekd/shot4.jpg",
    "images/demon_slayer/gp_com.owlmflp.acmlekd/shot5.jpg"
   ],
-  "_idx": 87
+  "_idx": 49
  },
  {
   "ip": "one_piece",
@@ -2619,97 +1504,7 @@ window.APPS = [
    "images/one_piece/gp_com.vokkboaw.hakowe/shot4.jpg",
    "images/one_piece/gp_com.vokkboaw.hakowe/shot5.jpg"
   ],
-  "_idx": 88
- },
- {
-  "ip": "bleach",
-  "ip_zh": "死神",
-  "platform": "Google Play",
-  "name": "Fright Chasers: Soul Reaper",
-  "id": "com.ffsvideogames.fc2",
-  "url": "https://play.google.com/store/apps/details?id=com.ffsvideogames.fc2",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Friendly Fox Games",
-  "rating": 4.33,
-  "rating_count": "549",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/bleach/gp_com.ffsvideogames.fc2/icon.jpg",
-  "shots": [
-   "images/bleach/gp_com.ffsvideogames.fc2/shot1.jpg",
-   "images/bleach/gp_com.ffsvideogames.fc2/shot2.jpg",
-   "images/bleach/gp_com.ffsvideogames.fc2/shot3.jpg",
-   "images/bleach/gp_com.ffsvideogames.fc2/shot4.jpg",
-   "images/bleach/gp_com.ffsvideogames.fc2/shot5.jpg"
-  ],
-  "_idx": 89
- },
- {
-  "ip": "jujutsu_kaisen",
-  "ip_zh": "咒术回战",
-  "platform": "Google Play",
-  "name": "Gojo tap challenge",
-  "id": "com.unscripted.gojotapchallenge",
-  "url": "https://play.google.com/store/apps/details?id=com.unscripted.gojotapchallenge",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Romain Bitard",
-  "rating": 4.43,
-  "rating_count": "109",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/jujutsu_kaisen/gp_com.unscripted.gojotapchallenge/icon.jpg",
-  "shots": [
-   "images/jujutsu_kaisen/gp_com.unscripted.gojotapchallenge/shot1.jpg",
-   "images/jujutsu_kaisen/gp_com.unscripted.gojotapchallenge/shot2.jpg",
-   "images/jujutsu_kaisen/gp_com.unscripted.gojotapchallenge/shot3.jpg",
-   "images/jujutsu_kaisen/gp_com.unscripted.gojotapchallenge/shot4.jpg",
-   "images/jujutsu_kaisen/gp_com.unscripted.gojotapchallenge/shot5.jpg"
-  ],
-  "_idx": 90
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "Google Play",
-  "name": "Goku",
-  "id": "com.glistersoft.goku",
-  "url": "https://play.google.com/store/apps/details?id=com.glistersoft.goku",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Glister Soft",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/gp_com.glistersoft.goku/icon.jpg",
-  "shots": [
-   "images/dragon_ball/gp_com.glistersoft.goku/shot1.jpg",
-   "images/dragon_ball/gp_com.glistersoft.goku/shot2.jpg",
-   "images/dragon_ball/gp_com.glistersoft.goku/shot3.jpg",
-   "images/dragon_ball/gp_com.glistersoft.goku/shot4.jpg",
-   "images/dragon_ball/gp_com.glistersoft.goku/shot5.jpg"
-  ],
-  "_idx": 91
+  "_idx": 50
  },
  {
   "ip": "dragon_ball",
@@ -2738,7 +1533,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.kdnzxxif.qjdfikz/shot4.jpg",
    "images/dragon_ball/gp_com.kdnzxxif.qjdfikz/shot5.jpg"
   ],
-  "_idx": 92
+  "_idx": 51
  },
  {
   "ip": "dragon_ball",
@@ -2769,7 +1564,7 @@ window.APPS = [
    "images/dragon_ball/gp_fvrgames.dragon.ballfive/shot4.jpg",
    "images/dragon_ball/gp_fvrgames.dragon.ballfive/shot5.jpg"
   ],
-  "_idx": 93
+  "_idx": 52
  },
  {
   "ip": "jujutsu_kaisen",
@@ -2800,91 +1595,7 @@ window.APPS = [
    "images/jujutsu_kaisen/gp_com.bilibilihk.jujutsuphanparagp/shot4.jpg",
    "images/jujutsu_kaisen/gp_com.bilibilihk.jujutsuphanparagp/shot5.jpg"
   ],
-  "_idx": 94
- },
- {
-  "ip": "demon_slayer",
-  "ip_zh": "鬼灭之刃",
-  "platform": "Google Play",
-  "name": "Little Inferno (小小煉獄)",
-  "id": "com.littleinferno.google",
-  "url": "https://play.google.com/store/apps/details?id=com.littleinferno.google",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Tomorrow Corporation",
-  "rating": 4.86,
-  "rating_count": "16286",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/demon_slayer/gp_com.littleinferno.google/icon.jpg",
-  "shots": [],
-  "_idx": 95
- },
- {
-  "ip": "bleach",
-  "ip_zh": "死神",
-  "platform": "Google Play",
-  "name": "MU: Soul Reaper",
-  "id": "com.mr2omen.and",
-  "url": "https://play.google.com/store/apps/details?id=com.mr2omen.and",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "9RING",
-  "rating": 2.76,
-  "rating_count": "343",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/bleach/gp_com.mr2omen.and/icon.jpg",
-  "shots": [
-   "images/bleach/gp_com.mr2omen.and/shot1.jpg",
-   "images/bleach/gp_com.mr2omen.and/shot2.jpg",
-   "images/bleach/gp_com.mr2omen.and/shot3.jpg",
-   "images/bleach/gp_com.mr2omen.and/shot4.jpg",
-   "images/bleach/gp_com.mr2omen.and/shot5.jpg"
-  ],
-  "_idx": 96
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "Nami Nami - Water Filling Game",
-  "id": "com.shimateku.cup_overflow",
-  "url": "https://play.google.com/store/apps/details?id=com.shimateku.cup_overflow",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "シマテク",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.shimateku.cup_overflow/icon.jpg",
-  "shots": [
-   "images/one_piece/gp_com.shimateku.cup_overflow/shot1.jpg",
-   "images/one_piece/gp_com.shimateku.cup_overflow/shot2.jpg",
-   "images/one_piece/gp_com.shimateku.cup_overflow/shot3.jpg",
-   "images/one_piece/gp_com.shimateku.cup_overflow/shot4.jpg",
-   "images/one_piece/gp_com.shimateku.cup_overflow/shot5.jpg"
-  ],
-  "_idx": 97
+  "_idx": 53
  },
  {
   "ip": "naruto",
@@ -2914,7 +1625,7 @@ window.APPS = [
    "images/naruto/gp_naruto.shippuden.andgame.google.sa/shot4.jpg",
    "images/naruto/gp_naruto.shippuden.andgame.google.sa/shot5.jpg"
   ],
-  "_idx": 98
+  "_idx": 54
  },
  {
   "ip": "naruto",
@@ -2938,7 +1649,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_naruto.slugfest.andgame.thailand.google/icon.jpg",
   "shots": [],
-  "_idx": 99
+  "_idx": 55
  },
  {
   "ip": "naruto",
@@ -2968,7 +1679,7 @@ window.APPS = [
    "images/naruto/gp_naruto.shippuden.andgame.google.na/shot4.jpg",
    "images/naruto/gp_naruto.shippuden.andgame.google.na/shot5.jpg"
   ],
-  "_idx": 100
+  "_idx": 56
  },
  {
   "ip": "naruto",
@@ -2992,7 +1703,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_naruto.shippuden.andgame.google/icon.jpg",
   "shots": [],
-  "_idx": 101
+  "_idx": 57
  },
  {
   "ip": "naruto",
@@ -3023,7 +1734,7 @@ window.APPS = [
    "images/naruto/gp_gg.sekai.nnc/shot4.jpg",
    "images/naruto/gp_gg.sekai.nnc/shot5.jpg"
   ],
-  "_idx": 102
+  "_idx": 58
  },
  {
   "ip": "naruto",
@@ -3051,7 +1762,7 @@ window.APPS = [
    "images/naruto/gp_gg.sekai.beta.nncs/shot2.jpg",
    "images/naruto/gp_gg.sekai.beta.nncs/shot3.jpg"
   ],
-  "_idx": 103
+  "_idx": 59
  },
  {
   "ip": "naruto",
@@ -3082,38 +1793,94 @@ window.APPS = [
    "images/naruto/gp_com.bandainamcoent.ultimateninjastorm/shot4.jpg",
    "images/naruto/gp_com.bandainamcoent.ultimateninjastorm/shot5.jpg"
   ],
-  "_idx": 104
+  "_idx": 60
  },
  {
-  "ip": "demon_slayer",
-  "ip_zh": "鬼灭之刃",
+  "ip": "naruto",
+  "ip_zh": "火影忍者",
   "platform": "Google Play",
-  "name": "Nezuko Tanjiro Adventure",
-  "id": "com.JFGaming.KamadoTanjiroNezukoSwordAdventureTime",
-  "url": "https://play.google.com/store/apps/details?id=com.JFGaming.KamadoTanjiroNezukoSwordAdventureTime",
+  "name": "Ninja Crisis: Akatsuki",
+  "id": "com.shinobi.gpabraid",
+  "url": "https://play.google.com/store/apps/details?id=com.shinobi.gpabraid",
   "regions": [
-   "台湾",
-   "美国",
-   "香港"
+   "美国"
   ],
   "release_date": "",
   "sort_key": "",
-  "developer": "JF GaminG",
-  "rating": 3.55,
-  "rating_count": "613",
+  "developer": "Funimaters",
+  "rating": 2.8,
+  "rating_count": "179",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
   "tags": [],
-  "icon": "images/demon_slayer/gp_com.JFGaming.KamadoTanjiroNezukoSwordAdventureTime/icon.jpg",
+  "icon": "images/naruto/gp_com.shinobi.gpabraid/icon.jpg",
   "shots": [
-   "images/demon_slayer/gp_com.JFGaming.KamadoTanjiroNezukoSwordAdventureTime/shot1.jpg",
-   "images/demon_slayer/gp_com.JFGaming.KamadoTanjiroNezukoSwordAdventureTime/shot2.jpg",
-   "images/demon_slayer/gp_com.JFGaming.KamadoTanjiroNezukoSwordAdventureTime/shot3.jpg",
-   "images/demon_slayer/gp_com.JFGaming.KamadoTanjiroNezukoSwordAdventureTime/shot4.jpg",
-   "images/demon_slayer/gp_com.JFGaming.KamadoTanjiroNezukoSwordAdventureTime/shot5.jpg"
+   "images/naruto/gp_com.shinobi.gpabraid/shot1.jpg",
+   "images/naruto/gp_com.shinobi.gpabraid/shot2.jpg",
+   "images/naruto/gp_com.shinobi.gpabraid/shot3.jpg",
+   "images/naruto/gp_com.shinobi.gpabraid/shot4.jpg",
+   "images/naruto/gp_com.shinobi.gpabraid/shot5.jpg"
   ],
-  "_idx": 105
+  "_idx": 61
+ },
+ {
+  "ip": "naruto",
+  "ip_zh": "火影忍者",
+  "platform": "Google Play",
+  "name": "Ninja Squad：Casual Pixel RPG",
+  "id": "com.kdjngrej.xcnbjq",
+  "url": "https://play.google.com/store/apps/details?id=com.kdjngrej.xcnbjq",
+  "regions": [
+   "美国"
+  ],
+  "release_date": "",
+  "sort_key": "",
+  "developer": "Azalee Webbery",
+  "rating": 4.67,
+  "rating_count": "3074",
+  "price": "Free",
+  "is_official": false,
+  "link_dead": false,
+  "tags": [],
+  "icon": "images/naruto/gp_com.kdjngrej.xcnbjq/icon.jpg",
+  "shots": [
+   "images/naruto/gp_com.kdjngrej.xcnbjq/shot1.jpg",
+   "images/naruto/gp_com.kdjngrej.xcnbjq/shot2.jpg",
+   "images/naruto/gp_com.kdjngrej.xcnbjq/shot3.jpg",
+   "images/naruto/gp_com.kdjngrej.xcnbjq/shot4.jpg",
+   "images/naruto/gp_com.kdjngrej.xcnbjq/shot5.jpg"
+  ],
+  "_idx": 62
+ },
+ {
+  "ip": "naruto",
+  "ip_zh": "火影忍者",
+  "platform": "Google Play",
+  "name": "Ninjya Academy: Shadow Ops",
+  "id": "com.shadowoops.and",
+  "url": "https://play.google.com/store/apps/details?id=com.shadowoops.and",
+  "regions": [
+   "美国"
+  ],
+  "release_date": "",
+  "sort_key": "",
+  "developer": "Nolrapzumhap Yoelruta",
+  "rating": 4.79,
+  "rating_count": "4206",
+  "price": "Free",
+  "is_official": false,
+  "link_dead": false,
+  "tags": [],
+  "icon": "images/naruto/gp_com.shadowoops.and/icon.jpg",
+  "shots": [
+   "images/naruto/gp_com.shadowoops.and/shot1.jpg",
+   "images/naruto/gp_com.shadowoops.and/shot2.jpg",
+   "images/naruto/gp_com.shadowoops.and/shot3.jpg",
+   "images/naruto/gp_com.shadowoops.and/shot4.jpg",
+   "images/naruto/gp_com.shadowoops.and/shot5.jpg"
+  ],
+  "_idx": 63
  },
  {
   "ip": "one_piece",
@@ -3144,7 +1911,7 @@ window.APPS = [
    "images/one_piece/gp_com.bandainamcoent.opbrww/shot4.jpg",
    "images/one_piece/gp_com.bandainamcoent.opbrww/shot5.jpg"
   ],
-  "_idx": 106
+  "_idx": 64
  },
  {
   "ip": "one_piece",
@@ -3175,7 +1942,7 @@ window.APPS = [
    "images/one_piece/gp_com.namcobandaigames.spmoja010E/shot4.jpg",
    "images/one_piece/gp_com.namcobandaigames.spmoja010E/shot5.jpg"
   ],
-  "_idx": 107
+  "_idx": 65
  },
  {
   "ip": "one_piece",
@@ -3206,7 +1973,7 @@ window.APPS = [
    "images/one_piece/gp_com.bandainamcoent.op_restaurant/shot4.jpg",
    "images/one_piece/gp_com.bandainamcoent.op_restaurant/shot5.jpg"
   ],
-  "_idx": 108
+  "_idx": 66
  },
  {
   "ip": "dragon_ball",
@@ -3235,32 +2002,36 @@ window.APPS = [
    "images/dragon_ball/gp_com.mdkwujdf.qkfhjz/shot4.jpg",
    "images/dragon_ball/gp_com.mdkwujdf.qkfhjz/shot5.jpg"
   ],
-  "_idx": 109
+  "_idx": 67
  },
  {
-  "ip": "pokemon",
-  "ip_zh": "宝可梦",
+  "ip": "one_piece",
+  "ip_zh": "海贼王",
   "platform": "Google Play",
-  "name": "Pikachu Cổ Điển",
-  "id": "com.onet.plus",
-  "url": "https://play.google.com/store/apps/details?id=com.onet.plus",
+  "name": "Pirate King Saga",
+  "id": "com.zsagamge.alsrgsh",
+  "url": "https://play.google.com/store/apps/details?id=com.zsagamge.alsrgsh",
   "regions": [
-   "台湾",
-   "美国",
-   "香港"
+   "美国"
   ],
   "release_date": "",
   "sort_key": "",
-  "developer": "Dass Studio",
-  "rating": 4.83,
-  "rating_count": "34238",
+  "developer": "JouliaSoft",
+  "rating": 4.37,
+  "rating_count": "3086",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
   "tags": [],
-  "icon": "images/pokemon/gp_com.onet.plus/icon.jpg",
-  "shots": [],
-  "_idx": 110
+  "icon": "images/one_piece/gp_com.zsagamge.alsrgsh/icon.jpg",
+  "shots": [
+   "images/one_piece/gp_com.zsagamge.alsrgsh/shot1.jpg",
+   "images/one_piece/gp_com.zsagamge.alsrgsh/shot2.jpg",
+   "images/one_piece/gp_com.zsagamge.alsrgsh/shot3.jpg",
+   "images/one_piece/gp_com.zsagamge.alsrgsh/shot4.jpg",
+   "images/one_piece/gp_com.zsagamge.alsrgsh/shot5.jpg"
+  ],
+  "_idx": 68
  },
  {
   "ip": "pokemon",
@@ -3291,7 +2062,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemoncafemix/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemoncafemix/shot5.jpg"
   ],
-  "_idx": 111
+  "_idx": 69
  },
  {
   "ip": "pokemon",
@@ -3322,7 +2093,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonchampions/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonchampions/shot5.jpg"
   ],
-  "_idx": 112
+  "_idx": 70
  },
  {
   "ip": "pokemon",
@@ -3353,7 +2124,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonfriends/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonfriends/shot5.jpg"
   ],
-  "_idx": 113
+  "_idx": 71
  },
  {
   "ip": "pokemon",
@@ -3384,7 +2155,7 @@ window.APPS = [
    "images/pokemon/gp_com.nianticlabs.pokemongo/shot4.jpg",
    "images/pokemon/gp_com.nianticlabs.pokemongo/shot5.jpg"
   ],
-  "_idx": 114
+  "_idx": 72
  },
  {
   "ip": "pokemon",
@@ -3408,7 +2179,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/pokemon/gp_jp.pokemon.pokemongoita/icon.jpg",
   "shots": [],
-  "_idx": 115
+  "_idx": 73
  },
  {
   "ip": "pokemon",
@@ -3439,7 +2210,7 @@ window.APPS = [
    "images/pokemon/gp_com.dena.a12026418/shot4.jpg",
    "images/pokemon/gp_com.dena.a12026418/shot5.jpg"
   ],
-  "_idx": 116
+  "_idx": 74
  },
  {
   "ip": "pokemon",
@@ -3470,7 +2241,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonquest/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonquest/shot5.jpg"
   ],
-  "_idx": 117
+  "_idx": 75
  },
  {
   "ip": "pokemon",
@@ -3501,7 +2272,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.poketoru/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.poketoru/shot5.jpg"
   ],
-  "_idx": 118
+  "_idx": 76
  },
  {
   "ip": "pokemon",
@@ -3532,7 +2303,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonsleep/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonsleep/shot5.jpg"
   ],
-  "_idx": 119
+  "_idx": 77
  },
  {
   "ip": "pokemon",
@@ -3563,7 +2334,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonsmile/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonsmile/shot5.jpg"
   ],
-  "_idx": 120
+  "_idx": 78
  },
  {
   "ip": "pokemon",
@@ -3593,7 +2364,7 @@ window.APPS = [
    "images/pokemon/gp_com.pokemon.pokemontcgl/shot4.jpg",
    "images/pokemon/gp_com.pokemon.pokemontcgl/shot5.jpg"
   ],
-  "_idx": 121
+  "_idx": 79
  },
  {
   "ip": "pokemon",
@@ -3624,7 +2395,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemontcgp/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemontcgp/shot5.jpg"
   ],
-  "_idx": 122
+  "_idx": 80
  },
  {
   "ip": "pokemon",
@@ -3655,7 +2426,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonunite/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonunite/shot5.jpg"
   ],
-  "_idx": 123
+  "_idx": 81
  },
  {
   "ip": "pokemon",
@@ -3686,37 +2457,65 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.koiking/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.koiking/shot5.jpg"
   ],
-  "_idx": 124
+  "_idx": 82
  },
  {
-  "ip": "demon_slayer",
-  "ip_zh": "鬼灭之刃",
+  "ip": "naruto",
+  "ip_zh": "火影忍者",
   "platform": "Google Play",
-  "name": "RENGOKU: Hellgate Pachinko",
-  "id": "com.rengoku.app",
-  "url": "https://play.google.com/store/apps/details?id=com.rengoku.app",
+  "name": "Pride of Nindo",
+  "id": "com.prideofnindo.gp",
+  "url": "https://play.google.com/store/apps/details?id=com.prideofnindo.gp",
   "regions": [
-   "台湾",
    "美国"
   ],
   "release_date": "",
   "sort_key": "",
-  "developer": "Fuji Bit",
-  "rating": "",
-  "rating_count": "",
+  "developer": "VJOY Global",
+  "rating": 4.56,
+  "rating_count": "61779",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
   "tags": [],
-  "icon": "images/demon_slayer/gp_com.rengoku.app/icon.jpg",
+  "icon": "images/naruto/gp_com.prideofnindo.gp/icon.jpg",
   "shots": [
-   "images/demon_slayer/gp_com.rengoku.app/shot1.jpg",
-   "images/demon_slayer/gp_com.rengoku.app/shot2.jpg",
-   "images/demon_slayer/gp_com.rengoku.app/shot3.jpg",
-   "images/demon_slayer/gp_com.rengoku.app/shot4.jpg",
-   "images/demon_slayer/gp_com.rengoku.app/shot5.jpg"
+   "images/naruto/gp_com.prideofnindo.gp/shot1.jpg",
+   "images/naruto/gp_com.prideofnindo.gp/shot2.jpg",
+   "images/naruto/gp_com.prideofnindo.gp/shot3.jpg",
+   "images/naruto/gp_com.prideofnindo.gp/shot4.jpg",
+   "images/naruto/gp_com.prideofnindo.gp/shot5.jpg"
   ],
-  "_idx": 125
+  "_idx": 83
+ },
+ {
+  "ip": "naruto",
+  "ip_zh": "火影忍者",
+  "platform": "Google Play",
+  "name": "Sage's Path: Convergence",
+  "id": "com.sage.path",
+  "url": "https://play.google.com/store/apps/details?id=com.sage.path",
+  "regions": [
+   "美国"
+  ],
+  "release_date": "",
+  "sort_key": "",
+  "developer": "Gwillz Limited",
+  "rating": 3.17,
+  "rating_count": "1133",
+  "price": "Free",
+  "is_official": false,
+  "link_dead": false,
+  "tags": [],
+  "icon": "images/naruto/gp_com.sage.path/icon.jpg",
+  "shots": [
+   "images/naruto/gp_com.sage.path/shot1.jpg",
+   "images/naruto/gp_com.sage.path/shot2.jpg",
+   "images/naruto/gp_com.sage.path/shot3.jpg",
+   "images/naruto/gp_com.sage.path/shot4.jpg",
+   "images/naruto/gp_com.sage.path/shot5.jpg"
+  ],
+  "_idx": 84
  },
  {
   "ip": "dragon_ball",
@@ -3726,9 +2525,7 @@ window.APPS = [
   "id": "com.wehjdsk.pjrkldshj",
   "url": "https://play.google.com/store/apps/details?id=com.wehjdsk.pjrkldshj",
   "regions": [
-   "台湾",
-   "美国",
-   "香港"
+   "美国"
   ],
   "release_date": "",
   "sort_key": "",
@@ -3747,7 +2544,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.wehjdsk.pjrkldshj/shot4.jpg",
    "images/dragon_ball/gp_com.wehjdsk.pjrkldshj/shot5.jpg"
   ],
-  "_idx": 126
+  "_idx": 85
  },
  {
   "ip": "dragon_ball",
@@ -3778,35 +2575,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.nefejskl.owqfnfks/shot4.jpg",
    "images/dragon_ball/gp_com.nefejskl.owqfnfks/shot5.jpg"
   ],
-  "_idx": 127
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "Google Play",
-  "name": "Saiyan PSP Mods",
-  "id": "com.tagteam.saiyanmods",
-  "url": "https://play.google.com/store/apps/details?id=com.tagteam.saiyanmods",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Andro Z Games",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/gp_com.tagteam.saiyanmods/icon.jpg",
-  "shots": [
-   "images/dragon_ball/gp_com.tagteam.saiyanmods/shot1.jpg",
-   "images/dragon_ball/gp_com.tagteam.saiyanmods/shot2.jpg",
-   "images/dragon_ball/gp_com.tagteam.saiyanmods/shot3.jpg"
-  ],
-  "_idx": 128
+  "_idx": 86
  },
  {
   "ip": "dragon_ball",
@@ -3836,156 +2605,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.nhp.saiyanstickmanfury/shot4.jpg",
    "images/dragon_ball/gp_com.nhp.saiyanstickmanfury/shot5.jpg"
   ],
-  "_idx": 129
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "Google Play",
-  "name": "Sakura Blast: Block Puzzle",
-  "id": "com.baebullastudio.sakurablast",
-  "url": "https://play.google.com/store/apps/details?id=com.baebullastudio.sakurablast",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Baebulla Studio",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/gp_com.baebullastudio.sakurablast/icon.jpg",
-  "shots": [
-   "images/naruto/gp_com.baebullastudio.sakurablast/shot1.jpg",
-   "images/naruto/gp_com.baebullastudio.sakurablast/shot2.jpg",
-   "images/naruto/gp_com.baebullastudio.sakurablast/shot3.jpg",
-   "images/naruto/gp_com.baebullastudio.sakurablast/shot4.jpg",
-   "images/naruto/gp_com.baebullastudio.sakurablast/shot5.jpg"
-  ],
-  "_idx": 130
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "Google Play",
-  "name": "Sakura Hearts: Anime Dress Up",
-  "id": "com.gilles.sakurahearts",
-  "url": "https://play.google.com/store/apps/details?id=com.gilles.sakurahearts",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Soft_Logic",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/gp_com.gilles.sakurahearts/icon.jpg",
-  "shots": [
-   "images/naruto/gp_com.gilles.sakurahearts/shot1.jpg",
-   "images/naruto/gp_com.gilles.sakurahearts/shot2.jpg",
-   "images/naruto/gp_com.gilles.sakurahearts/shot3.jpg",
-   "images/naruto/gp_com.gilles.sakurahearts/shot4.jpg",
-   "images/naruto/gp_com.gilles.sakurahearts/shot5.jpg"
-  ],
-  "_idx": 131
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "Google Play",
-  "name": "Sakura Match",
-  "id": "com.sakura.ahufic.ojkoj",
-  "url": "https://play.google.com/store/apps/details?id=com.sakura.ahufic.ojkoj",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "KDECPU",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/gp_com.sakura.ahufic.ojkoj/icon.jpg",
-  "shots": [
-   "images/naruto/gp_com.sakura.ahufic.ojkoj/shot1.jpg",
-   "images/naruto/gp_com.sakura.ahufic.ojkoj/shot2.jpg",
-   "images/naruto/gp_com.sakura.ahufic.ojkoj/shot3.jpg",
-   "images/naruto/gp_com.sakura.ahufic.ojkoj/shot4.jpg"
-  ],
-  "_idx": 132
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "Google Play",
-  "name": "SAKURA School Simulator",
-  "id": "jp.garud.ssimulator",
-  "url": "https://play.google.com/store/apps/details?id=jp.garud.ssimulator",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "GARUSOFT K.K.",
-  "rating": 4.46,
-  "rating_count": "3162790",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/gp_jp.garud.ssimulator/icon.jpg",
-  "shots": [
-   "images/naruto/gp_jp.garud.ssimulator/shot1.jpg",
-   "images/naruto/gp_jp.garud.ssimulator/shot2.jpg",
-   "images/naruto/gp_jp.garud.ssimulator/shot3.jpg",
-   "images/naruto/gp_jp.garud.ssimulator/shot4.jpg",
-   "images/naruto/gp_jp.garud.ssimulator/shot5.jpg"
-  ],
-  "_idx": 133
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "Google Play",
-  "name": "Sakura Tile Match",
-  "id": "com.game.sakuratilematch",
-  "url": "https://play.google.com/store/apps/details?id=com.game.sakuratilematch",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Game Lift Limited",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/gp_com.game.sakuratilematch/icon.jpg",
-  "shots": [
-   "images/naruto/gp_com.game.sakuratilematch/shot1.jpg",
-   "images/naruto/gp_com.game.sakuratilematch/shot2.jpg",
-   "images/naruto/gp_com.game.sakuratilematch/shot3.jpg",
-   "images/naruto/gp_com.game.sakuratilematch/shot4.jpg",
-   "images/naruto/gp_com.game.sakuratilematch/shot5.jpg"
-  ],
-  "_idx": 134
+  "_idx": 87
  },
  {
   "ip": "naruto",
@@ -4015,7 +2635,7 @@ window.APPS = [
    "images/naruto/gp_com.octavepixma.sasukeninja/shot3.jpg",
    "images/naruto/gp_com.octavepixma.sasukeninja/shot4.jpg"
   ],
-  "_idx": 135
+  "_idx": 88
  },
  {
   "ip": "naruto",
@@ -4046,7 +2666,7 @@ window.APPS = [
    "images/naruto/gp_com.lessatapo.craft1man.ninjaadventure/shot4.jpg",
    "images/naruto/gp_com.lessatapo.craft1man.ninjaadventure/shot5.jpg"
   ],
-  "_idx": 136
+  "_idx": 89
  },
  {
   "ip": "naruto",
@@ -4077,37 +2697,64 @@ window.APPS = [
    "images/naruto/gp_com.craftworld.craft.ninja.hero/shot4.jpg",
    "images/naruto/gp_com.craftworld.craft.ninja.hero/shot5.jpg"
   ],
-  "_idx": 137
+  "_idx": 90
  },
  {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
+  "ip": "naruto",
+  "ip_zh": "火影忍者",
   "platform": "Google Play",
-  "name": "Shenron E-Games",
-  "id": "com.shenrongames.crossfitshenron",
-  "url": "https://play.google.com/store/apps/details?id=com.shenrongames.crossfitshenron",
+  "name": "Shadow Samurai",
+  "id": "com.emperorsoft.shadowsamurai",
+  "url": "https://play.google.com/store/apps/details?id=com.emperorsoft.shadowsamurai",
   "regions": [
-   "台湾",
    "美国"
   ],
   "release_date": "",
   "sort_key": "",
-  "developer": "Terrisse",
-  "rating": "",
-  "rating_count": "",
+  "developer": "Target Car",
+  "rating": 4.49,
+  "rating_count": "8963",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
   "tags": [],
-  "icon": "images/dragon_ball/gp_com.shenrongames.crossfitshenron/icon.jpg",
+  "icon": "images/naruto/gp_com.emperorsoft.shadowsamurai/icon.jpg",
   "shots": [
-   "images/dragon_ball/gp_com.shenrongames.crossfitshenron/shot1.jpg",
-   "images/dragon_ball/gp_com.shenrongames.crossfitshenron/shot2.jpg",
-   "images/dragon_ball/gp_com.shenrongames.crossfitshenron/shot3.jpg",
-   "images/dragon_ball/gp_com.shenrongames.crossfitshenron/shot4.jpg",
-   "images/dragon_ball/gp_com.shenrongames.crossfitshenron/shot5.jpg"
+   "images/naruto/gp_com.emperorsoft.shadowsamurai/shot1.jpg",
+   "images/naruto/gp_com.emperorsoft.shadowsamurai/shot2.jpg",
+   "images/naruto/gp_com.emperorsoft.shadowsamurai/shot3.jpg",
+   "images/naruto/gp_com.emperorsoft.shadowsamurai/shot4.jpg",
+   "images/naruto/gp_com.emperorsoft.shadowsamurai/shot5.jpg"
   ],
-  "_idx": 138
+  "_idx": 91
+ },
+ {
+  "ip": "one_piece",
+  "ip_zh": "海贼王",
+  "platform": "Google Play",
+  "name": "She Awakens Two Devil Fruits",
+  "id": "appjk.ikyr.j6hz",
+  "url": "https://play.google.com/store/apps/details?id=appjk.ikyr.j6hz",
+  "regions": [
+   "美国"
+  ],
+  "release_date": "",
+  "sort_key": "",
+  "developer": "C & P",
+  "rating": 4.54,
+  "rating_count": "884",
+  "price": "Free",
+  "is_official": false,
+  "link_dead": false,
+  "tags": [],
+  "icon": "images/one_piece/gp_appjk.ikyr.j6hz/icon.jpg",
+  "shots": [
+   "images/one_piece/gp_appjk.ikyr.j6hz/shot1.jpg",
+   "images/one_piece/gp_appjk.ikyr.j6hz/shot2.jpg",
+   "images/one_piece/gp_appjk.ikyr.j6hz/shot3.jpg",
+   "images/one_piece/gp_appjk.ikyr.j6hz/shot4.jpg"
+  ],
+  "_idx": 92
  },
  {
   "ip": "bleach",
@@ -4137,67 +2784,65 @@ window.APPS = [
    "images/bleach/gp_com.shigak.reckon/shot4.jpg",
    "images/bleach/gp_com.shigak.reckon/shot5.jpg"
   ],
-  "_idx": 139
+  "_idx": 93
  },
  {
-  "ip": "bleach",
-  "ip_zh": "死神",
+  "ip": "naruto",
+  "ip_zh": "火影忍者",
   "platform": "Google Play",
-  "name": "SHINIGAMI Soulkeeper Agency",
-  "id": "jp.interactive_studio.newshinigami",
-  "url": "https://play.google.com/store/apps/details?id=jp.interactive_studio.newshinigami",
+  "name": "Shinobi Karmic Weave",
+  "id": "com.weave.hykar",
+  "url": "https://play.google.com/store/apps/details?id=com.weave.hykar",
   "regions": [
-   "台湾",
    "美国"
   ],
   "release_date": "",
   "sort_key": "",
-  "developer": "Interactive Studio Inc.",
-  "rating": 4.89,
-  "rating_count": "83",
+  "developer": "dev6633",
+  "rating": 3.82,
+  "rating_count": "457",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
   "tags": [],
-  "icon": "images/bleach/gp_jp.interactive_studio.newshinigami/icon.jpg",
+  "icon": "images/naruto/gp_com.weave.hykar/icon.jpg",
   "shots": [
-   "images/bleach/gp_jp.interactive_studio.newshinigami/shot1.jpg",
-   "images/bleach/gp_jp.interactive_studio.newshinigami/shot2.jpg",
-   "images/bleach/gp_jp.interactive_studio.newshinigami/shot3.jpg",
-   "images/bleach/gp_jp.interactive_studio.newshinigami/shot4.jpg",
-   "images/bleach/gp_jp.interactive_studio.newshinigami/shot5.jpg"
+   "images/naruto/gp_com.weave.hykar/shot1.jpg",
+   "images/naruto/gp_com.weave.hykar/shot2.jpg",
+   "images/naruto/gp_com.weave.hykar/shot3.jpg",
+   "images/naruto/gp_com.weave.hykar/shot4.jpg",
+   "images/naruto/gp_com.weave.hykar/shot5.jpg"
   ],
-  "_idx": 140
+  "_idx": 94
  },
  {
-  "ip": "bleach",
-  "ip_zh": "死神",
+  "ip": "naruto",
+  "ip_zh": "火影忍者",
   "platform": "Google Play",
-  "name": "Soul Reaper",
-  "id": "com.soul.reaper",
-  "url": "https://play.google.com/store/apps/details?id=com.soul.reaper",
+  "name": "Shinobi Odyssey:Unveiled",
+  "id": "com.shodunveed.gp",
+  "url": "https://play.google.com/store/apps/details?id=com.shodunveed.gp",
   "regions": [
-   "台湾",
    "美国"
   ],
   "release_date": "",
   "sort_key": "",
-  "developer": "Casual Games For Fun",
-  "rating": 4.88,
-  "rating_count": "95",
+  "developer": "DAFU",
+  "rating": "",
+  "rating_count": "",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
   "tags": [],
-  "icon": "images/bleach/gp_com.soul.reaper/icon.jpg",
+  "icon": "images/naruto/gp_com.shodunveed.gp/icon.jpg",
   "shots": [
-   "images/bleach/gp_com.soul.reaper/shot1.jpg",
-   "images/bleach/gp_com.soul.reaper/shot2.jpg",
-   "images/bleach/gp_com.soul.reaper/shot3.jpg",
-   "images/bleach/gp_com.soul.reaper/shot4.jpg",
-   "images/bleach/gp_com.soul.reaper/shot5.jpg"
+   "images/naruto/gp_com.shodunveed.gp/shot1.jpg",
+   "images/naruto/gp_com.shodunveed.gp/shot2.jpg",
+   "images/naruto/gp_com.shodunveed.gp/shot3.jpg",
+   "images/naruto/gp_com.shodunveed.gp/shot4.jpg",
+   "images/naruto/gp_com.shodunveed.gp/shot5.jpg"
   ],
-  "_idx": 141
+  "_idx": 95
  },
  {
   "ip": "bleach",
@@ -4228,37 +2873,36 @@ window.APPS = [
    "images/bleach/gp_com.sourpe.treia/shot4.jpg",
    "images/bleach/gp_com.sourpe.treia/shot5.jpg"
   ],
-  "_idx": 142
+  "_idx": 96
  },
  {
-  "ip": "bleach",
-  "ip_zh": "死神",
+  "ip": "one_piece",
+  "ip_zh": "海贼王",
   "platform": "Google Play",
-  "name": "Soul Reaper: Hayatta Kal",
-  "id": "com.beytullah.soulreaper",
-  "url": "https://play.google.com/store/apps/details?id=com.beytullah.soulreaper",
+  "name": "Starry Seas: Dream",
+  "id": "com.starryaseas.idle",
+  "url": "https://play.google.com/store/apps/details?id=com.starryaseas.idle",
   "regions": [
-   "台湾",
    "美国"
   ],
   "release_date": "",
   "sort_key": "",
-  "developer": "YUNSOFT YAZILIM SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+  "developer": "ramonontoa",
   "rating": "",
   "rating_count": "",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
   "tags": [],
-  "icon": "images/bleach/gp_com.beytullah.soulreaper/icon.jpg",
+  "icon": "images/one_piece/gp_com.starryaseas.idle/icon.jpg",
   "shots": [
-   "images/bleach/gp_com.beytullah.soulreaper/shot1.jpg",
-   "images/bleach/gp_com.beytullah.soulreaper/shot2.jpg",
-   "images/bleach/gp_com.beytullah.soulreaper/shot3.jpg",
-   "images/bleach/gp_com.beytullah.soulreaper/shot4.jpg",
-   "images/bleach/gp_com.beytullah.soulreaper/shot5.jpg"
+   "images/one_piece/gp_com.starryaseas.idle/shot1.jpg",
+   "images/one_piece/gp_com.starryaseas.idle/shot2.jpg",
+   "images/one_piece/gp_com.starryaseas.idle/shot3.jpg",
+   "images/one_piece/gp_com.starryaseas.idle/shot4.jpg",
+   "images/one_piece/gp_com.starryaseas.idle/shot5.jpg"
   ],
-  "_idx": 143
+  "_idx": 97
  },
  {
   "ip": "dragon_ball",
@@ -4289,7 +2933,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.zgames.supergokuworld/shot4.jpg",
    "images/dragon_ball/gp_com.zgames.supergokuworld/shot5.jpg"
   ],
-  "_idx": 144
+  "_idx": 98
  },
  {
   "ip": "dragon_ball",
@@ -4316,7 +2960,35 @@ window.APPS = [
    "images/dragon_ball/gp_com.shpower.gp.hwk/shot2.jpg",
    "images/dragon_ball/gp_com.shpower.gp.hwk/shot3.jpg"
   ],
-  "_idx": 145
+  "_idx": 99
+ },
+ {
+  "ip": "one_piece",
+  "ip_zh": "海贼王",
+  "platform": "Google Play",
+  "name": "Treasure Legends: Sea Conquest",
+  "id": "com.legendsseaof.and",
+  "url": "https://play.google.com/store/apps/details?id=com.legendsseaof.and",
+  "regions": [
+   "美国"
+  ],
+  "release_date": "",
+  "sort_key": "",
+  "developer": "Ahmadjp",
+  "rating": "",
+  "rating_count": "",
+  "price": "Free",
+  "is_official": false,
+  "link_dead": false,
+  "tags": [],
+  "icon": "images/one_piece/gp_com.legendsseaof.and/icon.jpg",
+  "shots": [
+   "images/one_piece/gp_com.legendsseaof.and/shot1.jpg",
+   "images/one_piece/gp_com.legendsseaof.and/shot2.jpg",
+   "images/one_piece/gp_com.legendsseaof.and/shot3.jpg",
+   "images/one_piece/gp_com.legendsseaof.and/shot4.jpg"
+  ],
+  "_idx": 100
  },
  {
   "ip": "dragon_ball",
@@ -4346,7 +3018,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.fhgbfghj.aekq/shot4.jpg",
    "images/dragon_ball/gp_com.fhgbfghj.aekq/shot5.jpg"
   ],
-  "_idx": 146
+  "_idx": 101
  },
  {
   "ip": "dragon_ball",
@@ -4376,155 +3048,98 @@ window.APPS = [
    "images/dragon_ball/gp_dragon.battle.z.saiyan.goku.vs.moro/shot4.jpg",
    "images/dragon_ball/gp_dragon.battle.z.saiyan.goku.vs.moro/shot5.jpg"
   ],
-  "_idx": 147
+  "_idx": 102
  },
  {
   "ip": "dragon_ball",
   "ip_zh": "龙珠",
   "platform": "Google Play",
-  "name": "シン・悟空 VS 牛魔王",
-  "id": "com.garhijp.singokuvsgyumaou",
-  "url": "https://play.google.com/store/apps/details?id=com.garhijp.singokuvsgyumaou",
+  "name": "Zenith Hyper Clash",
+  "id": "zeni.chaojiz.com",
+  "url": "https://play.google.com/store/apps/details?id=zeni.chaojiz.com",
   "regions": [
-   "台湾",
-   "香港"
+   "美国"
   ],
   "release_date": "",
   "sort_key": "",
-  "developer": "ガルヒJAPAN株式会社",
+  "developer": "jika aku sengsara",
   "rating": "",
   "rating_count": "",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
   "tags": [],
-  "icon": "images/dragon_ball/gp_com.garhijp.singokuvsgyumaou/icon.jpg",
-  "shots": [],
-  "_idx": 148
+  "icon": "images/dragon_ball/gp_zeni.chaojiz.com/icon.jpg",
+  "shots": [
+   "images/dragon_ball/gp_zeni.chaojiz.com/shot1.jpg",
+   "images/dragon_ball/gp_zeni.chaojiz.com/shot2.jpg",
+   "images/dragon_ball/gp_zeni.chaojiz.com/shot3.jpg",
+   "images/dragon_ball/gp_zeni.chaojiz.com/shot4.jpg",
+   "images/dragon_ball/gp_zeni.chaojiz.com/shot5.jpg"
+  ],
+  "_idx": 103
  },
  {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
+  "ip": "one_piece",
+  "ip_zh": "海贼王",
   "platform": "Google Play",
-  "name": "少年悟空傳",
-  "id": "com.kpdzsy.xy",
-  "url": "https://play.google.com/store/apps/details?id=com.kpdzsy.xy",
+  "name": "大航海：冒險",
+  "id": "com.dhhai.mxian",
+  "url": "https://play.google.com/store/apps/details?id=com.dhhai.mxian",
   "regions": [
-   "台湾",
-   "香港"
+   "美国"
   ],
   "release_date": "",
   "sort_key": "",
-  "developer": "Moye Games, Ltd.",
-  "rating": 4.2,
-  "rating_count": "110",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/gp_com.kpdzsy.xy/icon.jpg",
-  "shots": [],
-  "_idx": 149
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "Google Play",
-  "name": "悟空与唐僧",
-  "id": "com.wkyts.mihuan",
-  "url": "https://play.google.com/store/apps/details?id=com.wkyts.mihuan",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Mihuan Limited",
+  "developer": "Drunken Authority",
   "rating": "",
   "rating_count": "",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
   "tags": [],
-  "icon": "images/dragon_ball/gp_com.wkyts.mihuan/icon.jpg",
-  "shots": [],
-  "_idx": 150
+  "icon": "images/one_piece/gp_com.dhhai.mxian/icon.jpg",
+  "shots": [
+   "images/one_piece/gp_com.dhhai.mxian/shot1.jpg",
+   "images/one_piece/gp_com.dhhai.mxian/shot2.jpg",
+   "images/one_piece/gp_com.dhhai.mxian/shot3.jpg",
+   "images/one_piece/gp_com.dhhai.mxian/shot4.jpg",
+   "images/one_piece/gp_com.dhhai.mxian/shot5.jpg"
+  ],
+  "_idx": 104
  },
  {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
+  "ip": "naruto",
+  "ip_zh": "火影忍者",
   "platform": "Google Play",
-  "name": "悟空與唐僧師父-妖怪哪裏逃",
-  "id": "com.fmobolove.fwukong1a",
-  "url": "https://play.google.com/store/apps/details?id=com.fmobolove.fwukong1a",
+  "name": "奧義集結：最強忍者",
+  "id": "com.yhlzj.mt",
+  "url": "https://play.google.com/store/apps/details?id=com.yhlzj.mt",
   "regions": [
-   "台湾",
-   "香港"
+   "美国"
   ],
   "release_date": "",
   "sort_key": "",
-  "developer": "Aou Games INC.",
+  "developer": "Yuejiang Technology Co., Ltd.",
   "rating": "",
   "rating_count": "",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
   "tags": [],
-  "icon": "images/dragon_ball/gp_com.fmobolove.fwukong1a/icon.jpg",
-  "shots": [],
-  "_idx": 151
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "Google Play",
-  "name": "悟空：八十一難",
-  "id": "com.magic.wukong",
-  "url": "https://play.google.com/store/apps/details?id=com.magic.wukong",
-  "regions": [
-   "台湾",
-   "香港"
+  "icon": "images/naruto/gp_com.yhlzj.mt/icon.jpg",
+  "shots": [
+   "images/naruto/gp_com.yhlzj.mt/shot1.jpg",
+   "images/naruto/gp_com.yhlzj.mt/shot2.jpg",
+   "images/naruto/gp_com.yhlzj.mt/shot3.jpg",
+   "images/naruto/gp_com.yhlzj.mt/shot4.jpg",
+   "images/naruto/gp_com.yhlzj.mt/shot5.jpg"
   ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Magic Pixel Studio",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/gp_com.magic.wukong/icon.jpg",
-  "shots": [],
-  "_idx": 152
+  "_idx": 105
  },
  {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "Google Play",
-  "name": "暗影神龍-古老酒館驚險交易",
-  "id": "supremacy.dragon.com",
-  "url": "https://play.google.com/store/apps/details?id=supremacy.dragon.com",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "T&D CC LLC",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/gp_supremacy.dragon.com/icon.jpg",
-  "shots": [],
-  "_idx": 153
- },
- {
-  "ip": "bleach",
-  "ip_zh": "死神",
+  "ip": "misc",
+  "ip_zh": "杂项",
   "platform": "Google Play",
   "name": "異界三國：死神契約",
   "id": "com.mover.twqyfhl",
@@ -4544,7 +3159,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.mover.twqyfhl/icon.jpg",
   "shots": [],
-  "_idx": 154
+  "_idx": 106
  },
  {
   "ip": "dragon_ball",
@@ -4567,55 +3182,13 @@ window.APPS = [
   "link_dead": false,
   "tags": [],
   "icon": "images/dragon_ball/gp_com.gdbw.auel/icon.jpg",
-  "shots": [],
-  "_idx": 155
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "Google Play",
-  "name": "神龙秘境-经典版本爆率全开，散人打宝地图无门槛",
-  "id": "com.fairy.secretion",
-  "url": "https://play.google.com/store/apps/details?id=com.fairy.secretion",
-  "regions": [
-   "台湾",
-   "香港"
+  "shots": [
+   "images/dragon_ball/gp_com.gdbw.auel/shot1.jpg",
+   "images/dragon_ball/gp_com.gdbw.auel/shot2.jpg",
+   "images/dragon_ball/gp_com.gdbw.auel/shot3.jpg",
+   "images/dragon_ball/gp_com.gdbw.auel/shot4.jpg",
+   "images/dragon_ball/gp_com.gdbw.auel/shot5.jpg"
   ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "JIASHENG INDUSTRIAL",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/gp_com.fairy.secretion/icon.jpg",
-  "shots": [],
-  "_idx": 156
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "航海王傳奇",
-  "id": "com.zsagamge.alsrgsh",
-  "url": "https://play.google.com/store/apps/details?id=com.zsagamge.alsrgsh",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "JouliaSoft",
-  "rating": 4.37,
-  "rating_count": "3086",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.zsagamge.alsrgsh/icon.jpg",
-  "shots": [],
-  "_idx": 157
+  "_idx": 107
  }
 ];
