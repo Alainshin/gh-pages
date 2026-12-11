@@ -570,12 +570,10 @@
       headers: { 'Content-Type': 'application/json', 'X-Admin-Token': tok },
       body: JSON.stringify({ platform: platform, id: aid })
     }).then(function (r) {
-      if (r.status === 401) { alert('Token 错误'); return null; }
-      if (!r.ok) { r.json().then(function (j) { alert('移除失败：' + (j.detail || r.status)); }); return null; }
-      return fetch('/api/apps').then(function (rr) { return rr.json(); });
-    }).then(function (apps) {
-      if (!apps) return;
-      APPS = apps;
+      if (r.status === 401) { alert('Token 错误'); return; }
+      if (!r.ok) { r.json().then(function (j) { alert('移除失败：' + (j.detail || r.status)); }); return; }
+      // 直接从内存移除并重渲染（不重新拉取，避免图片路径/闪烁）
+      APPS = APPS.filter(function (x) { return !(x.platform === platform && String(x.id) === String(aid)); });
       APPS.forEach(function (x, i) { x._idx = i; });
       renderList();
       window.scrollTo(0, savedY);
