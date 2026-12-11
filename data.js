@@ -33,36 +33,6 @@ window.APPS = [
   "ip": "naruto",
   "ip_zh": "火影忍者",
   "platform": "App Store",
-  "name": "Shinobi Legends: Ninja RPG",
-  "id": "6838739552",
-  "url": "https://apps.apple.com/us/app/shinobi-legends-ninja-rpg/id6838739552?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2026-12-08",
-  "sort_key": "2026-12-08",
-  "developer": "Felix Nguyen",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6838739552/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6838739552/shot1.jpg",
-   "images/naruto/ios_6838739552/shot2.jpg",
-   "images/naruto/ios_6838739552/shot3.jpg",
-   "images/naruto/ios_6838739552/shot4.jpg",
-   "images/naruto/ios_6838739552/shot5.jpg"
-  ],
-  "_idx": 1
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
   "name": "Ninja Souls: Rise Of Heroes",
   "id": "6793058646",
   "url": "https://apps.apple.com/us/app/ninja-souls-rise-of-heroes/id6793058646?uo=4",
@@ -87,7 +57,7 @@ window.APPS = [
    "images/naruto/ios_6793058646/shot4.jpg",
    "images/naruto/ios_6793058646/shot5.jpg"
   ],
-  "_idx": 2
+  "_idx": 1
  },
  {
   "ip": "digimon",
@@ -118,7 +88,7 @@ window.APPS = [
    "images/digimon/ios_6745321429/shot4.jpg",
    "images/digimon/ios_6745321429/shot5.jpg"
   ],
-  "_idx": 3
+  "_idx": 2
  },
  {
   "ip": "naruto",
@@ -147,7 +117,7 @@ window.APPS = [
    "images/naruto/ios_6823241473/shot3.jpg",
    "images/naruto/ios_6823241473/shot4.jpg"
   ],
-  "_idx": 4
+  "_idx": 3
  },
  {
   "ip": "bleach",
@@ -178,7 +148,7 @@ window.APPS = [
    "images/bleach/ios_6758332966/shot4.jpg",
    "images/bleach/ios_6758332966/shot5.jpg"
   ],
-  "_idx": 5
+  "_idx": 4
  },
  {
   "ip": "bleach",
@@ -207,7 +177,7 @@ window.APPS = [
    "images/bleach/ios_6747328897/shot4.jpg",
    "images/bleach/ios_6747328897/shot5.jpg"
   ],
-  "_idx": 6
+  "_idx": 5
  },
  {
   "ip": "one_piece",
@@ -235,7 +205,7 @@ window.APPS = [
    "images/one_piece/ios_6807320775/shot3.jpg",
    "images/one_piece/ios_6807320775/shot4.jpg"
   ],
-  "_idx": 7
+  "_idx": 6
  },
  {
   "ip": "naruto",
@@ -265,7 +235,7 @@ window.APPS = [
    "images/naruto/ios_6820983010/shot4.jpg",
    "images/naruto/ios_6820983010/shot5.jpg"
   ],
-  "_idx": 8
+  "_idx": 7
  },
  {
   "ip": "naruto",
@@ -295,7 +265,7 @@ window.APPS = [
    "images/naruto/ios_6821355754/shot4.jpg",
    "images/naruto/ios_6821355754/shot5.jpg"
   ],
-  "_idx": 9
+  "_idx": 8
  },
  {
   "ip": "naruto",
@@ -325,37 +295,7 @@ window.APPS = [
    "images/naruto/ios_6804319454/shot4.jpg",
    "images/naruto/ios_6804319454/shot5.jpg"
   ],
-  "_idx": 10
- },
- {
-  "ip": "jujutsu_kaisen",
-  "ip_zh": "咒术回战",
-  "platform": "App Store",
-  "name": "Cursed Grimwood Chase: Runner",
-  "id": "6788197831",
-  "url": "https://apps.apple.com/us/app/cursed-grimwood-chase-runner/id6788197831?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2026-10-01",
-  "sort_key": "2026-10-01",
-  "developer": "Jesus Manuel Estrella Guzman",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/jujutsu_kaisen/ios_6788197831/icon.jpg",
-  "shots": [
-   "images/jujutsu_kaisen/ios_6788197831/shot1.jpg",
-   "images/jujutsu_kaisen/ios_6788197831/shot2.jpg",
-   "images/jujutsu_kaisen/ios_6788197831/shot3.jpg",
-   "images/jujutsu_kaisen/ios_6788197831/shot4.jpg",
-   "images/jujutsu_kaisen/ios_6788197831/shot5.jpg"
-  ],
-  "_idx": 11
+  "_idx": 9
  },
  {
   "ip": "one_piece",
@@ -383,67 +323,7 @@ window.APPS = [
    "images/one_piece/ios_6803820100/shot3.jpg",
    "images/one_piece/ios_6803820100/shot4.jpg"
   ],
-  "_idx": 12
- },
- {
-  "ip": "jujutsu_kaisen",
-  "ip_zh": "咒术回战",
-  "platform": "App Store",
-  "name": "Cursed Carnival",
-  "id": "6807943973",
-  "url": "https://apps.apple.com/us/app/cursed-carnival/id6807943973?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2026-09-17",
-  "sort_key": "2026-09-17",
-  "developer": "Illan Knafou",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/jujutsu_kaisen/ios_6807943973/icon.jpg",
-  "shots": [
-   "images/jujutsu_kaisen/ios_6807943973/shot1.jpg",
-   "images/jujutsu_kaisen/ios_6807943973/shot2.jpg",
-   "images/jujutsu_kaisen/ios_6807943973/shot3.jpg",
-   "images/jujutsu_kaisen/ios_6807943973/shot4.jpg",
-   "images/jujutsu_kaisen/ios_6807943973/shot5.jpg"
-  ],
-  "_idx": 13
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Shinobi: Elemental Defense",
-  "id": "6796723888",
-  "url": "https://apps.apple.com/us/app/shinobi-elemental-defense/id6796723888?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2026-08-28",
-  "sort_key": "2026-08-28",
-  "developer": "Burak Gocegoz",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6796723888/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6796723888/shot1.jpg",
-   "images/naruto/ios_6796723888/shot2.jpg",
-   "images/naruto/ios_6796723888/shot3.jpg",
-   "images/naruto/ios_6796723888/shot4.jpg",
-   "images/naruto/ios_6796723888/shot5.jpg"
-  ],
-  "_idx": 14
+  "_idx": 10
  },
  {
   "ip": "jujutsu_kaisen",
@@ -473,7 +353,7 @@ window.APPS = [
    "images/jujutsu_kaisen/ios_6797452544/shot3.jpg",
    "images/jujutsu_kaisen/ios_6797452544/shot4.jpg"
   ],
-  "_idx": 15
+  "_idx": 11
  },
  {
   "ip": "digimon",
@@ -503,7 +383,7 @@ window.APPS = [
    "images/digimon/ios_6756247787/shot3.jpg",
    "images/digimon/ios_6756247787/shot4.jpg"
   ],
-  "_idx": 16
+  "_idx": 12
  },
  {
   "ip": "pokemon",
@@ -534,7 +414,7 @@ window.APPS = [
    "images/pokemon/ios_6741503079/shot4.jpg",
    "images/pokemon/ios_6741503079/shot5.jpg"
   ],
-  "_idx": 17
+  "_idx": 13
  },
  {
   "ip": "naruto",
@@ -565,7 +445,7 @@ window.APPS = [
    "images/naruto/ios_6745524419/shot4.jpg",
    "images/naruto/ios_6745524419/shot5.jpg"
   ],
-  "_idx": 18
+  "_idx": 14
  },
  {
   "ip": "naruto",
@@ -594,7 +474,7 @@ window.APPS = [
    "images/naruto/ios_6474729571/shot3.jpg",
    "images/naruto/ios_6474729571/shot4.jpg"
   ],
-  "_idx": 19
+  "_idx": 15
  },
  {
   "ip": "naruto",
@@ -623,7 +503,7 @@ window.APPS = [
    "images/naruto/ios_6745006459/shot3.jpg",
    "images/naruto/ios_6745006459/shot4.jpg"
   ],
-  "_idx": 20
+  "_idx": 16
  },
  {
   "ip": "bleach",
@@ -652,7 +532,7 @@ window.APPS = [
    "images/bleach/ios_6751220183/shot4.jpg",
    "images/bleach/ios_6751220183/shot5.jpg"
   ],
-  "_idx": 21
+  "_idx": 17
  },
  {
   "ip": "bleach",
@@ -682,7 +562,7 @@ window.APPS = [
    "images/bleach/ios_6745081346/shot4.jpg",
    "images/bleach/ios_6745081346/shot5.jpg"
   ],
-  "_idx": 22
+  "_idx": 18
  },
  {
   "ip": "bleach",
@@ -712,7 +592,7 @@ window.APPS = [
    "images/bleach/ios_6745937584/shot4.jpg",
    "images/bleach/ios_6745937584/shot5.jpg"
   ],
-  "_idx": 23
+  "_idx": 19
  },
  {
   "ip": "misc",
@@ -742,7 +622,7 @@ window.APPS = [
    "images/bleach/ios_6745937584/shot4.jpg",
    "images/bleach/ios_6745937584/shot5.jpg"
   ],
-  "_idx": 24
+  "_idx": 20
  },
  {
   "ip": "dragon_ball",
@@ -773,7 +653,7 @@ window.APPS = [
    "images/dragon_ball/ios_6744439943/shot4.jpg",
    "images/dragon_ball/ios_6744439943/shot5.jpg"
   ],
-  "_idx": 25
+  "_idx": 21
  },
  {
   "ip": "dragon_ball",
@@ -804,7 +684,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.bandainamcoent.dbgekishinsquadra/shot4.jpg",
    "images/dragon_ball/gp_com.bandainamcoent.dbgekishinsquadra/shot5.jpg"
   ],
-  "_idx": 26
+  "_idx": 22
  },
  {
   "ip": "pokemon",
@@ -834,7 +714,7 @@ window.APPS = [
    "images/pokemon/ios_6741408067/shot4.jpg",
    "images/pokemon/ios_6741408067/shot5.jpg"
   ],
-  "_idx": 27
+  "_idx": 23
  },
  {
   "ip": "naruto",
@@ -864,7 +744,7 @@ window.APPS = [
    "images/naruto/ios_6747274813/shot4.jpg",
    "images/naruto/ios_6747274813/shot5.jpg"
   ],
-  "_idx": 28
+  "_idx": 24
  },
  {
   "ip": "naruto",
@@ -893,96 +773,7 @@ window.APPS = [
    "images/naruto/ios_6747391989/shot3.jpg",
    "images/naruto/ios_6747391989/shot4.jpg"
   ],
-  "_idx": 29
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Shadow Ninja: Stealth Assassin",
-  "id": "6742402717",
-  "url": "https://apps.apple.com/us/app/shadow-ninja-stealth-assassin/id6742402717?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2025-06-27",
-  "sort_key": "2025-06-27",
-  "developer": "Mustafa Malik",
-  "rating": 2,
-  "rating_count": 1,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6742402717/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6742402717/shot1.jpg",
-   "images/naruto/ios_6742402717/shot2.jpg",
-   "images/naruto/ios_6742402717/shot3.jpg",
-   "images/naruto/ios_6742402717/shot4.jpg"
-  ],
-  "_idx": 30
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Takashi - Ninja Samurai Game",
-  "id": "6747706155",
-  "url": "https://apps.apple.com/us/app/takashi-ninja-samurai-game/id6747706155?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2025-06-25",
-  "sort_key": "2025-06-25",
-  "developer": "Horizon Games",
-  "rating": 4.65306,
-  "rating_count": 441,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6747706155/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6747706155/shot1.jpg",
-   "images/naruto/ios_6747706155/shot2.jpg",
-   "images/naruto/ios_6747706155/shot3.jpg",
-   "images/naruto/ios_6747706155/shot4.jpg",
-   "images/naruto/ios_6747706155/shot5.jpg"
-  ],
-  "_idx": 31
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Kaz Warrior 3: Shinobi Legend",
-  "id": "6740510870",
-  "url": "https://apps.apple.com/us/app/kaz-warrior-3-shinobi-legend/id6740510870?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2025-02-28",
-  "sort_key": "2025-02-28",
-  "developer": "THVIGOR SOFTWARE JOINT STOCK COMPANY",
-  "rating": 4.69388,
-  "rating_count": 98,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6740510870/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6740510870/shot1.jpg",
-   "images/naruto/ios_6740510870/shot2.jpg",
-   "images/naruto/ios_6740510870/shot3.jpg",
-   "images/naruto/ios_6740510870/shot4.jpg",
-   "images/naruto/ios_6740510870/shot5.jpg"
-  ],
-  "_idx": 32
+  "_idx": 25
  },
  {
   "ip": "one_piece",
@@ -1012,7 +803,7 @@ window.APPS = [
    "images/one_piece/ios_6670187787/shot4.jpg",
    "images/one_piece/ios_6670187787/shot5.jpg"
   ],
-  "_idx": 33
+  "_idx": 26
  },
  {
   "ip": "one_piece",
@@ -1042,7 +833,7 @@ window.APPS = [
    "images/one_piece/ios_6738653792/shot4.jpg",
    "images/one_piece/ios_6738653792/shot5.jpg"
   ],
-  "_idx": 34
+  "_idx": 27
  },
  {
   "ip": "jujutsu_kaisen",
@@ -1073,7 +864,7 @@ window.APPS = [
    "images/jujutsu_kaisen/ios_6475925341/shot4.jpg",
    "images/jujutsu_kaisen/ios_6475925341/shot5.jpg"
   ],
-  "_idx": 35
+  "_idx": 28
  },
  {
   "ip": "pokemon",
@@ -1104,7 +895,7 @@ window.APPS = [
    "images/pokemon/ios_6479970832/shot4.jpg",
    "images/pokemon/ios_6479970832/shot5.jpg"
   ],
-  "_idx": 36
+  "_idx": 29
  },
  {
   "ip": "one_piece",
@@ -1134,7 +925,7 @@ window.APPS = [
    "images/one_piece/ios_6479682163/shot4.jpg",
    "images/one_piece/ios_6479682163/shot5.jpg"
   ],
-  "_idx": 37
+  "_idx": 30
  },
  {
   "ip": "naruto",
@@ -1162,7 +953,7 @@ window.APPS = [
    "images/naruto/ios_6479512734/shot2.jpg",
    "images/naruto/ios_6479512734/shot3.jpg"
   ],
-  "_idx": 38
+  "_idx": 31
  },
  {
   "ip": "one_piece",
@@ -1192,127 +983,7 @@ window.APPS = [
    "images/one_piece/ios_6446805044/shot4.jpg",
    "images/one_piece/ios_6446805044/shot5.jpg"
   ],
-  "_idx": 39
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Shadow Of The Ninja Warrior",
-  "id": "6664061025",
-  "url": "https://apps.apple.com/us/app/shadow-of-the-ninja-warrior/id6664061025?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2024-08-27",
-  "sort_key": "2024-08-27",
-  "developer": "Farrukh Sair",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6664061025/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6664061025/shot1.jpg",
-   "images/naruto/ios_6664061025/shot2.jpg",
-   "images/naruto/ios_6664061025/shot3.jpg",
-   "images/naruto/ios_6664061025/shot4.jpg"
-  ],
-  "_idx": 40
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Ayzen - Shadow's Path",
-  "id": "6608976567",
-  "url": "https://apps.apple.com/us/app/ninja-ayzen-shadows-path/id6608976567?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2024-08-22",
-  "sort_key": "2024-08-22",
-  "developer": "ARHPEZ TECHNOLOGIES (PVT.) LIMITED",
-  "rating": 3,
-  "rating_count": 2,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6608976567/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6608976567/shot1.jpg",
-   "images/naruto/ios_6608976567/shot2.jpg",
-   "images/naruto/ios_6608976567/shot3.jpg",
-   "images/naruto/ios_6608976567/shot4.jpg",
-   "images/naruto/ios_6608976567/shot5.jpg"
-  ],
-  "_idx": 41
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Defenders : Cat Shinobi",
-  "id": "6479229586",
-  "url": "https://apps.apple.com/us/app/ninja-defenders-cat-shinobi/id6479229586?uo=4",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "2024-05-09",
-  "sort_key": "2024-05-09",
-  "developer": "cookapps",
-  "rating": 4.38845,
-  "rating_count": 381,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6479229586/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6479229586/shot1.jpg",
-   "images/naruto/ios_6479229586/shot2.jpg",
-   "images/naruto/ios_6479229586/shot3.jpg",
-   "images/naruto/ios_6479229586/shot4.jpg",
-   "images/naruto/ios_6479229586/shot5.jpg"
-  ],
-  "_idx": 42
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Warrior 2: Warzone & RPG",
-  "id": "1626216543",
-  "url": "https://apps.apple.com/us/app/ninja-warrior-2-warzone-rpg/id1626216543?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2024-03-15",
-  "sort_key": "2024-03-15",
-  "developer": "THVIGOR SOFTWARE JOINT STOCK COMPANY",
-  "rating": 4.62987,
-  "rating_count": 154,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1626216543/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1626216543/shot1.jpg",
-   "images/naruto/ios_1626216543/shot2.jpg",
-   "images/naruto/ios_1626216543/shot3.jpg",
-   "images/naruto/ios_1626216543/shot4.jpg",
-   "images/naruto/ios_1626216543/shot5.jpg"
-  ],
-  "_idx": 43
+  "_idx": 32
  },
  {
   "ip": "naruto",
@@ -1342,7 +1013,7 @@ window.APPS = [
    "images/naruto/ios_6475667180/shot4.jpg",
    "images/naruto/ios_6475667180/shot5.jpg"
   ],
-  "_idx": 44
+  "_idx": 33
  },
  {
   "ip": "digimon",
@@ -1371,7 +1042,7 @@ window.APPS = [
    "images/digimon/ios_1630691814/shot4.jpg",
    "images/digimon/ios_1630691814/shot5.jpg"
   ],
-  "_idx": 45
+  "_idx": 34
  },
  {
   "ip": "one_piece",
@@ -1400,7 +1071,7 @@ window.APPS = [
    "images/one_piece/ios_6463715971/shot4.jpg",
    "images/one_piece/ios_6463715971/shot5.jpg"
   ],
-  "_idx": 46
+  "_idx": 35
  },
  {
   "ip": "one_piece",
@@ -1429,66 +1100,7 @@ window.APPS = [
    "images/one_piece/ios_6452119815/shot4.jpg",
    "images/one_piece/ios_6452119815/shot5.jpg"
   ],
-  "_idx": 47
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "熱血忍者：放置養成",
-  "id": "6467179530",
-  "url": "https://apps.apple.com/hk/app/%E7%86%B1%E8%A1%80%E5%BF%8D%E8%80%85-%E6%94%BE%E7%BD%AE%E9%A4%8A%E6%88%90/id6467179530?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2023-11-08",
-  "sort_key": "2023-11-08",
-  "developer": "Dreamplaygames Inc.",
-  "rating": 3.58333,
-  "rating_count": 12,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6467179530/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6467179530/shot1.jpg",
-   "images/naruto/ios_6467179530/shot2.jpg",
-   "images/naruto/ios_6467179530/shot3.jpg",
-   "images/naruto/ios_6467179530/shot4.jpg",
-   "images/naruto/ios_6467179530/shot5.jpg"
-  ],
-  "_idx": 48
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Sakura High School Anime Girl",
-  "id": "6468666454",
-  "url": "https://apps.apple.com/us/app/sakura-high-school-anime-girl/id6468666454?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2023-10-05",
-  "sort_key": "2023-10-05",
-  "developer": "Fatima Rizwan",
-  "rating": 3.66667,
-  "rating_count": 3,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6468666454/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6468666454/shot1.jpg",
-   "images/naruto/ios_6468666454/shot2.jpg",
-   "images/naruto/ios_6468666454/shot3.jpg",
-   "images/naruto/ios_6468666454/shot4.jpg"
-  ],
-  "_idx": 49
+  "_idx": 36
  },
  {
   "ip": "naruto",
@@ -1518,7 +1130,7 @@ window.APPS = [
    "images/naruto/ios_6464289998/shot4.jpg",
    "images/naruto/ios_6464289998/shot5.jpg"
   ],
-  "_idx": 50
+  "_idx": 37
  },
  {
   "ip": "pokemon",
@@ -1549,37 +1161,7 @@ window.APPS = [
    "images/pokemon/ios_1579464667/shot4.jpg",
    "images/pokemon/ios_1579464667/shot5.jpg"
   ],
-  "_idx": 51
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Jump Master",
-  "id": "6449925066",
-  "url": "https://apps.apple.com/us/app/ninja-jump-master/id6449925066?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2023-06-30",
-  "sort_key": "2023-06-30",
-  "developer": "Asodariya Balkrushn",
-  "rating": 4.55238,
-  "rating_count": 840,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6449925066/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6449925066/shot1.jpg",
-   "images/naruto/ios_6449925066/shot2.jpg",
-   "images/naruto/ios_6449925066/shot3.jpg",
-   "images/naruto/ios_6449925066/shot4.jpg",
-   "images/naruto/ios_6449925066/shot5.jpg"
-  ],
-  "_idx": 52
+  "_idx": 38
  },
  {
   "ip": "one_piece",
@@ -1608,95 +1190,7 @@ window.APPS = [
    "images/one_piece/ios_6449770110/shot4.jpg",
    "images/one_piece/ios_6449770110/shot5.jpg"
   ],
-  "_idx": 53
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Shinobi Mmo - Rising",
-  "id": "6447063278",
-  "url": "https://apps.apple.com/us/app/shinobi-mmo-rising/id6447063278?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2023-04-14",
-  "sort_key": "2023-04-14",
-  "developer": "Vinicius Luduvique",
-  "rating": 4.55999,
-  "rating_count": 25,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6447063278/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6447063278/shot1.jpg",
-   "images/naruto/ios_6447063278/shot2.jpg",
-   "images/naruto/ios_6447063278/shot3.jpg",
-   "images/naruto/ios_6447063278/shot4.jpg"
-  ],
-  "_idx": 54
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Slicing Hero: Ninja Slice",
-  "id": "1665681064",
-  "url": "https://apps.apple.com/us/app/slicing-hero-ninja-slice/id1665681064?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2023-02-08",
-  "sort_key": "2023-02-08",
-  "developer": "ENDERUN BILISIM SANAYI VE DIS TICARET LIMITED SIRKETI",
-  "rating": 4.73865,
-  "rating_count": 45051,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1665681064/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1665681064/shot1.jpg",
-   "images/naruto/ios_1665681064/shot2.jpg",
-   "images/naruto/ios_1665681064/shot3.jpg",
-   "images/naruto/ios_1665681064/shot4.jpg"
-  ],
-  "_idx": 55
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "忍者龜：許瑞德的復仇",
-  "id": "6443475072",
-  "url": "https://apps.apple.com/hk/app/%E5%BF%8D%E8%80%85%E9%BE%9C-%E8%A8%B1%E7%91%9E%E5%BE%B7%E7%9A%84%E5%BE%A9%E4%BB%87/id6443475072?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2023-01-10",
-  "sort_key": "2023-01-10",
-  "developer": "Netflix, Inc.",
-  "rating": 4.62188,
-  "rating_count": 201,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6443475072/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6443475072/shot1.jpg",
-   "images/naruto/ios_6443475072/shot2.jpg",
-   "images/naruto/ios_6443475072/shot3.jpg",
-   "images/naruto/ios_6443475072/shot4.jpg",
-   "images/naruto/ios_6443475072/shot5.jpg"
-  ],
-  "_idx": 56
+  "_idx": 39
  },
  {
   "ip": "one_piece",
@@ -1726,7 +1220,7 @@ window.APPS = [
    "images/one_piece/ios_1660026803/shot4.jpg",
    "images/one_piece/ios_1660026803/shot5.jpg"
   ],
-  "_idx": 57
+  "_idx": 40
  },
  {
   "ip": "one_piece",
@@ -1754,99 +1248,7 @@ window.APPS = [
    "images/one_piece/ios_6444407009/shot2.jpg",
    "images/one_piece/ios_6444407009/shot3.jpg"
   ],
-  "_idx": 58
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Assassin - Stealth Game",
-  "id": "6444539889",
-  "url": "https://apps.apple.com/us/app/ninja-assassin-stealth-game/id6444539889?uo=4",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "2022-12-24",
-  "sort_key": "2022-12-24",
-  "developer": "Huai-Chih Hsiao",
-  "rating": 3.67857,
-  "rating_count": 28,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6444539889/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6444539889/shot1.jpg",
-   "images/naruto/ios_6444539889/shot2.jpg",
-   "images/naruto/ios_6444539889/shot3.jpg",
-   "images/naruto/ios_6444539889/shot4.jpg",
-   "images/naruto/ios_6444539889/shot5.jpg"
-  ],
-  "_idx": 59
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "忍者刺客 - 武士之战 隐蔽潜行游戏",
-  "id": "6444588649",
-  "url": "https://apps.apple.com/hk/app/%E5%BF%8D%E8%80%85%E5%88%BA%E5%AE%A2-%E6%AD%A6%E5%A3%AB%E4%B9%8B%E6%88%98-%E9%9A%90%E8%94%BD%E6%BD%9C%E8%A1%8C%E6%B8%B8%E6%88%8F/id6444588649?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2022-12-24",
-  "sort_key": "2022-12-24",
-  "developer": "Huai-Chih Hsiao",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6444588649/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6444588649/shot1.jpg",
-   "images/naruto/ios_6444588649/shot2.jpg",
-   "images/naruto/ios_6444588649/shot3.jpg",
-   "images/naruto/ios_6444588649/shot4.jpg",
-   "images/naruto/ios_6444588649/shot5.jpg"
-  ],
-  "_idx": 60
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Must Die",
-  "id": "1628517224",
-  "url": "https://apps.apple.com/us/app/ninja-must-die/id1628517224?uo=4",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "2022-12-13",
-  "sort_key": "2022-12-13",
-  "developer": "Pandada Games Limited",
-  "rating": 4.83394,
-  "rating_count": 6901,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1628517224/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1628517224/shot1.jpg",
-   "images/naruto/ios_1628517224/shot2.jpg",
-   "images/naruto/ios_1628517224/shot3.jpg",
-   "images/naruto/ios_1628517224/shot4.jpg",
-   "images/naruto/ios_1628517224/shot5.jpg"
-  ],
-  "_idx": 61
+  "_idx": 41
  },
  {
   "ip": "pokemon",
@@ -1875,184 +1277,7 @@ window.APPS = [
    "images/pokemon/ios_1557962344/shot4.jpg",
    "images/pokemon/ios_1557962344/shot5.jpg"
   ],
-  "_idx": 62
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Kunai Master: Ninja Assassin",
-  "id": "6443582515",
-  "url": "https://apps.apple.com/us/app/kunai-master-ninja-assassin/id6443582515?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2022-11-06",
-  "sort_key": "2022-11-06",
-  "developer": "AI GAMES FZ LLC",
-  "rating": 4.84456,
-  "rating_count": 6697,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6443582515/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6443582515/shot1.jpg",
-   "images/naruto/ios_6443582515/shot2.jpg",
-   "images/naruto/ios_6443582515/shot3.jpg",
-   "images/naruto/ios_6443582515/shot4.jpg",
-   "images/naruto/ios_6443582515/shot5.jpg"
-  ],
-  "_idx": 63
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Tales of Shinobi RPG Simulator",
-  "id": "6444045182",
-  "url": "https://apps.apple.com/us/app/tales-of-shinobi-rpg-simulator/id6444045182?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2022-11-01",
-  "sort_key": "2022-11-01",
-  "developer": "MIDNIGHT GAMES S.R.L.",
-  "rating": 3.25926,
-  "rating_count": 54,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_6444045182/icon.jpg",
-  "shots": [
-   "images/naruto/ios_6444045182/shot1.jpg",
-   "images/naruto/ios_6444045182/shot2.jpg",
-   "images/naruto/ios_6444045182/shot3.jpg",
-   "images/naruto/ios_6444045182/shot4.jpg",
-   "images/naruto/ios_6444045182/shot5.jpg"
-  ],
-  "_idx": 64
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Gear",
-  "id": "1496904567",
-  "url": "https://apps.apple.com/us/app/ninja-gear/id1496904567?uo=4",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "2022-04-13",
-  "sort_key": "2022-04-13",
-  "developer": "Twitchy Finger Limited",
-  "rating": 4.78749,
-  "rating_count": 80,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1496904567/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1496904567/shot1.jpg",
-   "images/naruto/ios_1496904567/shot2.jpg",
-   "images/naruto/ios_1496904567/shot3.jpg",
-   "images/naruto/ios_1496904567/shot4.jpg",
-   "images/naruto/ios_1496904567/shot5.jpg"
-  ],
-  "_idx": 65
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Shinobi battle",
-  "id": "1589886734",
-  "url": "https://apps.apple.com/us/app/shinobi-battle/id1589886734?uo=4",
-  "regions": [
-   "美国"
-  ],
-  "release_date": "2022-01-08",
-  "sort_key": "2022-01-08",
-  "developer": "Hung Nguyen",
-  "rating": 3.55372,
-  "rating_count": 121,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1589886734/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1589886734/shot1.jpg",
-   "images/naruto/ios_1589886734/shot2.jpg",
-   "images/naruto/ios_1589886734/shot3.jpg",
-   "images/naruto/ios_1589886734/shot4.jpg"
-  ],
-  "_idx": 66
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Shinobi striker : jump force",
-  "id": "1600547283",
-  "url": "https://apps.apple.com/us/app/shinobi-striker-jump-force/id1600547283?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2021-12-19",
-  "sort_key": "2021-12-19",
-  "developer": "OUAZ GAMES",
-  "rating": 3.78571,
-  "rating_count": 14,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1600547283/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1600547283/shot1.jpg",
-   "images/naruto/ios_1600547283/shot2.jpg",
-   "images/naruto/ios_1600547283/shot3.jpg"
-  ],
-  "_idx": 67
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Rooftop Ninja Run",
-  "id": "1593634007",
-  "url": "https://apps.apple.com/us/app/rooftop-ninja-run/id1593634007?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2021-11-15",
-  "sort_key": "2021-11-15",
-  "developer": "Mad Hook",
-  "rating": 4.78505,
-  "rating_count": 2289,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1593634007/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1593634007/shot1.jpg",
-   "images/naruto/ios_1593634007/shot2.jpg",
-   "images/naruto/ios_1593634007/shot3.jpg",
-   "images/naruto/ios_1593634007/shot4.jpg",
-   "images/naruto/ios_1593634007/shot5.jpg"
-  ],
-  "_idx": 68
+  "_idx": 42
  },
  {
   "ip": "one_piece",
@@ -2081,7 +1306,7 @@ window.APPS = [
    "images/one_piece/ios_1589472590/shot4.jpg",
    "images/one_piece/ios_1589472590/shot5.jpg"
   ],
-  "_idx": 69
+  "_idx": 43
  },
  {
   "ip": "naruto",
@@ -2112,7 +1337,7 @@ window.APPS = [
    "images/naruto/ios_1480516829/shot4.jpg",
    "images/naruto/ios_1480516829/shot5.jpg"
   ],
-  "_idx": 70
+  "_idx": 44
  },
  {
   "ip": "pokemon",
@@ -2143,68 +1368,7 @@ window.APPS = [
    "images/pokemon/ios_1512321575/shot4.jpg",
    "images/pokemon/ios_1512321575/shot5.jpg"
   ],
-  "_idx": 71
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Sakura Shopping Simulator 3D",
-  "id": "1559898494",
-  "url": "https://apps.apple.com/us/app/sakura-shopping-simulator-3d/id1559898494?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2021-09-17",
-  "sort_key": "2021-09-17",
-  "developer": "Muhammad Usman",
-  "rating": 4.30769,
-  "rating_count": 234,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1559898494/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1559898494/shot1.jpg",
-   "images/naruto/ios_1559898494/shot2.jpg",
-   "images/naruto/ios_1559898494/shot3.jpg",
-   "images/naruto/ios_1559898494/shot4.jpg",
-   "images/naruto/ios_1559898494/shot5.jpg"
-  ],
-  "_idx": 72
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Hands",
-  "id": "1575082697",
-  "url": "https://apps.apple.com/us/app/ninja-hands/id1575082697?uo=4",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "2021-07-20",
-  "sort_key": "2021-07-20",
-  "developer": "Yso Corp",
-  "rating": 3.89903,
-  "rating_count": 3387,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1575082697/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1575082697/shot1.jpg",
-   "images/naruto/ios_1575082697/shot2.jpg",
-   "images/naruto/ios_1575082697/shot3.jpg",
-   "images/naruto/ios_1575082697/shot4.jpg",
-   "images/naruto/ios_1575082697/shot5.jpg"
-  ],
-  "_idx": 73
+  "_idx": 45
  },
  {
   "ip": "one_piece",
@@ -2234,7 +1398,7 @@ window.APPS = [
    "images/one_piece/ios_1557845520/shot4.jpg",
    "images/one_piece/ios_1557845520/shot5.jpg"
   ],
-  "_idx": 74
+  "_idx": 46
  },
  {
   "ip": "naruto",
@@ -2264,157 +1428,7 @@ window.APPS = [
    "images/naruto/ios_1559182313/shot4.jpg",
    "images/naruto/ios_1559182313/shot5.jpg"
   ],
-  "_idx": 75
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Sword Play! Ninja Slice Runner",
-  "id": "1559030764",
-  "url": "https://apps.apple.com/us/app/sword-play-ninja-slice-runner/id1559030764?uo=4",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "2021-03-19",
-  "sort_key": "2021-03-19",
-  "developer": "AI GAMES FZ LLC",
-  "rating": 4.6589,
-  "rating_count": 469950,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1559030764/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1559030764/shot1.jpg",
-   "images/naruto/ios_1559030764/shot2.jpg",
-   "images/naruto/ios_1559030764/shot3.jpg",
-   "images/naruto/ios_1559030764/shot4.jpg",
-   "images/naruto/ios_1559030764/shot5.jpg"
-  ],
-  "_idx": 76
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Arashi 2",
-  "id": "1550901504",
-  "url": "https://apps.apple.com/us/app/ninja-arashi-2/id1550901504?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2021-03-02",
-  "sort_key": "2021-03-02",
-  "developer": "Hung Nguyen Van",
-  "rating": 4.46828,
-  "rating_count": 2191,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1550901504/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1550901504/shot1.jpg",
-   "images/naruto/ios_1550901504/shot2.jpg",
-   "images/naruto/ios_1550901504/shot3.jpg",
-   "images/naruto/ios_1550901504/shot4.jpg",
-   "images/naruto/ios_1550901504/shot5.jpg"
-  ],
-  "_idx": 77
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Blue Ninja : Superhero Game",
-  "id": "1536580934",
-  "url": "https://apps.apple.com/us/app/blue-ninja-superhero-game/id1536580934?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2021-01-28",
-  "sort_key": "2021-01-28",
-  "developer": "Reese Portelli",
-  "rating": 4.31158,
-  "rating_count": 1088,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1536580934/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1536580934/shot1.jpg",
-   "images/naruto/ios_1536580934/shot2.jpg",
-   "images/naruto/ios_1536580934/shot3.jpg",
-   "images/naruto/ios_1536580934/shot4.jpg"
-  ],
-  "_idx": 78
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Shadow Ninja Assassin Fight",
-  "id": "1540762954",
-  "url": "https://apps.apple.com/us/app/shadow-ninja-assassin-fight/id1540762954?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2021-01-09",
-  "sort_key": "2021-01-09",
-  "developer": "Syed Mubashir Daud",
-  "rating": 4.48421,
-  "rating_count": 190,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1540762954/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1540762954/shot1.jpg",
-   "images/naruto/ios_1540762954/shot2.jpg",
-   "images/naruto/ios_1540762954/shot3.jpg",
-   "images/naruto/ios_1540762954/shot4.jpg",
-   "images/naruto/ios_1540762954/shot5.jpg"
-  ],
-  "_idx": 79
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Rush!!",
-  "id": "1539405485",
-  "url": "https://apps.apple.com/us/app/ninja-rush/id1539405485?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2020-11-18",
-  "sort_key": "2020-11-18",
-  "developer": "KAEDE Games",
-  "rating": 4.5,
-  "rating_count": 4,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1539405485/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1539405485/shot1.jpg",
-   "images/naruto/ios_1539405485/shot2.jpg",
-   "images/naruto/ios_1539405485/shot3.jpg",
-   "images/naruto/ios_1539405485/shot4.jpg",
-   "images/naruto/ios_1539405485/shot5.jpg"
-  ],
-  "_idx": 80
+  "_idx": 47
  },
  {
   "ip": "digimon",
@@ -2442,98 +1456,7 @@ window.APPS = [
    "images/digimon/ios_1537360543/shot3.jpg",
    "images/digimon/ios_1537360543/shot4.jpg"
   ],
-  "_idx": 81
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "NinjaBattle : Defense RPG",
-  "id": "1469191043",
-  "url": "https://apps.apple.com/us/app/ninjabattle-defense-rpg/id1469191043?uo=4",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "2020-11-11",
-  "sort_key": "2020-11-11",
-  "developer": "Game Duo Co.,Ltd.",
-  "rating": 4.80381,
-  "rating_count": 3991,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1469191043/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1469191043/shot1.jpg",
-   "images/naruto/ios_1469191043/shot2.jpg",
-   "images/naruto/ios_1469191043/shot3.jpg",
-   "images/naruto/ios_1469191043/shot4.jpg",
-   "images/naruto/ios_1469191043/shot5.jpg"
-  ],
-  "_idx": 82
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Shinobi Run Endless",
-  "id": "1538801055",
-  "url": "https://apps.apple.com/us/app/shinobi-run-endless/id1538801055?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2020-11-05",
-  "sort_key": "2020-11-05",
-  "developer": "Quadrilateral Games LLC",
-  "rating": 4.92856,
-  "rating_count": 14,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1538801055/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1538801055/shot1.jpg",
-   "images/naruto/ios_1538801055/shot2.jpg",
-   "images/naruto/ios_1538801055/shot3.jpg",
-   "images/naruto/ios_1538801055/shot4.jpg",
-   "images/naruto/ios_1538801055/shot5.jpg"
-  ],
-  "_idx": 83
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Fruit Ninja 2",
-  "id": "1330898775",
-  "url": "https://apps.apple.com/us/app/fruit-ninja-2/id1330898775?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2020-11-04",
-  "sort_key": "2020-11-04",
-  "developer": "Halfbrick",
-  "rating": 4.74543,
-  "rating_count": 117888,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1330898775/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1330898775/shot1.jpg",
-   "images/naruto/ios_1330898775/shot2.jpg",
-   "images/naruto/ios_1330898775/shot3.jpg",
-   "images/naruto/ios_1330898775/shot4.jpg",
-   "images/naruto/ios_1330898775/shot5.jpg"
-  ],
-  "_idx": 84
+  "_idx": 48
  },
  {
   "ip": "bleach",
@@ -2561,99 +1484,7 @@ window.APPS = [
    "images/bleach/ios_1499958524/shot3.jpg",
    "images/bleach/ios_1499958524/shot4.jpg"
   ],
-  "_idx": 85
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja's Creed: Origins",
-  "id": "1527535243",
-  "url": "https://apps.apple.com/us/app/ninjas-creed-origins/id1527535243?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2020-09-08",
-  "sort_key": "2020-09-08",
-  "developer": "HONGKONG 707 INTERACTIVE TECHNOLOGY CO., LIMITED",
-  "rating": 4.70924,
-  "rating_count": 31015,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1527535243/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1527535243/shot1.jpg",
-   "images/naruto/ios_1527535243/shot2.jpg",
-   "images/naruto/ios_1527535243/shot3.jpg",
-   "images/naruto/ios_1527535243/shot4.jpg",
-   "images/naruto/ios_1527535243/shot5.jpg"
-  ],
-  "_idx": 86
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Stealth Master: Assassin Ninja",
-  "id": "1518389230",
-  "url": "https://apps.apple.com/us/app/stealth-master-assassin-ninja/id1518389230?uo=4",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "2020-07-08",
-  "sort_key": "2020-07-08",
-  "developer": "SayGames LTD",
-  "rating": 4.65794,
-  "rating_count": 411876,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1518389230/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1518389230/shot1.jpg",
-   "images/naruto/ios_1518389230/shot2.jpg",
-   "images/naruto/ios_1518389230/shot3.jpg",
-   "images/naruto/ios_1518389230/shot4.jpg",
-   "images/naruto/ios_1518389230/shot5.jpg"
-  ],
-  "_idx": 87
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Shadow Knight Ninja Games RPG",
-  "id": "1502347241",
-  "url": "https://apps.apple.com/us/app/shadow-knight-ninja-games-rpg/id1502347241?uo=4",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "2020-06-24",
-  "sort_key": "2020-06-24",
-  "developer": "Fansipan Limited",
-  "rating": 4.75819,
-  "rating_count": 9152,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1502347241/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1502347241/shot1.jpg",
-   "images/naruto/ios_1502347241/shot2.jpg",
-   "images/naruto/ios_1502347241/shot3.jpg",
-   "images/naruto/ios_1502347241/shot4.jpg",
-   "images/naruto/ios_1502347241/shot5.jpg"
-  ],
-  "_idx": 88
+  "_idx": 49
  },
  {
   "ip": "pokemon",
@@ -2684,37 +1515,7 @@ window.APPS = [
    "images/pokemon/ios_1496738228/shot4.jpg",
    "images/pokemon/ios_1496738228/shot5.jpg"
   ],
-  "_idx": 89
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Warrior - Shadow Fight",
-  "id": "1508974300",
-  "url": "https://apps.apple.com/us/app/ninja-warrior-shadow-fight/id1508974300?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2020-06-17",
-  "sort_key": "2020-06-17",
-  "developer": "THVIGOR SOFTWARE JOINT STOCK COMPANY",
-  "rating": 4.60505,
-  "rating_count": 752,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1508974300/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1508974300/shot1.jpg",
-   "images/naruto/ios_1508974300/shot2.jpg",
-   "images/naruto/ios_1508974300/shot3.jpg",
-   "images/naruto/ios_1508974300/shot4.jpg",
-   "images/naruto/ios_1508974300/shot5.jpg"
-  ],
-  "_idx": 90
+  "_idx": 50
  },
  {
   "ip": "pokemon",
@@ -2745,7 +1546,7 @@ window.APPS = [
    "images/pokemon/ios_1512331079/shot4.jpg",
    "images/pokemon/ios_1512331079/shot5.jpg"
   ],
-  "_idx": 91
+  "_idx": 51
  },
  {
   "ip": "one_piece",
@@ -2775,7 +1576,7 @@ window.APPS = [
    "images/one_piece/ios_1509930367/shot4.jpg",
    "images/one_piece/ios_1509930367/shot5.jpg"
   ],
-  "_idx": 92
+  "_idx": 52
  },
  {
   "ip": "one_piece",
@@ -2805,7 +1606,7 @@ window.APPS = [
    "images/one_piece/ios_1499582999/shot4.jpg",
    "images/one_piece/ios_1499582999/shot5.jpg"
   ],
-  "_idx": 93
+  "_idx": 53
  },
  {
   "ip": "one_piece",
@@ -2835,38 +1636,7 @@ window.APPS = [
    "images/one_piece/ios_1466926109/shot4.jpg",
    "images/one_piece/ios_1466926109/shot5.jpg"
   ],
-  "_idx": 94
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Mr Ninja - Slicey Puzzles",
-  "id": "1489291053",
-  "url": "https://apps.apple.com/us/app/mr-ninja-slicey-puzzles/id1489291053?uo=4",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "2019-11-27",
-  "sort_key": "2019-11-27",
-  "developer": "Lion Studios LLC",
-  "rating": 4.72889,
-  "rating_count": 16167,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1489291053/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1489291053/shot1.jpg",
-   "images/naruto/ios_1489291053/shot2.jpg",
-   "images/naruto/ios_1489291053/shot3.jpg",
-   "images/naruto/ios_1489291053/shot4.jpg",
-   "images/naruto/ios_1489291053/shot5.jpg"
-  ],
-  "_idx": 95
+  "_idx": 54
  },
  {
   "ip": "bleach",
@@ -2895,7 +1665,7 @@ window.APPS = [
    "images/bleach/ios_1480815980/shot4.jpg",
    "images/bleach/ios_1480815980/shot5.jpg"
   ],
-  "_idx": 96
+  "_idx": 55
  },
  {
   "ip": "pokemon",
@@ -2926,7 +1696,7 @@ window.APPS = [
    "images/pokemon/ios_1442061397/shot4.jpg",
    "images/pokemon/ios_1442061397/shot5.jpg"
   ],
-  "_idx": 97
+  "_idx": 56
  },
  {
   "ip": "one_piece",
@@ -2956,7 +1726,7 @@ window.APPS = [
    "images/one_piece/ios_1463073393/shot4.jpg",
    "images/one_piece/ios_1463073393/shot5.jpg"
   ],
-  "_idx": 98
+  "_idx": 57
  },
  {
   "ip": "one_piece",
@@ -2986,67 +1756,7 @@ window.APPS = [
    "images/one_piece/ios_1449724605/shot4.jpg",
    "images/one_piece/ios_1449724605/shot5.jpg"
   ],
-  "_idx": 99
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Dash - Run and Jump game",
-  "id": "1436293486",
-  "url": "https://apps.apple.com/us/app/ninja-dash-run-and-jump-game/id1436293486?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2018-12-17",
-  "sort_key": "2018-12-17",
-  "developer": "VIVA GAMES S.L.",
-  "rating": 4.8228,
-  "rating_count": 1219,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1436293486/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1436293486/shot1.jpg",
-   "images/naruto/ios_1436293486/shot2.jpg",
-   "images/naruto/ios_1436293486/shot3.jpg",
-   "images/naruto/ios_1436293486/shot4.jpg",
-   "images/naruto/ios_1436293486/shot5.jpg"
-  ],
-  "_idx": 100
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Ranger",
-  "id": "1443441547",
-  "url": "https://apps.apple.com/us/app/ninja-ranger/id1443441547?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2018-12-06",
-  "sort_key": "2018-12-06",
-  "developer": "立鹏 冯",
-  "rating": 4.6196,
-  "rating_count": 347,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1443441547/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1443441547/shot1.jpg",
-   "images/naruto/ios_1443441547/shot2.jpg",
-   "images/naruto/ios_1443441547/shot3.jpg",
-   "images/naruto/ios_1443441547/shot4.jpg",
-   "images/naruto/ios_1443441547/shot5.jpg"
-  ],
-  "_idx": 101
+  "_idx": 58
  },
  {
   "ip": "one_piece",
@@ -3076,7 +1786,7 @@ window.APPS = [
    "images/one_piece/ios_1439171194/shot4.jpg",
    "images/one_piece/ios_1439171194/shot5.jpg"
   ],
-  "_idx": 102
+  "_idx": 59
  },
  {
   "ip": "one_piece",
@@ -3106,37 +1816,7 @@ window.APPS = [
    "images/one_piece/ios_1435582926/shot4.jpg",
    "images/one_piece/ios_1435582926/shot5.jpg"
   ],
-  "_idx": 103
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "忍者之魂",
-  "id": "1401139828",
-  "url": "https://apps.apple.com/hk/app/%E5%BF%8D%E8%80%85%E4%B9%8B%E9%AD%82/id1401139828?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2018-08-01",
-  "sort_key": "2018-08-01",
-  "developer": "Mindgo Limited",
-  "rating": 4.57576,
-  "rating_count": 33,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1401139828/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1401139828/shot1.jpg",
-   "images/naruto/ios_1401139828/shot2.jpg",
-   "images/naruto/ios_1401139828/shot3.jpg",
-   "images/naruto/ios_1401139828/shot4.jpg",
-   "images/naruto/ios_1401139828/shot5.jpg"
-  ],
-  "_idx": 104
+  "_idx": 60
  },
  {
   "ip": "pokemon",
@@ -3167,7 +1847,7 @@ window.APPS = [
    "images/pokemon/ios_1345187641/shot4.jpg",
    "images/pokemon/ios_1345187641/shot5.jpg"
   ],
-  "_idx": 105
+  "_idx": 61
  },
  {
   "ip": "dragon_ball",
@@ -3198,7 +1878,7 @@ window.APPS = [
    "images/dragon_ball/ios_1358222641/shot4.jpg",
    "images/dragon_ball/ios_1358222641/shot5.jpg"
   ],
-  "_idx": 106
+  "_idx": 62
  },
  {
   "ip": "dragon_ball",
@@ -3229,7 +1909,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.bandainamcoent.dblegends_ww/shot4.jpg",
    "images/dragon_ball/gp_com.bandainamcoent.dblegends_ww/shot5.jpg"
   ],
-  "_idx": 107
+  "_idx": 63
  },
  {
   "ip": "one_piece",
@@ -3259,37 +1939,7 @@ window.APPS = [
    "images/one_piece/ios_1278586077/shot4.jpg",
    "images/one_piece/ios_1278586077/shot5.jpg"
   ],
-  "_idx": 108
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Attack!",
-  "id": "1095039966",
-  "url": "https://apps.apple.com/us/app/ninja-attack/id1095039966?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2018-02-07",
-  "sort_key": "2018-02-07",
-  "developer": "Frosty Pop Games Inc.",
-  "rating": 4.37519,
-  "rating_count": 1314,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1095039966/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1095039966/shot1.jpg",
-   "images/naruto/ios_1095039966/shot2.jpg",
-   "images/naruto/ios_1095039966/shot3.jpg",
-   "images/naruto/ios_1095039966/shot4.jpg",
-   "images/naruto/ios_1095039966/shot5.jpg"
-  ],
-  "_idx": 109
+  "_idx": 64
  },
  {
   "ip": "dragon_ball",
@@ -3319,7 +1969,7 @@ window.APPS = [
    "images/dragon_ball/ios_1325374077/shot4.jpg",
    "images/dragon_ball/ios_1325374077/shot5.jpg"
   ],
-  "_idx": 110
+  "_idx": 65
  },
  {
   "ip": "naruto",
@@ -3350,7 +2000,7 @@ window.APPS = [
    "images/naruto/ios_1300146617/shot4.jpg",
    "images/naruto/ios_1300146617/shot5.jpg"
   ],
-  "_idx": 111
+  "_idx": 66
  },
  {
   "ip": "one_piece",
@@ -3380,37 +2030,7 @@ window.APPS = [
    "images/one_piece/ios_1255013540/shot4.jpg",
    "images/one_piece/ios_1255013540/shot5.jpg"
   ],
-  "_idx": 112
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Sakura Tales : Ninja Run&Fight",
-  "id": "1211540441",
-  "url": "https://apps.apple.com/us/app/sakura-tales-ninja-run-fight/id1211540441?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2017-08-08",
-  "sort_key": "2017-08-08",
-  "developer": "笑月 朱",
-  "rating": 5,
-  "rating_count": 1,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1211540441/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1211540441/shot1.jpg",
-   "images/naruto/ios_1211540441/shot2.jpg",
-   "images/naruto/ios_1211540441/shot3.jpg",
-   "images/naruto/ios_1211540441/shot4.jpg",
-   "images/naruto/ios_1211540441/shot5.jpg"
-  ],
-  "_idx": 113
+  "_idx": 67
  },
  {
   "ip": "one_piece",
@@ -3440,7 +2060,7 @@ window.APPS = [
    "images/one_piece/ios_1222857310/shot4.jpg",
    "images/one_piece/ios_1222857310/shot5.jpg"
   ],
-  "_idx": 114
+  "_idx": 68
  },
  {
   "ip": "one_piece",
@@ -3470,7 +2090,7 @@ window.APPS = [
    "images/one_piece/ios_1240024753/shot4.jpg",
    "images/one_piece/ios_1240024753/shot5.jpg"
   ],
-  "_idx": 115
+  "_idx": 69
  },
  {
   "ip": "pokemon",
@@ -3500,93 +2120,7 @@ window.APPS = [
    "images/pokemon/ios_1162679453/shot4.jpg",
    "images/pokemon/ios_1162679453/shot5.jpg"
   ],
-  "_idx": 116
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Arashi",
-  "id": "1218127789",
-  "url": "https://apps.apple.com/us/app/ninja-arashi/id1218127789?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2017-04-13",
-  "sort_key": "2017-04-13",
-  "developer": "Hung Nguyen Van",
-  "rating": 4.62708,
-  "rating_count": 3360,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1218127789/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1218127789/shot1.jpg",
-   "images/naruto/ios_1218127789/shot2.jpg",
-   "images/naruto/ios_1218127789/shot3.jpg",
-   "images/naruto/ios_1218127789/shot4.jpg",
-   "images/naruto/ios_1218127789/shot5.jpg"
-  ],
-  "_idx": 117
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Breakout Ninja",
-  "id": "1181855058",
-  "url": "https://apps.apple.com/us/app/breakout-ninja/id1181855058?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2017-01-04",
-  "sort_key": "2017-01-04",
-  "developer": "Part Time Monkey Oy",
-  "rating": 4.57768,
-  "rating_count": 1326,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1181855058/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1181855058/shot1.jpg",
-   "images/naruto/ios_1181855058/shot2.jpg",
-   "images/naruto/ios_1181855058/shot3.jpg",
-   "images/naruto/ios_1181855058/shot4.jpg"
-  ],
-  "_idx": 118
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Shinobi RPG",
-  "id": "1178401930",
-  "url": "https://apps.apple.com/us/app/shinobi-rpg/id1178401930?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2016-12-02",
-  "sort_key": "2016-12-02",
-  "developer": "Watermark RPG LLC",
-  "rating": 4.41176,
-  "rating_count": 17,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1178401930/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1178401930/shot1.jpg",
-   "images/naruto/ios_1178401930/shot2.jpg"
-  ],
-  "_idx": 119
+  "_idx": 70
  },
  {
   "ip": "one_piece",
@@ -3616,67 +2150,7 @@ window.APPS = [
    "images/one_piece/ios_1113986637/shot4.jpg",
    "images/one_piece/ios_1113986637/shot5.jpg"
   ],
-  "_idx": 120
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Tobu",
-  "id": "1163654683",
-  "url": "https://apps.apple.com/us/app/ninja-tobu/id1163654683?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2016-10-21",
-  "sort_key": "2016-10-21",
-  "developer": "CerebralFix",
-  "rating": 4.11494,
-  "rating_count": 261,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1163654683/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1163654683/shot1.jpg",
-   "images/naruto/ios_1163654683/shot2.jpg",
-   "images/naruto/ios_1163654683/shot3.jpg",
-   "images/naruto/ios_1163654683/shot4.jpg",
-   "images/naruto/ios_1163654683/shot5.jpg"
-  ],
-  "_idx": 121
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Legends Of Ninja: Ryu Hayabusa",
-  "id": "1134366844",
-  "url": "https://apps.apple.com/us/app/legends-of-ninja-ryu-hayabusa/id1134366844?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2016-07-15",
-  "sort_key": "2016-07-15",
-  "developer": "Hoa Dang",
-  "rating": 2,
-  "rating_count": 1,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1134366844/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1134366844/shot1.jpg",
-   "images/naruto/ios_1134366844/shot2.jpg",
-   "images/naruto/ios_1134366844/shot3.jpg",
-   "images/naruto/ios_1134366844/shot4.jpg",
-   "images/naruto/ios_1134366844/shot5.jpg"
-  ],
-  "_idx": 122
+  "_idx": 71
  },
  {
   "ip": "pokemon",
@@ -3707,7 +2181,7 @@ window.APPS = [
    "images/pokemon/ios_1094591345/shot4.jpg",
    "images/pokemon/ios_1094591345/shot5.jpg"
   ],
-  "_idx": 123
+  "_idx": 72
  },
  {
   "ip": "one_piece",
@@ -3737,68 +2211,7 @@ window.APPS = [
    "images/one_piece/ios_1108488687/shot4.jpg",
    "images/one_piece/ios_1108488687/shot5.jpg"
   ],
-  "_idx": 124
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Turtles: Legends",
-  "id": "1033282601",
-  "url": "https://apps.apple.com/us/app/ninja-turtles-legends/id1033282601?uo=4",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "2016-05-26",
-  "sort_key": "2016-05-26",
-  "developer": "Ludia Games inc.",
-  "rating": 4.6677,
-  "rating_count": 128607,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1033282601/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1033282601/shot1.jpg",
-   "images/naruto/ios_1033282601/shot2.jpg",
-   "images/naruto/ios_1033282601/shot3.jpg",
-   "images/naruto/ios_1033282601/shot4.jpg",
-   "images/naruto/ios_1033282601/shot5.jpg"
-  ],
-  "_idx": 125
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Combat : Samurai Warrior",
-  "id": "1090427388",
-  "url": "https://apps.apple.com/us/app/ninja-combat-samurai-warrior/id1090427388?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2016-03-10",
-  "sort_key": "2016-03-10",
-  "developer": "HGames-ArtWorks s.r.o.",
-  "rating": 2.45454,
-  "rating_count": 11,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1090427388/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1090427388/shot1.jpg",
-   "images/naruto/ios_1090427388/shot2.jpg",
-   "images/naruto/ios_1090427388/shot3.jpg",
-   "images/naruto/ios_1090427388/shot4.jpg",
-   "images/naruto/ios_1090427388/shot5.jpg"
-  ],
-  "_idx": 126
+  "_idx": 73
  },
  {
   "ip": "one_piece",
@@ -3828,7 +2241,7 @@ window.APPS = [
    "images/one_piece/ios_605057245/shot4.jpg",
    "images/one_piece/ios_605057245/shot5.jpg"
   ],
-  "_idx": 127
+  "_idx": 74
  },
  {
   "ip": "dragon_ball",
@@ -3856,7 +2269,7 @@ window.APPS = [
    "images/dragon_ball/ios_1068128138/shot2.jpg",
    "images/dragon_ball/ios_1068128138/shot3.jpg"
   ],
-  "_idx": 128
+  "_idx": 75
  },
  {
   "ip": "bleach",
@@ -3887,7 +2300,7 @@ window.APPS = [
    "images/bleach/ios_1003168863/shot4.jpg",
    "images/bleach/ios_1003168863/shot5.jpg"
   ],
-  "_idx": 129
+  "_idx": 76
  },
  {
   "ip": "one_piece",
@@ -3917,7 +2330,7 @@ window.APPS = [
    "images/one_piece/ios_1033049991/shot4.jpg",
    "images/one_piece/ios_1033049991/shot5.jpg"
   ],
-  "_idx": 130
+  "_idx": 77
  },
  {
   "ip": "pokemon",
@@ -3946,37 +2359,7 @@ window.APPS = [
    "images/pokemon/ios_1014919815/shot2.jpg",
    "images/pokemon/ios_1014919815/shot3.jpg"
   ],
-  "_idx": 131
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Sakura - Anime School Girl",
-  "id": "1018762083",
-  "url": "https://apps.apple.com/us/app/sakura-anime-school-girl/id1018762083?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2015-08-07",
-  "sort_key": "2015-08-07",
-  "developer": "Pepi Pepi Pepi SL",
-  "rating": 3.46875,
-  "rating_count": 32,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1018762083/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1018762083/shot1.jpg",
-   "images/naruto/ios_1018762083/shot2.jpg",
-   "images/naruto/ios_1018762083/shot3.jpg",
-   "images/naruto/ios_1018762083/shot4.jpg",
-   "images/naruto/ios_1018762083/shot5.jpg"
-  ],
-  "_idx": 132
+  "_idx": 78
  },
  {
   "ip": "dragon_ball",
@@ -4007,7 +2390,7 @@ window.APPS = [
    "images/dragon_ball/ios_951627425/shot4.jpg",
    "images/dragon_ball/ios_951627425/shot5.jpg"
   ],
-  "_idx": 133
+  "_idx": 79
  },
  {
   "ip": "dragon_ball",
@@ -4038,37 +2421,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkanww/shot4.jpg",
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkanww/shot5.jpg"
   ],
-  "_idx": 134
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Super Ninja Hero!",
-  "id": "1008855958",
-  "url": "https://apps.apple.com/us/app/super-ninja-hero/id1008855958?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2015-06-29",
-  "sort_key": "2015-06-29",
-  "developer": "TouchDown Apps",
-  "rating": 5,
-  "rating_count": 3,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_1008855958/icon.jpg",
-  "shots": [
-   "images/naruto/ios_1008855958/shot1.jpg",
-   "images/naruto/ios_1008855958/shot2.jpg",
-   "images/naruto/ios_1008855958/shot3.jpg",
-   "images/naruto/ios_1008855958/shot4.jpg",
-   "images/naruto/ios_1008855958/shot5.jpg"
-  ],
-  "_idx": 135
+  "_idx": 80
  },
  {
   "ip": "dragon_ball",
@@ -4099,7 +2452,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkan/shot4.jpg",
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkan/shot5.jpg"
   ],
-  "_idx": 136
+  "_idx": 81
  },
  {
   "ip": "pokemon",
@@ -4128,98 +2481,7 @@ window.APPS = [
    "images/pokemon/ios_905931708/shot3.jpg",
    "images/pokemon/ios_905931708/shot4.jpg"
   ],
-  "_idx": 137
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Ninja Village",
-  "id": "792638268",
-  "url": "https://apps.apple.com/us/app/ninja-village/id792638268?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2014-01-22",
-  "sort_key": "2014-01-22",
-  "developer": "Kairosoft Co.,Ltd",
-  "rating": 4.58904,
-  "rating_count": 73,
-  "price": "$4.99",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_792638268/icon.jpg",
-  "shots": [
-   "images/naruto/ios_792638268/shot1.jpg",
-   "images/naruto/ios_792638268/shot2.jpg",
-   "images/naruto/ios_792638268/shot3.jpg",
-   "images/naruto/ios_792638268/shot4.jpg",
-   "images/naruto/ios_792638268/shot5.jpg"
-  ],
-  "_idx": 138
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Clumsy Ninja",
-  "id": "561416817",
-  "url": "https://apps.apple.com/us/app/clumsy-ninja/id561416817?uo=4",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "2013-11-21",
-  "sort_key": "2013-11-21",
-  "developer": "NaturalMotion Games Limited",
-  "rating": 4.76593,
-  "rating_count": 410250,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_561416817/icon.jpg",
-  "shots": [
-   "images/naruto/ios_561416817/shot1.jpg",
-   "images/naruto/ios_561416817/shot2.jpg",
-   "images/naruto/ios_561416817/shot3.jpg",
-   "images/naruto/ios_561416817/shot4.jpg",
-   "images/naruto/ios_561416817/shot5.jpg"
-  ],
-  "_idx": 139
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "忍者小子跑 - 賽車遊戲",
-  "id": "668159524",
-  "url": "https://apps.apple.com/hk/app/%E5%BF%8D%E8%80%85%E5%B0%8F%E5%AD%90%E8%B7%91-%E8%B3%BD%E8%BB%8A%E9%81%8A%E6%88%B2/id668159524?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2013-07-20",
-  "sort_key": "2013-07-20",
-  "developer": "Wildlife Studios, Inc",
-  "rating": 4,
-  "rating_count": 11,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_668159524/icon.jpg",
-  "shots": [
-   "images/naruto/ios_668159524/shot1.jpg",
-   "images/naruto/ios_668159524/shot2.jpg",
-   "images/naruto/ios_668159524/shot3.jpg",
-   "images/naruto/ios_668159524/shot4.jpg",
-   "images/naruto/ios_668159524/shot5.jpg"
-  ],
-  "_idx": 140
+  "_idx": 82
  },
  {
   "ip": "one_piece",
@@ -4249,159 +2511,7 @@ window.APPS = [
    "images/one_piece/ios_583643255/shot4.jpg",
    "images/one_piece/ios_583643255/shot5.jpg"
   ],
-  "_idx": 141
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "忍者必须死：熊猫vs忍者",
-  "id": "560447716",
-  "url": "https://apps.apple.com/hk/app/%E5%BF%8D%E8%80%85%E5%BF%85%E9%A1%BB%E6%AD%BB-%E7%86%8A%E7%8C%ABvs%E5%BF%8D%E8%80%85/id560447716?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2012-11-11",
-  "sort_key": "2012-11-11",
-  "developer": "Hangzhou Yanhun Network Technology Co., Ltd.",
-  "rating": 5,
-  "rating_count": 2,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_560447716/icon.jpg",
-  "shots": [
-   "images/naruto/ios_560447716/shot1.jpg",
-   "images/naruto/ios_560447716/shot2.jpg",
-   "images/naruto/ios_560447716/shot3.jpg",
-   "images/naruto/ios_560447716/shot4.jpg",
-   "images/naruto/ios_560447716/shot5.jpg"
-  ],
-  "_idx": 142
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "GoNinja",
-  "id": "521804467",
-  "url": "https://apps.apple.com/us/app/goninja/id521804467?uo=4",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "2012-06-01",
-  "sort_key": "2012-06-01",
-  "developer": "Lilomi Inc.",
-  "rating": 4.49627,
-  "rating_count": 268,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_521804467/icon.jpg",
-  "shots": [
-   "images/naruto/ios_521804467/shot1.jpg",
-   "images/naruto/ios_521804467/shot2.jpg",
-   "images/naruto/ios_521804467/shot3.jpg",
-   "images/naruto/ios_521804467/shot4.jpg",
-   "images/naruto/ios_521804467/shot5.jpg"
-  ],
-  "_idx": 143
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "殭屍大戰忍者 Zombies vs ninja",
-  "id": "465574967",
-  "url": "https://apps.apple.com/hk/app/%E6%AE%AD%E5%B1%8D%E5%A4%A7%E6%88%B0%E5%BF%8D%E8%80%85-zombies-vs-ninja/id465574967?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2011-10-03",
-  "sort_key": "2011-10-03",
-  "developer": "Bakumens Inc",
-  "rating": 4.33333,
-  "rating_count": 24,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_465574967/icon.jpg",
-  "shots": [
-   "images/naruto/ios_465574967/shot1.jpg",
-   "images/naruto/ios_465574967/shot2.jpg",
-   "images/naruto/ios_465574967/shot3.jpg",
-   "images/naruto/ios_465574967/shot4.jpg",
-   "images/naruto/ios_465574967/shot5.jpg"
-  ],
-  "_idx": 144
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "Fruit Ninja®",
-  "id": "403858572",
-  "url": "https://apps.apple.com/us/app/fruit-ninja/id403858572?uo=4",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "2010-12-20",
-  "sort_key": "2010-12-20",
-  "developer": "Halfbrick",
-  "rating": 4.7446,
-  "rating_count": 381589,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_403858572/icon.jpg",
-  "shots": [
-   "images/naruto/ios_403858572/shot1.jpg",
-   "images/naruto/ios_403858572/shot2.jpg",
-   "images/naruto/ios_403858572/shot3.jpg",
-   "images/naruto/ios_403858572/shot4.jpg",
-   "images/naruto/ios_403858572/shot5.jpg"
-  ],
-  "_idx": 145
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "App Store",
-  "name": "水果忍者 - 经典版",
-  "id": "362949845",
-  "url": "https://apps.apple.com/hk/app/%E6%B0%B4%E6%9E%9C%E5%BF%8D%E8%80%85-%E7%BB%8F%E5%85%B8%E7%89%88/id362949845?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2010-04-20",
-  "sort_key": "2010-04-20",
-  "developer": "Halfbrick",
-  "rating": 4.75218,
-  "rating_count": 1146,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/ios_362949845/icon.jpg",
-  "shots": [
-   "images/naruto/ios_362949845/shot1.jpg",
-   "images/naruto/ios_362949845/shot2.jpg",
-   "images/naruto/ios_362949845/shot3.jpg",
-   "images/naruto/ios_362949845/shot4.jpg",
-   "images/naruto/ios_362949845/shot5.jpg"
-  ],
-  "_idx": 146
+  "_idx": 83
  },
  {
   "ip": "naruto",
@@ -4431,7 +2541,7 @@ window.APPS = [
    "images/naruto/gp_com.xcloudgame.aliancashinobih5.gp/shot4.jpg",
    "images/naruto/gp_com.xcloudgame.aliancashinobih5.gp/shot5.jpg"
   ],
-  "_idx": 147
+  "_idx": 84
  },
  {
   "ip": "one_piece",
@@ -4455,7 +2565,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/one_piece/gp_com.featherweightgames.piratecards/icon.jpg",
   "shots": [],
-  "_idx": 148
+  "_idx": 85
  },
  {
   "ip": "one_piece",
@@ -4479,7 +2589,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/one_piece/gp_com.gamepatron.battleofsea/icon.jpg",
   "shots": [],
-  "_idx": 149
+  "_idx": 86
  },
  {
   "ip": "bleach",
@@ -4510,7 +2620,7 @@ window.APPS = [
    "images/bleach/gp_com.bandainamcoent.bleach_mh_ww/shot4.jpg",
    "images/bleach/gp_com.bandainamcoent.bleach_mh_ww/shot5.jpg"
   ],
-  "_idx": 150
+  "_idx": 87
  },
  {
   "ip": "bleach",
@@ -4533,7 +2643,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.bandainamcoent.bleach_mh/icon.jpg",
   "shots": [],
-  "_idx": 151
+  "_idx": 88
  },
  {
   "ip": "bleach",
@@ -4563,7 +2673,7 @@ window.APPS = [
    "images/bleach/gp_com.koramgame.bleach.global/shot4.jpg",
    "images/bleach/gp_com.koramgame.bleach.global/shot5.jpg"
   ],
-  "_idx": 152
+  "_idx": 89
  },
  {
   "ip": "bleach",
@@ -4586,7 +2696,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.koramgame.ggplay.bleachjp/icon.jpg",
   "shots": [],
-  "_idx": 153
+  "_idx": 90
  },
  {
   "ip": "bleach",
@@ -4616,7 +2726,7 @@ window.APPS = [
    "images/bleach/gp_com.crunchyroll.bleachsoulres/shot4.jpg",
    "images/bleach/gp_com.crunchyroll.bleachsoulres/shot5.jpg"
   ],
-  "_idx": 154
+  "_idx": 91
  },
  {
   "ip": "bleach",
@@ -4647,7 +2757,7 @@ window.APPS = [
    "images/bleach/gp_com.klab.bleach/shot4.jpg",
    "images/bleach/gp_com.klab.bleach/shot5.jpg"
   ],
-  "_idx": 155
+  "_idx": 92
  },
  {
   "ip": "bleach",
@@ -4671,7 +2781,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.nxcmzka.kjrjnm/icon.jpg",
   "shots": [],
-  "_idx": 156
+  "_idx": 93
  },
  {
   "ip": "bleach",
@@ -4695,7 +2805,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.kehsjfwg.mwejgik/icon.jpg",
   "shots": [],
-  "_idx": 157
+  "_idx": 94
  },
  {
   "ip": "bleach",
@@ -4719,7 +2829,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.bleachib.sa/icon.jpg",
   "shots": [],
-  "_idx": 158
+  "_idx": 95
  },
  {
   "ip": "bleach",
@@ -4743,62 +2853,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.bladetw.bd/icon.jpg",
   "shots": [],
-  "_idx": 159
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "Google Play",
-  "name": "Blue Eye Ninja：忍者 Roguelike",
-  "id": "lepta.games.ben",
-  "url": "https://play.google.com/store/apps/details?id=lepta.games.ben",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "LEPTA",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/gp_lepta.games.ben/icon.jpg",
-  "shots": [],
-  "_idx": 160
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "Google Play",
-  "name": "Clumsy Ninja",
-  "id": "com.naturalmotion.clumsyninja",
-  "url": "https://play.google.com/store/apps/details?id=com.naturalmotion.clumsyninja",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Zynga",
-  "rating": 3.14,
-  "rating_count": "1265731",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/gp_com.naturalmotion.clumsyninja/icon.jpg",
-  "shots": [
-   "images/naruto/gp_com.naturalmotion.clumsyninja/shot1.jpg",
-   "images/naruto/gp_com.naturalmotion.clumsyninja/shot2.jpg",
-   "images/naruto/gp_com.naturalmotion.clumsyninja/shot3.jpg",
-   "images/naruto/gp_com.naturalmotion.clumsyninja/shot4.jpg",
-   "images/naruto/gp_com.naturalmotion.clumsyninja/shot5.jpg"
-  ],
-  "_idx": 161
+  "_idx": 96
  },
  {
   "ip": "jujutsu_kaisen",
@@ -4827,7 +2882,7 @@ window.APPS = [
    "images/jujutsu_kaisen/gp_com.Anni.yw.gp10/shot4.jpg",
    "images/jujutsu_kaisen/gp_com.Anni.yw.gp10/shot5.jpg"
   ],
-  "_idx": 162
+  "_idx": 97
  },
  {
   "ip": "jujutsu_kaisen",
@@ -4857,37 +2912,7 @@ window.APPS = [
    "images/jujutsu_kaisen/gp_com.renzyes.ursa/shot4.jpg",
    "images/jujutsu_kaisen/gp_com.renzyes.ursa/shot5.jpg"
   ],
-  "_idx": 163
- },
- {
-  "ip": "jujutsu_kaisen",
-  "ip_zh": "咒术回战",
-  "platform": "Google Play",
-  "name": "Cursed Game Dev Simulator",
-  "id": "com.appsir.cursedgamedevsim",
-  "url": "https://play.google.com/store/apps/details?id=com.appsir.cursedgamedevsim",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "AppSir Games",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/jujutsu_kaisen/gp_com.appsir.cursedgamedevsim/icon.jpg",
-  "shots": [
-   "images/jujutsu_kaisen/gp_com.appsir.cursedgamedevsim/shot1.jpg",
-   "images/jujutsu_kaisen/gp_com.appsir.cursedgamedevsim/shot2.jpg",
-   "images/jujutsu_kaisen/gp_com.appsir.cursedgamedevsim/shot3.jpg",
-   "images/jujutsu_kaisen/gp_com.appsir.cursedgamedevsim/shot4.jpg",
-   "images/jujutsu_kaisen/gp_com.appsir.cursedgamedevsim/shot5.jpg"
-  ],
-  "_idx": 164
+  "_idx": 98
  },
  {
   "ip": "dragon_ball",
@@ -4918,7 +2943,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.dp2.gp.apk/shot4.jpg",
    "images/dragon_ball/gp_com.dp2.gp.apk/shot5.jpg"
   ],
-  "_idx": 165
+  "_idx": 99
  },
  {
   "ip": "dragon_ball",
@@ -4947,7 +2972,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.lzyxd.bdpfsgp/shot4.jpg",
    "images/dragon_ball/gp_com.lzyxd.bdpfsgp/shot5.jpg"
   ],
-  "_idx": 166
+  "_idx": 100
  },
  {
   "ip": "dragon_ball",
@@ -4978,7 +3003,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.saiyan.goku.saiyanbattlez7/shot4.jpg",
    "images/dragon_ball/gp_com.saiyan.goku.saiyanbattlez7/shot5.jpg"
   ],
-  "_idx": 167
+  "_idx": 101
  },
  {
   "ip": "demon_slayer",
@@ -5008,7 +3033,7 @@ window.APPS = [
    "images/demon_slayer/gp_com.owlmflp.acmlekd/shot4.jpg",
    "images/demon_slayer/gp_com.owlmflp.acmlekd/shot5.jpg"
   ],
-  "_idx": 168
+  "_idx": 102
  },
  {
   "ip": "one_piece",
@@ -5039,7 +3064,7 @@ window.APPS = [
    "images/one_piece/gp_com.vokkboaw.hakowe/shot4.jpg",
    "images/one_piece/gp_com.vokkboaw.hakowe/shot5.jpg"
   ],
-  "_idx": 169
+  "_idx": 103
  },
  {
   "ip": "digimon",
@@ -5070,7 +3095,7 @@ window.APPS = [
    "images/digimon/gp_com.bandai.digimonalysionw/shot4.jpg",
    "images/digimon/gp_com.bandai.digimonalysionw/shot5.jpg"
   ],
-  "_idx": 170
+  "_idx": 104
  },
  {
   "ip": "digimon",
@@ -5100,7 +3125,7 @@ window.APPS = [
    "images/digimon/gp_com.bandai.digimoncardgameworld/shot4.jpg",
    "images/digimon/gp_com.bandai.digimoncardgameworld/shot5.jpg"
   ],
-  "_idx": 171
+  "_idx": 105
  },
  {
   "ip": "digimon",
@@ -5130,7 +3155,7 @@ window.APPS = [
    "images/digimon/gp_com.moveint.drm/shot4.jpg",
    "images/digimon/gp_com.moveint.drm/shot5.jpg"
   ],
-  "_idx": 172
+  "_idx": 106
  },
  {
   "ip": "digimon",
@@ -5161,7 +3186,7 @@ window.APPS = [
    "images/digimon/gp_com.bandainamcoent.dgup_ww/shot4.jpg",
    "images/digimon/gp_com.bandainamcoent.dgup_ww/shot5.jpg"
   ],
-  "_idx": 173
+  "_idx": 107
  },
  {
   "ip": "misc",
@@ -5190,11 +3215,11 @@ window.APPS = [
    "images/misc/gp_com.exgaex.ion/shot4.jpg",
    "images/misc/gp_com.exgaex.ion/shot5.jpg"
   ],
-  "_idx": 174
+  "_idx": 108
  },
  {
-  "ip": "misc",
-  "ip_zh": "杂项",
+  "ip": "dragon_ball",
+  "ip_zh": "龙珠",
   "platform": "Google Play",
   "name": "Fighters Destiny: Meteor Smash",
   "id": "com.fbnqdvumrgs.gp",
@@ -5219,69 +3244,7 @@ window.APPS = [
    "images/misc/gp_com.fbnqdvumrgs.gp/shot4.jpg",
    "images/misc/gp_com.fbnqdvumrgs.gp/shot5.jpg"
   ],
-  "_idx": 175
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "Google Play",
-  "name": "Fruit Ninja 2 Fun Action Games",
-  "id": "com.halfbrick.fruitninjax",
-  "url": "https://play.google.com/store/apps/details?id=com.halfbrick.fruitninjax",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Halfbrick Studios",
-  "rating": 4.17,
-  "rating_count": "63791",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/gp_com.halfbrick.fruitninjax/icon.jpg",
-  "shots": [
-   "images/naruto/gp_com.halfbrick.fruitninjax/shot1.jpg",
-   "images/naruto/gp_com.halfbrick.fruitninjax/shot2.jpg",
-   "images/naruto/gp_com.halfbrick.fruitninjax/shot3.jpg",
-   "images/naruto/gp_com.halfbrick.fruitninjax/shot4.jpg",
-   "images/naruto/gp_com.halfbrick.fruitninjax/shot5.jpg"
-  ],
-  "_idx": 176
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "Google Play",
-  "name": "Fruit Ninja Classic",
-  "id": "com.halfbrick.fruitninja",
-  "url": "https://play.google.com/store/apps/details?id=com.halfbrick.fruitninja",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Halfbrick Studios",
-  "rating": 3.25,
-  "rating_count": "114215",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/gp_com.halfbrick.fruitninja/icon.jpg",
-  "shots": [
-   "images/naruto/gp_com.halfbrick.fruitninja/shot1.jpg",
-   "images/naruto/gp_com.halfbrick.fruitninja/shot2.jpg",
-   "images/naruto/gp_com.halfbrick.fruitninja/shot3.jpg",
-   "images/naruto/gp_com.halfbrick.fruitninja/shot4.jpg",
-   "images/naruto/gp_com.halfbrick.fruitninja/shot5.jpg"
-  ],
-  "_idx": 177
+  "_idx": 109
  },
  {
   "ip": "naruto",
@@ -5312,7 +3275,7 @@ window.APPS = [
    "images/naruto/gp_com.halfbrick.fruitninjafree/shot4.jpg",
    "images/naruto/gp_com.halfbrick.fruitninjafree/shot5.jpg"
   ],
-  "_idx": 178
+  "_idx": 110
  },
  {
   "ip": "dragon_ball",
@@ -5341,7 +3304,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.kdnzxxif.qjdfikz/shot4.jpg",
    "images/dragon_ball/gp_com.kdnzxxif.qjdfikz/shot5.jpg"
   ],
-  "_idx": 179
+  "_idx": 111
  },
  {
   "ip": "naruto",
@@ -5371,7 +3334,7 @@ window.APPS = [
    "images/naruto/gp_com.baibilim.guesstheshinobi/shot4.jpg",
    "images/naruto/gp_com.baibilim.guesstheshinobi/shot5.jpg"
   ],
-  "_idx": 180
+  "_idx": 112
  },
  {
   "ip": "naruto",
@@ -5401,7 +3364,7 @@ window.APPS = [
    "images/naruto/gp_com.a4gamezhokage.com/shot4.jpg",
    "images/naruto/gp_com.a4gamezhokage.com/shot5.jpg"
   ],
-  "_idx": 181
+  "_idx": 113
  },
  {
   "ip": "dragon_ball",
@@ -5432,7 +3395,7 @@ window.APPS = [
    "images/dragon_ball/gp_fvrgames.dragon.ballfive/shot4.jpg",
    "images/dragon_ball/gp_fvrgames.dragon.ballfive/shot5.jpg"
   ],
-  "_idx": 182
+  "_idx": 114
  },
  {
   "ip": "naruto",
@@ -5463,7 +3426,7 @@ window.APPS = [
    "images/naruto/gp_com.puzzlemonsters.growninja/shot4.jpg",
    "images/naruto/gp_com.puzzlemonsters.growninja/shot5.jpg"
   ],
-  "_idx": 183
+  "_idx": 115
  },
  {
   "ip": "one_piece",
@@ -5493,7 +3456,7 @@ window.APPS = [
    "images/one_piece/gp_com.ivy.jewelpirate.treasurehunter/shot4.jpg",
    "images/one_piece/gp_com.ivy.jewelpirate.treasurehunter/shot5.jpg"
   ],
-  "_idx": 184
+  "_idx": 116
  },
  {
   "ip": "one_piece",
@@ -5523,7 +3486,7 @@ window.APPS = [
    "images/one_piece/gp_com.zymobile.jewel.candy.pirate/shot4.jpg",
    "images/one_piece/gp_com.zymobile.jewel.candy.pirate/shot5.jpg"
   ],
-  "_idx": 185
+  "_idx": 117
  },
  {
   "ip": "jujutsu_kaisen",
@@ -5554,7 +3517,30 @@ window.APPS = [
    "images/jujutsu_kaisen/gp_com.bilibilihk.jujutsuphanparagp/shot4.jpg",
    "images/jujutsu_kaisen/gp_com.bilibilihk.jujutsuphanparagp/shot5.jpg"
   ],
-  "_idx": 186
+  "_idx": 118
+ },
+ {
+  "ip": "jujutsu_kaisen",
+  "ip_zh": "咒术回战",
+  "platform": "Google Play",
+  "name": "Jujutsu Sorcerer",
+  "id": "com.sorcju.mdwakk",
+  "url": "https://play.google.com/store/apps/details?id=com.sorcju.mdwakk",
+  "regions": [
+   "美国"
+  ],
+  "release_date": "",
+  "sort_key": "",
+  "developer": "",
+  "rating": "",
+  "rating_count": "",
+  "price": "Free",
+  "is_official": false,
+  "link_dead": true,
+  "tags": [],
+  "icon": "",
+  "shots": [],
+  "_idx": 119
  },
  {
   "ip": "jujutsu_kaisen",
@@ -5577,7 +3563,7 @@ window.APPS = [
   "tags": [],
   "icon": "",
   "shots": [],
-  "_idx": 187
+  "_idx": 120
  },
  {
   "ip": "jujutsu_kaisen",
@@ -5600,7 +3586,7 @@ window.APPS = [
   "tags": [],
   "icon": "",
   "shots": [],
-  "_idx": 188
+  "_idx": 121
  },
  {
   "ip": "naruto",
@@ -5630,7 +3616,7 @@ window.APPS = [
    "images/naruto/gp_com.ninja.warrior3.Shinobi.Legend/shot4.jpg",
    "images/naruto/gp_com.ninja.warrior3.Shinobi.Legend/shot5.jpg"
   ],
-  "_idx": 189
+  "_idx": 122
  },
  {
   "ip": "naruto",
@@ -5660,7 +3646,7 @@ window.APPS = [
    "images/naruto/gp_kunai.master.game/shot4.jpg",
    "images/naruto/gp_kunai.master.game/shot5.jpg"
   ],
-  "_idx": 190
+  "_idx": 123
  },
  {
   "ip": "naruto",
@@ -5684,7 +3670,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.mouseduck.boomerang/icon.jpg",
   "shots": [],
-  "_idx": 191
+  "_idx": 124
  },
  {
   "ip": "one_piece",
@@ -5708,7 +3694,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/one_piece/gp_com.minipiratebrawl.googlelb/icon.jpg",
   "shots": [],
-  "_idx": 192
+  "_idx": 125
  },
  {
   "ip": "naruto",
@@ -5738,7 +3724,7 @@ window.APPS = [
    "images/naruto/gp_naruto.shippuden.andgame.google.sa/shot4.jpg",
    "images/naruto/gp_naruto.shippuden.andgame.google.sa/shot5.jpg"
   ],
-  "_idx": 193
+  "_idx": 126
  },
  {
   "ip": "naruto",
@@ -5762,7 +3748,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_naruto.slugfest.andgame.thailand.google/icon.jpg",
   "shots": [],
-  "_idx": 194
+  "_idx": 127
  },
  {
   "ip": "naruto",
@@ -5792,7 +3778,7 @@ window.APPS = [
    "images/naruto/gp_naruto.shippuden.andgame.google.na/shot4.jpg",
    "images/naruto/gp_naruto.shippuden.andgame.google.na/shot5.jpg"
   ],
-  "_idx": 195
+  "_idx": 128
  },
  {
   "ip": "naruto",
@@ -5816,7 +3802,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_naruto.shippuden.andgame.google/icon.jpg",
   "shots": [],
-  "_idx": 196
+  "_idx": 129
  },
  {
   "ip": "naruto",
@@ -5847,7 +3833,7 @@ window.APPS = [
    "images/naruto/gp_gg.sekai.nnc/shot4.jpg",
    "images/naruto/gp_gg.sekai.nnc/shot5.jpg"
   ],
-  "_idx": 197
+  "_idx": 130
  },
  {
   "ip": "naruto",
@@ -5875,7 +3861,7 @@ window.APPS = [
    "images/naruto/gp_gg.sekai.beta.nncs/shot2.jpg",
    "images/naruto/gp_gg.sekai.beta.nncs/shot3.jpg"
   ],
-  "_idx": 198
+  "_idx": 131
  },
  {
   "ip": "naruto",
@@ -5906,7 +3892,7 @@ window.APPS = [
    "images/naruto/gp_com.bandainamcoent.ultimateninjastorm/shot4.jpg",
    "images/naruto/gp_com.bandainamcoent.ultimateninjastorm/shot5.jpg"
   ],
-  "_idx": 199
+  "_idx": 132
  },
  {
   "ip": "naruto",
@@ -5936,7 +3922,7 @@ window.APPS = [
    "images/naruto/gp_com.blackpanther.ninjaarashi/shot4.jpg",
    "images/naruto/gp_com.blackpanther.ninjaarashi/shot5.jpg"
   ],
-  "_idx": 200
+  "_idx": 133
  },
  {
   "ip": "naruto",
@@ -5966,7 +3952,7 @@ window.APPS = [
    "images/naruto/gp_com.blackpanther.ninjaarashi2/shot4.jpg",
    "images/naruto/gp_com.blackpanther.ninjaarashi2/shot5.jpg"
   ],
-  "_idx": 201
+  "_idx": 134
  },
  {
   "ip": "naruto",
@@ -5990,7 +3976,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.fpx.ninja.gp/icon.jpg",
   "shots": [],
-  "_idx": 202
+  "_idx": 135
  },
  {
   "ip": "naruto",
@@ -6021,7 +4007,7 @@ window.APPS = [
    "images/naruto/gp_com.shinobi.gpabraid/shot4.jpg",
    "images/naruto/gp_com.shinobi.gpabraid/shot5.jpg"
   ],
-  "_idx": 203
+  "_idx": 136
  },
  {
   "ip": "naruto",
@@ -6052,7 +4038,7 @@ window.APPS = [
    "images/naruto/gp_com.cookapps.catshinobi/shot4.jpg",
    "images/naruto/gp_com.cookapps.catshinobi/shot5.jpg"
   ],
-  "_idx": 204
+  "_idx": 137
  },
  {
   "ip": "naruto",
@@ -6082,7 +4068,7 @@ window.APPS = [
    "images/naruto/gp_com.gamenauts.ninjafishingfull/shot4.jpg",
    "images/naruto/gp_com.gamenauts.ninjafishingfull/shot5.jpg"
   ],
-  "_idx": 205
+  "_idx": 138
  },
  {
   "ip": "naruto",
@@ -6113,7 +4099,7 @@ window.APPS = [
    "images/naruto/gp_com.BitEasyInteractive.NinjaMaster/shot4.jpg",
    "images/naruto/gp_com.BitEasyInteractive.NinjaMaster/shot5.jpg"
   ],
-  "_idx": 206
+  "_idx": 139
  },
  {
   "ip": "naruto",
@@ -6144,7 +4130,7 @@ window.APPS = [
    "images/naruto/gp_com.pandadagames.ninja.global/shot4.jpg",
    "images/naruto/gp_com.pandadagames.ninja.global/shot5.jpg"
   ],
-  "_idx": 207
+  "_idx": 140
  },
  {
   "ip": "naruto",
@@ -6175,7 +4161,7 @@ window.APPS = [
    "images/naruto/gp_air.NinjaRift/shot4.jpg",
    "images/naruto/gp_air.NinjaRift/shot5.jpg"
   ],
-  "_idx": 208
+  "_idx": 141
  },
  {
   "ip": "naruto",
@@ -6199,7 +4185,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_id.ninjasage/icon.jpg",
   "shots": [],
-  "_idx": 209
+  "_idx": 142
  },
  {
   "ip": "naruto",
@@ -6229,7 +4215,7 @@ window.APPS = [
    "images/naruto/gp_com.NinjaShinobi.NinjaGame/shot4.jpg",
    "images/naruto/gp_com.NinjaShinobi.NinjaGame/shot5.jpg"
   ],
-  "_idx": 210
+  "_idx": 143
  },
  {
   "ip": "naruto",
@@ -6259,7 +4245,7 @@ window.APPS = [
    "images/naruto/gp_com.chronicleplay.ninjashinobi/shot4.jpg",
    "images/naruto/gp_com.chronicleplay.ninjashinobi/shot5.jpg"
   ],
-  "_idx": 211
+  "_idx": 144
  },
  {
   "ip": "naruto",
@@ -6283,7 +4269,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.dotgears.ninjabounce/icon.jpg",
   "shots": [],
-  "_idx": 212
+  "_idx": 145
  },
  {
   "ip": "naruto",
@@ -6313,7 +4299,7 @@ window.APPS = [
    "images/naruto/gp_com.kdjngrej.xcnbjq/shot4.jpg",
    "images/naruto/gp_com.kdjngrej.xcnbjq/shot5.jpg"
   ],
-  "_idx": 213
+  "_idx": 146
  },
  {
   "ip": "naruto",
@@ -6344,7 +4330,7 @@ window.APPS = [
    "images/naruto/gp_com.puzzlemonsters.ninjasurvivors/shot4.jpg",
    "images/naruto/gp_com.puzzlemonsters.ninjasurvivors/shot5.jpg"
   ],
-  "_idx": 214
+  "_idx": 147
  },
  {
   "ip": "naruto",
@@ -6374,7 +4360,7 @@ window.APPS = [
    "images/naruto/gp_com.cerebralfix.ninjatobu/shot4.jpg",
    "images/naruto/gp_com.cerebralfix.ninjatobu/shot5.jpg"
   ],
-  "_idx": 215
+  "_idx": 148
  },
  {
   "ip": "naruto",
@@ -6405,7 +4391,7 @@ window.APPS = [
    "images/naruto/gp_com.ludia.tmnt/shot4.jpg",
    "images/naruto/gp_com.ludia.tmnt/shot5.jpg"
   ],
-  "_idx": 216
+  "_idx": 149
  },
  {
   "ip": "naruto",
@@ -6429,7 +4415,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.nexeralabs.ninjarps/icon.jpg",
   "shots": [],
-  "_idx": 217
+  "_idx": 150
  },
  {
   "ip": "naruto",
@@ -6459,7 +4445,7 @@ window.APPS = [
    "images/naruto/gp_ninja.creed.sniper.real3d.action.free.android/shot4.jpg",
    "images/naruto/gp_ninja.creed.sniper.real3d.action.free.android/shot5.jpg"
   ],
-  "_idx": 218
+  "_idx": 151
  },
  {
   "ip": "naruto",
@@ -6488,7 +4474,7 @@ window.APPS = [
    "images/naruto/gp_com.shadowoops.and/shot4.jpg",
    "images/naruto/gp_com.shadowoops.and/shot5.jpg"
   ],
-  "_idx": 219
+  "_idx": 152
  },
  {
   "ip": "one_piece",
@@ -6519,7 +4505,7 @@ window.APPS = [
    "images/one_piece/gp_com.bandainamcoent.opbrww/shot4.jpg",
    "images/one_piece/gp_com.bandainamcoent.opbrww/shot5.jpg"
   ],
-  "_idx": 220
+  "_idx": 153
  },
  {
   "ip": "one_piece",
@@ -6550,7 +4536,7 @@ window.APPS = [
    "images/one_piece/gp_com.namcobandaigames.spmoja010E/shot4.jpg",
    "images/one_piece/gp_com.namcobandaigames.spmoja010E/shot5.jpg"
   ],
-  "_idx": 221
+  "_idx": 154
  },
  {
   "ip": "one_piece",
@@ -6581,7 +4567,7 @@ window.APPS = [
    "images/one_piece/gp_com.bandainamcoent.op_restaurant/shot4.jpg",
    "images/one_piece/gp_com.bandainamcoent.op_restaurant/shot5.jpg"
   ],
-  "_idx": 222
+  "_idx": 155
  },
  {
   "ip": "dragon_ball",
@@ -6610,7 +4596,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.mdkwujdf.qkfhjz/shot4.jpg",
    "images/dragon_ball/gp_com.mdkwujdf.qkfhjz/shot5.jpg"
   ],
-  "_idx": 223
+  "_idx": 156
  },
  {
   "ip": "one_piece",
@@ -6640,7 +4626,7 @@ window.APPS = [
    "images/one_piece/gp_com.grus.game.devil.fruits/shot4.jpg",
    "images/one_piece/gp_com.grus.game.devil.fruits/shot5.jpg"
   ],
-  "_idx": 224
+  "_idx": 157
  },
  {
   "ip": "one_piece",
@@ -6664,7 +4650,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/one_piece/gp_com.jellybtn.cashkingmobile/icon.jpg",
   "shots": [],
-  "_idx": 225
+  "_idx": 158
  },
  {
   "ip": "one_piece",
@@ -6694,7 +4680,7 @@ window.APPS = [
    "images/one_piece/gp_com.nexsync.pirate.adventure.devil.fruits/shot4.jpg",
    "images/one_piece/gp_com.nexsync.pirate.adventure.devil.fruits/shot5.jpg"
   ],
-  "_idx": 226
+  "_idx": 159
  },
  {
   "ip": "one_piece",
@@ -6724,7 +4710,7 @@ window.APPS = [
    "images/one_piece/gp_com.orangeapps.piratetreasure/shot4.jpg",
    "images/one_piece/gp_com.orangeapps.piratetreasure/shot5.jpg"
   ],
-  "_idx": 227
+  "_idx": 160
  },
  {
   "ip": "one_piece",
@@ -6754,7 +4740,7 @@ window.APPS = [
    "images/one_piece/gp_com.evnsgerg.berbma/shot4.jpg",
    "images/one_piece/gp_com.evnsgerg.berbma/shot5.jpg"
   ],
-  "_idx": 228
+  "_idx": 161
  },
  {
   "ip": "one_piece",
@@ -6784,7 +4770,7 @@ window.APPS = [
    "images/one_piece/gp_com.herocraft.game.pirates.and.puzzles.match.pvp/shot4.jpg",
    "images/one_piece/gp_com.herocraft.game.pirates.and.puzzles.match.pvp/shot5.jpg"
   ],
-  "_idx": 229
+  "_idx": 162
  },
  {
   "ip": "one_piece",
@@ -6814,7 +4800,7 @@ window.APPS = [
    "images/one_piece/gp_com.micabyte.android.pirates.gold/shot4.jpg",
    "images/one_piece/gp_com.micabyte.android.pirates.gold/shot5.jpg"
   ],
-  "_idx": 230
+  "_idx": 163
  },
  {
   "ip": "one_piece",
@@ -6838,7 +4824,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/one_piece/gp_at.development.IndustryIsland/icon.jpg",
   "shots": [],
-  "_idx": 231
+  "_idx": 164
  },
  {
   "ip": "one_piece",
@@ -6868,7 +4854,7 @@ window.APPS = [
    "images/one_piece/gp_com.glu.piratesever/shot4.jpg",
    "images/one_piece/gp_com.glu.piratesever/shot5.jpg"
   ],
-  "_idx": 232
+  "_idx": 165
  },
  {
   "ip": "one_piece",
@@ -6898,7 +4884,7 @@ window.APPS = [
    "images/one_piece/gp_com.joycity.potc/shot4.jpg",
    "images/one_piece/gp_com.joycity.potc/shot5.jpg"
   ],
-  "_idx": 233
+  "_idx": 166
  },
  {
   "ip": "one_piece",
@@ -6928,7 +4914,7 @@ window.APPS = [
    "images/one_piece/gp_com.piratesoutlaws.fabledgame/shot4.jpg",
    "images/one_piece/gp_com.piratesoutlaws.fabledgame/shot5.jpg"
   ],
-  "_idx": 234
+  "_idx": 167
  },
  {
   "ip": "naruto",
@@ -6952,7 +4938,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.gp.pocket.ninja/icon.jpg",
   "shots": [],
-  "_idx": 235
+  "_idx": 168
  },
  {
   "ip": "pokemon",
@@ -6983,7 +4969,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemoncafemix/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemoncafemix/shot5.jpg"
   ],
-  "_idx": 236
+  "_idx": 169
  },
  {
   "ip": "pokemon",
@@ -7014,7 +5000,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonchampions/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonchampions/shot5.jpg"
   ],
-  "_idx": 237
+  "_idx": 170
  },
  {
   "ip": "pokemon",
@@ -7045,7 +5031,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonfriends/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonfriends/shot5.jpg"
   ],
-  "_idx": 238
+  "_idx": 171
  },
  {
   "ip": "pokemon",
@@ -7076,7 +5062,7 @@ window.APPS = [
    "images/pokemon/gp_com.nianticlabs.pokemongo/shot4.jpg",
    "images/pokemon/gp_com.nianticlabs.pokemongo/shot5.jpg"
   ],
-  "_idx": 239
+  "_idx": 172
  },
  {
   "ip": "pokemon",
@@ -7100,7 +5086,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/pokemon/gp_jp.pokemon.pokemongoita/icon.jpg",
   "shots": [],
-  "_idx": 240
+  "_idx": 173
  },
  {
   "ip": "pokemon",
@@ -7131,7 +5117,7 @@ window.APPS = [
    "images/pokemon/gp_com.dena.a12026418/shot4.jpg",
    "images/pokemon/gp_com.dena.a12026418/shot5.jpg"
   ],
-  "_idx": 241
+  "_idx": 174
  },
  {
   "ip": "pokemon",
@@ -7162,7 +5148,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonquest/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonquest/shot5.jpg"
   ],
-  "_idx": 242
+  "_idx": 175
  },
  {
   "ip": "pokemon",
@@ -7193,7 +5179,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.poketoru/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.poketoru/shot5.jpg"
   ],
-  "_idx": 243
+  "_idx": 176
  },
  {
   "ip": "pokemon",
@@ -7224,7 +5210,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonsleep/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonsleep/shot5.jpg"
   ],
-  "_idx": 244
+  "_idx": 177
  },
  {
   "ip": "pokemon",
@@ -7255,7 +5241,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonsmile/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonsmile/shot5.jpg"
   ],
-  "_idx": 245
+  "_idx": 178
  },
  {
   "ip": "pokemon",
@@ -7285,7 +5271,7 @@ window.APPS = [
    "images/pokemon/gp_com.pokemon.pokemontcgl/shot4.jpg",
    "images/pokemon/gp_com.pokemon.pokemontcgl/shot5.jpg"
   ],
-  "_idx": 246
+  "_idx": 179
  },
  {
   "ip": "pokemon",
@@ -7316,7 +5302,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemontcgp/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemontcgp/shot5.jpg"
   ],
-  "_idx": 247
+  "_idx": 180
  },
  {
   "ip": "pokemon",
@@ -7347,7 +5333,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonunite/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonunite/shot5.jpg"
   ],
-  "_idx": 248
+  "_idx": 181
  },
  {
   "ip": "pokemon",
@@ -7378,7 +5364,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.koiking/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.koiking/shot5.jpg"
   ],
-  "_idx": 249
+  "_idx": 182
  },
  {
   "ip": "naruto",
@@ -7408,7 +5394,7 @@ window.APPS = [
    "images/naruto/gp_com.prideofnindo.gp/shot4.jpg",
    "images/naruto/gp_com.prideofnindo.gp/shot5.jpg"
   ],
-  "_idx": 250
+  "_idx": 183
  },
  {
   "ip": "naruto",
@@ -7437,7 +5423,7 @@ window.APPS = [
    "images/naruto/gp_com.sage.path/shot4.jpg",
    "images/naruto/gp_com.sage.path/shot5.jpg"
   ],
-  "_idx": 251
+  "_idx": 184
  },
  {
   "ip": "one_piece",
@@ -7467,7 +5453,7 @@ window.APPS = [
    "images/one_piece/gp_com.roawigg.qrweongs/shot4.jpg",
    "images/one_piece/gp_com.roawigg.qrweongs/shot5.jpg"
   ],
-  "_idx": 252
+  "_idx": 185
  },
  {
   "ip": "dragon_ball",
@@ -7498,7 +5484,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.wehjdsk.pjrkldshj/shot4.jpg",
    "images/dragon_ball/gp_com.wehjdsk.pjrkldshj/shot5.jpg"
   ],
-  "_idx": 253
+  "_idx": 186
  },
  {
   "ip": "dragon_ball",
@@ -7529,7 +5515,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.nefejskl.owqfnfks/shot4.jpg",
    "images/dragon_ball/gp_com.nefejskl.owqfnfks/shot5.jpg"
   ],
-  "_idx": 254
+  "_idx": 187
  },
  {
   "ip": "dragon_ball",
@@ -7560,7 +5546,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.nhp.saiyanstickmanfury/shot4.jpg",
    "images/dragon_ball/gp_com.nhp.saiyanstickmanfury/shot5.jpg"
   ],
-  "_idx": 255
+  "_idx": 188
  },
  {
   "ip": "dragon_ball",
@@ -7590,7 +5576,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.lisanngame.saiyansurvivor/shot4.jpg",
    "images/dragon_ball/gp_com.lisanngame.saiyansurvivor/shot5.jpg"
   ],
-  "_idx": 256
+  "_idx": 189
  },
  {
   "ip": "naruto",
@@ -7620,7 +5606,7 @@ window.APPS = [
    "images/naruto/gp_ru.ruquon.sakurabranch/shot4.jpg",
    "images/naruto/gp_ru.ruquon.sakurabranch/shot5.jpg"
   ],
-  "_idx": 257
+  "_idx": 190
  },
  {
   "ip": "naruto",
@@ -7650,7 +5636,7 @@ window.APPS = [
    "images/naruto/gp_com.tapriquegames.mahjong/shot4.jpg",
    "images/naruto/gp_com.tapriquegames.mahjong/shot5.jpg"
   ],
-  "_idx": 258
+  "_idx": 191
  },
  {
   "ip": "naruto",
@@ -7680,7 +5666,7 @@ window.APPS = [
    "images/naruto/gp_uk.aixo.sakurafoodstory/shot4.jpg",
    "images/naruto/gp_uk.aixo.sakurafoodstory/shot5.jpg"
   ],
-  "_idx": 259
+  "_idx": 192
  },
  {
   "ip": "naruto",
@@ -7710,7 +5696,7 @@ window.APPS = [
    "images/naruto/gp_com.octavepixma.sasukeninja/shot3.jpg",
    "images/naruto/gp_com.octavepixma.sasukeninja/shot4.jpg"
   ],
-  "_idx": 260
+  "_idx": 193
  },
  {
   "ip": "naruto",
@@ -7741,7 +5727,7 @@ window.APPS = [
    "images/naruto/gp_com.lessatapo.craft1man.ninjaadventure/shot4.jpg",
    "images/naruto/gp_com.lessatapo.craft1man.ninjaadventure/shot5.jpg"
   ],
-  "_idx": 261
+  "_idx": 194
  },
  {
   "ip": "naruto",
@@ -7772,7 +5758,7 @@ window.APPS = [
    "images/naruto/gp_com.craftworld.craft.ninja.hero/shot4.jpg",
    "images/naruto/gp_com.craftworld.craft.ninja.hero/shot5.jpg"
   ],
-  "_idx": 262
+  "_idx": 195
  },
  {
   "ip": "one_piece",
@@ -7802,7 +5788,7 @@ window.APPS = [
    "images/one_piece/gp_com.seaofconquest.global/shot4.jpg",
    "images/one_piece/gp_com.seaofconquest.global/shot5.jpg"
   ],
-  "_idx": 263
+  "_idx": 196
  },
  {
   "ip": "naruto",
@@ -7832,7 +5818,7 @@ window.APPS = [
    "images/naruto/gp_com.fansipan.stickman.shadow.knights.fightinggames/shot4.jpg",
    "images/naruto/gp_com.fansipan.stickman.shadow.knights.fightinggames/shot5.jpg"
   ],
-  "_idx": 264
+  "_idx": 197
  },
  {
   "ip": "naruto",
@@ -7862,7 +5848,7 @@ window.APPS = [
    "images/naruto/gp_com.fansipan.stickman.fight.shadow.knights/shot4.jpg",
    "images/naruto/gp_com.fansipan.stickman.fight.shadow.knights/shot5.jpg"
   ],
-  "_idx": 265
+  "_idx": 198
  },
  {
   "ip": "naruto",
@@ -7891,7 +5877,7 @@ window.APPS = [
    "images/naruto/gp_com.emperorsoft.shadowsamurai/shot4.jpg",
    "images/naruto/gp_com.emperorsoft.shadowsamurai/shot5.jpg"
   ],
-  "_idx": 266
+  "_idx": 199
  },
  {
   "ip": "one_piece",
@@ -7919,7 +5905,7 @@ window.APPS = [
    "images/one_piece/gp_appjk.ikyr.j6hz/shot3.jpg",
    "images/one_piece/gp_appjk.ikyr.j6hz/shot4.jpg"
   ],
-  "_idx": 267
+  "_idx": 200
  },
  {
   "ip": "bleach",
@@ -7949,7 +5935,7 @@ window.APPS = [
    "images/bleach/gp_com.shigak.reckon/shot4.jpg",
    "images/bleach/gp_com.shigak.reckon/shot5.jpg"
   ],
-  "_idx": 268
+  "_idx": 201
  },
  {
   "ip": "naruto",
@@ -7979,7 +5965,7 @@ window.APPS = [
    "images/naruto/gp_com.risesgame.shinobiepicbattle/shot4.jpg",
    "images/naruto/gp_com.risesgame.shinobiepicbattle/shot5.jpg"
   ],
-  "_idx": 269
+  "_idx": 202
  },
  {
   "ip": "naruto",
@@ -8009,7 +5995,7 @@ window.APPS = [
    "images/naruto/gp_jp.interactive_studio.newninjabishoujo/shot4.jpg",
    "images/naruto/gp_jp.interactive_studio.newninjabishoujo/shot5.jpg"
   ],
-  "_idx": 270
+  "_idx": 203
  },
  {
   "ip": "naruto",
@@ -8039,7 +6025,7 @@ window.APPS = [
    "images/naruto/gp_com.infinitygames.shinobi/shot4.jpg",
    "images/naruto/gp_com.infinitygames.shinobi/shot5.jpg"
   ],
-  "_idx": 271
+  "_idx": 204
  },
  {
   "ip": "naruto",
@@ -8069,7 +6055,7 @@ window.APPS = [
    "images/naruto/gp_com.canyougames.shinobiimmortals/shot4.jpg",
    "images/naruto/gp_com.canyougames.shinobiimmortals/shot5.jpg"
   ],
-  "_idx": 272
+  "_idx": 205
  },
  {
   "ip": "naruto",
@@ -8099,7 +6085,7 @@ window.APPS = [
    "images/naruto/gp_com.shinobijourney.app/shot4.jpg",
    "images/naruto/gp_com.shinobijourney.app/shot5.jpg"
   ],
-  "_idx": 273
+  "_idx": 206
  },
  {
   "ip": "naruto",
@@ -8129,7 +6115,7 @@ window.APPS = [
    "images/naruto/gp_com.weave.hykar/shot4.jpg",
    "images/naruto/gp_com.weave.hykar/shot5.jpg"
   ],
-  "_idx": 274
+  "_idx": 207
  },
  {
   "ip": "naruto",
@@ -8159,7 +6145,7 @@ window.APPS = [
    "images/naruto/gp_com.g4a.shinobilegends/shot4.jpg",
    "images/naruto/gp_com.g4a.shinobilegends/shot5.jpg"
   ],
-  "_idx": 275
+  "_idx": 208
  },
  {
   "ip": "naruto",
@@ -8189,7 +6175,7 @@ window.APPS = [
    "images/naruto/gp_com.TheAppMakerPro.ShinobiMaster/shot4.jpg",
    "images/naruto/gp_com.TheAppMakerPro.ShinobiMaster/shot5.jpg"
   ],
-  "_idx": 276
+  "_idx": 209
  },
  {
   "ip": "naruto",
@@ -8219,7 +6205,7 @@ window.APPS = [
    "images/naruto/gp_com.miniokey.shinobimatch/shot4.jpg",
    "images/naruto/gp_com.miniokey.shinobimatch/shot5.jpg"
   ],
-  "_idx": 277
+  "_idx": 210
  },
  {
   "ip": "naruto",
@@ -8249,7 +6235,7 @@ window.APPS = [
    "images/naruto/gp_com.risesgame.shinobimmorising/shot4.jpg",
    "images/naruto/gp_com.risesgame.shinobimmorising/shot5.jpg"
   ],
-  "_idx": 278
+  "_idx": 211
  },
  {
   "ip": "naruto",
@@ -8279,7 +6265,7 @@ window.APPS = [
    "images/naruto/gp_com.shodunveed.gp/shot4.jpg",
    "images/naruto/gp_com.shodunveed.gp/shot5.jpg"
   ],
-  "_idx": 279
+  "_idx": 212
  },
  {
   "ip": "naruto",
@@ -8309,7 +6295,7 @@ window.APPS = [
    "images/naruto/gp_com.BuGameStudio.ShinobiStormElementClash/shot4.jpg",
    "images/naruto/gp_com.BuGameStudio.ShinobiStormElementClash/shot5.jpg"
   ],
-  "_idx": 280
+  "_idx": 213
  },
  {
   "ip": "naruto",
@@ -8337,7 +6323,7 @@ window.APPS = [
    "images/naruto/gp_air.com.technotal.shinobiwarfare/shot2.jpg",
    "images/naruto/gp_air.com.technotal.shinobiwarfare/shot3.jpg"
   ],
-  "_idx": 281
+  "_idx": 214
  },
  {
   "ip": "naruto",
@@ -8367,7 +6353,7 @@ window.APPS = [
    "images/naruto/gp_com.clashofdestiny.gp/shot4.jpg",
    "images/naruto/gp_com.clashofdestiny.gp/shot5.jpg"
   ],
-  "_idx": 282
+  "_idx": 215
  },
  {
   "ip": "naruto",
@@ -8398,7 +6384,7 @@ window.APPS = [
    "images/naruto/gp_com.tailed.shinobi/shot4.jpg",
    "images/naruto/gp_com.tailed.shinobi/shot5.jpg"
   ],
-  "_idx": 283
+  "_idx": 216
  },
  {
   "ip": "bleach",
@@ -8429,7 +6415,7 @@ window.APPS = [
    "images/bleach/gp_com.sourpe.treia/shot4.jpg",
    "images/bleach/gp_com.sourpe.treia/shot5.jpg"
   ],
-  "_idx": 284
+  "_idx": 217
  },
  {
   "ip": "one_piece",
@@ -8458,7 +6444,7 @@ window.APPS = [
    "images/one_piece/gp_com.starryaseas.idle/shot4.jpg",
    "images/one_piece/gp_com.starryaseas.idle/shot5.jpg"
   ],
-  "_idx": 285
+  "_idx": 218
  },
  {
   "ip": "naruto",
@@ -8489,7 +6475,7 @@ window.APPS = [
    "images/naruto/gp_com.stealthgame.master/shot4.jpg",
    "images/naruto/gp_com.stealthgame.master/shot5.jpg"
   ],
-  "_idx": 286
+  "_idx": 219
  },
  {
   "ip": "jujutsu_kaisen",
@@ -8519,7 +6505,7 @@ window.APPS = [
    "images/jujutsu_kaisen/gp_com.mana.stickmancursed.phantomfight/shot4.jpg",
    "images/jujutsu_kaisen/gp_com.mana.stickmancursed.phantomfight/shot5.jpg"
   ],
-  "_idx": 287
+  "_idx": 220
  },
  {
   "ip": "naruto",
@@ -8543,7 +6529,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.managames.stickman.ninja3vs3.fight/icon.jpg",
   "shots": [],
-  "_idx": 288
+  "_idx": 221
  },
  {
   "ip": "naruto",
@@ -8574,7 +6560,7 @@ window.APPS = [
    "images/naruto/gp_com.mana.stickman.warrios.shinobi.fight/shot4.jpg",
    "images/naruto/gp_com.mana.stickman.warrios.shinobi.fight/shot5.jpg"
   ],
-  "_idx": 289
+  "_idx": 222
  },
  {
   "ip": "dragon_ball",
@@ -8605,7 +6591,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.zgames.supergokuworld/shot4.jpg",
    "images/dragon_ball/gp_com.zgames.supergokuworld/shot5.jpg"
   ],
-  "_idx": 290
+  "_idx": 223
  },
  {
   "ip": "dragon_ball",
@@ -8632,7 +6618,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.shpower.gp.hwk/shot2.jpg",
    "images/dragon_ball/gp_com.shpower.gp.hwk/shot3.jpg"
   ],
-  "_idx": 291
+  "_idx": 224
  },
  {
   "ip": "naruto",
@@ -8663,7 +6649,7 @@ window.APPS = [
    "images/naruto/gp_com.hg.takashi.ninjagames/shot4.jpg",
    "images/naruto/gp_com.hg.takashi.ninjagames/shot5.jpg"
   ],
-  "_idx": 292
+  "_idx": 225
  },
  {
   "ip": "naruto",
@@ -8694,7 +6680,7 @@ window.APPS = [
    "images/naruto/gp_com.BrokenGlass.TapNinja/shot4.jpg",
    "images/naruto/gp_com.BrokenGlass.TapNinja/shot5.jpg"
   ],
-  "_idx": 293
+  "_idx": 226
  },
  {
   "ip": "naruto",
@@ -8725,7 +6711,7 @@ window.APPS = [
    "images/naruto/gp_com.resurgegames.tenno/shot4.jpg",
    "images/naruto/gp_com.resurgegames.tenno/shot5.jpg"
   ],
-  "_idx": 294
+  "_idx": 227
  },
  {
   "ip": "one_piece",
@@ -8755,7 +6741,7 @@ window.APPS = [
    "images/one_piece/gp_com.lonewolfgames.losttreasure/shot4.jpg",
    "images/one_piece/gp_com.lonewolfgames.losttreasure/shot5.jpg"
   ],
-  "_idx": 295
+  "_idx": 228
  },
  {
   "ip": "naruto",
@@ -8779,7 +6765,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.keshxcj.wrfudcfj/icon.jpg",
   "shots": [],
-  "_idx": 296
+  "_idx": 229
  },
  {
   "ip": "naruto",
@@ -8803,7 +6789,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.shjgrfhjk.rtuixnz/icon.jpg",
   "shots": [],
-  "_idx": 297
+  "_idx": 230
  },
  {
   "ip": "one_piece",
@@ -8831,7 +6817,7 @@ window.APPS = [
    "images/one_piece/gp_com.legendsseaof.and/shot3.jpg",
    "images/one_piece/gp_com.legendsseaof.and/shot4.jpg"
   ],
-  "_idx": 298
+  "_idx": 231
  },
  {
   "ip": "dragon_ball",
@@ -8861,7 +6847,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.fhgbfghj.aekq/shot4.jpg",
    "images/dragon_ball/gp_com.fhgbfghj.aekq/shot5.jpg"
   ],
-  "_idx": 299
+  "_idx": 232
  },
  {
   "ip": "dragon_ball",
@@ -8891,7 +6877,7 @@ window.APPS = [
    "images/dragon_ball/gp_dragon.battle.z.saiyan.goku.vs.moro/shot4.jpg",
    "images/dragon_ball/gp_dragon.battle.z.saiyan.goku.vs.moro/shot5.jpg"
   ],
-  "_idx": 300
+  "_idx": 233
  },
  {
   "ip": "dragon_ball",
@@ -8920,7 +6906,7 @@ window.APPS = [
    "images/dragon_ball/gp_zeni.chaojiz.com/shot4.jpg",
    "images/dragon_ball/gp_zeni.chaojiz.com/shot5.jpg"
   ],
-  "_idx": 301
+  "_idx": 234
  },
  {
   "ip": "one_piece",
@@ -8944,7 +6930,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/one_piece/gp_com.xbomsde.khsaue/icon.jpg",
   "shots": [],
-  "_idx": 302
+  "_idx": 235
  },
  {
   "ip": "naruto",
@@ -8968,7 +6954,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_net.kairosoft.android.ninja_en/icon.jpg",
   "shots": [],
-  "_idx": 303
+  "_idx": 236
  },
  {
   "ip": "one_piece",
@@ -8992,7 +6978,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/one_piece/gp_net.kairosoft.android.pirate_en/icon.jpg",
   "shots": [],
-  "_idx": 304
+  "_idx": 237
  },
  {
   "ip": "one_piece",
@@ -9016,7 +7002,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/one_piece/gp_net.kairosoft.android.piratedx/icon.jpg",
   "shots": [],
-  "_idx": 305
+  "_idx": 238
  },
  {
   "ip": "one_piece",
@@ -9040,7 +7026,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/one_piece/gp_com.cayenne.gvl/icon.jpg",
   "shots": [],
-  "_idx": 306
+  "_idx": 239
  },
  {
   "ip": "one_piece",
@@ -9070,7 +7056,7 @@ window.APPS = [
    "images/one_piece/gp_com.dhhai.mxian/shot4.jpg",
    "images/one_piece/gp_com.dhhai.mxian/shot5.jpg"
   ],
-  "_idx": 307
+  "_idx": 240
  },
  {
   "ip": "one_piece",
@@ -9094,7 +7080,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/one_piece/gp_com.gamexdd.dhgg/icon.jpg",
   "shots": [],
-  "_idx": 308
+  "_idx": 241
  },
  {
   "ip": "naruto",
@@ -9123,7 +7109,7 @@ window.APPS = [
    "images/naruto/gp_com.yhlzj.mt/shot4.jpg",
    "images/naruto/gp_com.yhlzj.mt/shot5.jpg"
   ],
-  "_idx": 309
+  "_idx": 242
  },
  {
   "ip": "naruto",
@@ -9147,7 +7133,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_net.gameduo.ninja/icon.jpg",
   "shots": [],
-  "_idx": 310
+  "_idx": 243
  },
  {
   "ip": "naruto",
@@ -9171,7 +7157,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.naruto.ilde.xm/icon.jpg",
   "shots": [],
-  "_idx": 311
+  "_idx": 244
  },
  {
   "ip": "naruto",
@@ -9195,7 +7181,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.halfbrick.fruitninjaclassicplusandroid/icon.jpg",
   "shots": [],
-  "_idx": 312
+  "_idx": 245
  },
  {
   "ip": "naruto",
@@ -9219,31 +7205,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.unimob.stickman.master.shadow/icon.jpg",
   "shots": [],
-  "_idx": 313
- },
- {
-  "ip": "bleach",
-  "ip_zh": "死神",
-  "platform": "Google Play",
-  "name": "異界三國：死神契約",
-  "id": "com.mover.twqyfhl",
-  "url": "https://play.google.com/store/apps/details?id=com.mover.twqyfhl",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Mover Games Limited",
-  "rating": 4.63,
-  "rating_count": "7595",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/bleach/gp_com.mover.twqyfhl/icon.jpg",
-  "shots": [],
-  "_idx": 314
+  "_idx": 246
  },
  {
   "ip": "misc",
@@ -9267,7 +7229,31 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.mover.twqyfhl/icon.jpg",
   "shots": [],
-  "_idx": 315
+  "_idx": 247
+ },
+ {
+  "ip": "misc",
+  "ip_zh": "杂项",
+  "platform": "Google Play",
+  "name": "異界三國：死神契約",
+  "id": "com.mover.twqyfhl",
+  "url": "https://play.google.com/store/apps/details?id=com.mover.twqyfhl",
+  "regions": [
+   "台湾",
+   "香港"
+  ],
+  "release_date": "",
+  "sort_key": "",
+  "developer": "Mover Games Limited",
+  "rating": 4.63,
+  "rating_count": "7595",
+  "price": "Free",
+  "is_official": false,
+  "link_dead": false,
+  "tags": [],
+  "icon": "images/bleach/gp_com.mover.twqyfhl/icon.jpg",
+  "shots": [],
+  "_idx": 248
  },
  {
   "ip": "dragon_ball",
@@ -9297,7 +7283,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.gdbw.auel/shot4.jpg",
    "images/dragon_ball/gp_com.gdbw.auel/shot5.jpg"
   ],
-  "_idx": 316
+  "_idx": 249
  },
  {
   "ip": "one_piece",
@@ -9321,7 +7307,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/one_piece/gp_com.mfeurtv.psndygr/icon.jpg",
   "shots": [],
-  "_idx": 317
+  "_idx": 250
  },
  {
   "ip": "one_piece",
@@ -9351,7 +7337,7 @@ window.APPS = [
    "images/one_piece/gp_com.zsagamge.alsrgsh/shot4.jpg",
    "images/one_piece/gp_com.zsagamge.alsrgsh/shot5.jpg"
   ],
-  "_idx": 318
+  "_idx": 251
  },
  {
   "ip": "one_piece",
@@ -9375,54 +7361,6 @@ window.APPS = [
   "tags": [],
   "icon": "images/one_piece/gp_com.azurgames.sailships/icon.jpg",
   "shots": [],
-  "_idx": 319
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "航海纷争",
-  "id": "com.qiwankeji.dhh.cn.google",
-  "url": "https://play.google.com/store/apps/details?id=com.qiwankeji.dhh.cn.google",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "杭州七玩科技有限公司",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.qiwankeji.dhh.cn.google/icon.jpg",
-  "shots": [],
-  "_idx": 320
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "航海霸業-中世紀海戰手游",
-  "id": "com.wifi.oceantradeking",
-  "url": "https://play.google.com/store/apps/details?id=com.wifi.oceantradeking",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "WATCHWELL PTE. LTD.",
-  "rating": 4.34,
-  "rating_count": "4603",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.wifi.oceantradeking/icon.jpg",
-  "shots": [],
-  "_idx": 321
+  "_idx": 252
  }
 ];
