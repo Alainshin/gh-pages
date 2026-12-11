@@ -565,8 +565,8 @@ window.APPS = [
   "_idx": 18
  },
  {
-  "ip": "bleach",
-  "ip_zh": "死神",
+  "ip": "misc",
+  "ip_zh": "杂项",
   "platform": "App Store",
   "name": "異界三國：死神契約",
   "id": "6745937584",
@@ -776,66 +776,6 @@ window.APPS = [
   "_idx": 25
  },
  {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "大航海時代：傳說",
-  "id": "6670187787",
-  "url": "https://apps.apple.com/hk/app/%E5%A4%A7%E8%88%AA%E6%B5%B7%E6%99%82%E4%BB%A3-%E5%82%B3%E8%AA%AA/id6670187787?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2025-01-10",
-  "sort_key": "2025-01-10",
-  "developer": "SO-CAYENNE MOBILE ENTERTAINMENT CO., LTD.",
-  "rating": 4.58228,
-  "rating_count": 553,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": true,
-  "tags": [],
-  "icon": "images/one_piece/ios_6670187787/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_6670187787/shot1.jpg",
-   "images/one_piece/ios_6670187787/shot2.jpg",
-   "images/one_piece/ios_6670187787/shot3.jpg",
-   "images/one_piece/ios_6670187787/shot4.jpg",
-   "images/one_piece/ios_6670187787/shot5.jpg"
-  ],
-  "_idx": 26
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "The Lost Pirate: Treasure Hunt",
-  "id": "6738653792",
-  "url": "https://apps.apple.com/us/app/the-lost-pirate-treasure-hunt/id6738653792?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2024-12-05",
-  "sort_key": "2024-12-05",
-  "developer": "24 HIT Riga SIA",
-  "rating": 4.67544,
-  "rating_count": 228,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_6738653792/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_6738653792/shot1.jpg",
-   "images/one_piece/ios_6738653792/shot2.jpg",
-   "images/one_piece/ios_6738653792/shot3.jpg",
-   "images/one_piece/ios_6738653792/shot4.jpg",
-   "images/one_piece/ios_6738653792/shot5.jpg"
-  ],
-  "_idx": 27
- },
- {
   "ip": "jujutsu_kaisen",
   "ip_zh": "咒术回战",
   "platform": "App Store",
@@ -864,7 +804,7 @@ window.APPS = [
    "images/jujutsu_kaisen/ios_6475925341/shot4.jpg",
    "images/jujutsu_kaisen/ios_6475925341/shot5.jpg"
   ],
-  "_idx": 28
+  "_idx": 26
  },
  {
   "ip": "pokemon",
@@ -895,7 +835,7 @@ window.APPS = [
    "images/pokemon/ios_6479970832/shot4.jpg",
    "images/pokemon/ios_6479970832/shot5.jpg"
   ],
-  "_idx": 29
+  "_idx": 27
  },
  {
   "ip": "one_piece",
@@ -925,7 +865,7 @@ window.APPS = [
    "images/one_piece/ios_6479682163/shot4.jpg",
    "images/one_piece/ios_6479682163/shot5.jpg"
   ],
-  "_idx": 30
+  "_idx": 28
  },
  {
   "ip": "naruto",
@@ -953,37 +893,7 @@ window.APPS = [
    "images/naruto/ios_6479512734/shot2.jpg",
    "images/naruto/ios_6479512734/shot3.jpg"
   ],
-  "_idx": 31
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Bounty Bash: Idle Pirate RPG",
-  "id": "6446805044",
-  "url": "https://apps.apple.com/us/app/bounty-bash-idle-pirate-rpg/id6446805044?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2024-09-05",
-  "sort_key": "2024-09-05",
-  "developer": "Limebolt Inc",
-  "rating": 4.83816,
-  "rating_count": 5005,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_6446805044/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_6446805044/shot1.jpg",
-   "images/one_piece/ios_6446805044/shot2.jpg",
-   "images/one_piece/ios_6446805044/shot3.jpg",
-   "images/one_piece/ios_6446805044/shot4.jpg",
-   "images/one_piece/ios_6446805044/shot5.jpg"
-  ],
-  "_idx": 32
+  "_idx": 29
  },
  {
   "ip": "naruto",
@@ -1013,7 +923,7 @@ window.APPS = [
    "images/naruto/ios_6475667180/shot4.jpg",
    "images/naruto/ios_6475667180/shot5.jpg"
   ],
-  "_idx": 33
+  "_idx": 30
  },
  {
   "ip": "digimon",
@@ -1042,65 +952,7 @@ window.APPS = [
    "images/digimon/ios_1630691814/shot4.jpg",
    "images/digimon/ios_1630691814/shot5.jpg"
   ],
-  "_idx": 34
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Sea of Conquest: Pirate War",
-  "id": "6463715971",
-  "url": "https://apps.apple.com/us/app/sea-of-conquest-pirate-war/id6463715971?uo=4",
-  "regions": [
-   "美国"
-  ],
-  "release_date": "2024-01-03",
-  "sort_key": "2024-01-03",
-  "developer": "FunPlus International AG",
-  "rating": 4.40433,
-  "rating_count": 6052,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_6463715971/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_6463715971/shot1.jpg",
-   "images/one_piece/ios_6463715971/shot2.jpg",
-   "images/one_piece/ios_6463715971/shot3.jpg",
-   "images/one_piece/ios_6463715971/shot4.jpg",
-   "images/one_piece/ios_6463715971/shot5.jpg"
-  ],
-  "_idx": 35
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Treasure Game$",
-  "id": "6452119815",
-  "url": "https://apps.apple.com/us/app/treasure-game%24/id6452119815?uo=4",
-  "regions": [
-   "美国"
-  ],
-  "release_date": "2023-11-29",
-  "sort_key": "2023-11-29",
-  "developer": "Treasure Games LLC",
-  "rating": 4.28571,
-  "rating_count": 28,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_6452119815/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_6452119815/shot1.jpg",
-   "images/one_piece/ios_6452119815/shot2.jpg",
-   "images/one_piece/ios_6452119815/shot3.jpg",
-   "images/one_piece/ios_6452119815/shot4.jpg",
-   "images/one_piece/ios_6452119815/shot5.jpg"
-  ],
-  "_idx": 36
+  "_idx": 31
  },
  {
   "ip": "naruto",
@@ -1130,7 +982,7 @@ window.APPS = [
    "images/naruto/ios_6464289998/shot4.jpg",
    "images/naruto/ios_6464289998/shot5.jpg"
   ],
-  "_idx": 37
+  "_idx": 32
  },
  {
   "ip": "pokemon",
@@ -1161,94 +1013,7 @@ window.APPS = [
    "images/pokemon/ios_1579464667/shot4.jpg",
    "images/pokemon/ios_1579464667/shot5.jpg"
   ],
-  "_idx": 38
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Bubble Treasure: Win Real Cash",
-  "id": "6449770110",
-  "url": "https://apps.apple.com/us/app/bubble-treasure-win-real-cash/id6449770110?uo=4",
-  "regions": [
-   "美国"
-  ],
-  "release_date": "2023-06-30",
-  "sort_key": "2023-06-30",
-  "developer": "BILLION REAL TECHNOLOGY LIMITED",
-  "rating": 4.73876,
-  "rating_count": 846,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_6449770110/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_6449770110/shot1.jpg",
-   "images/one_piece/ios_6449770110/shot2.jpg",
-   "images/one_piece/ios_6449770110/shot3.jpg",
-   "images/one_piece/ios_6449770110/shot4.jpg",
-   "images/one_piece/ios_6449770110/shot5.jpg"
-  ],
-  "_idx": 39
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Merge Treasure Hunt: Combine",
-  "id": "1660026803",
-  "url": "https://apps.apple.com/us/app/merge-treasure-hunt-combine/id1660026803?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2023-01-05",
-  "sort_key": "2023-01-05",
-  "developer": "Lucky Spin Games Inc.",
-  "rating": 4.77519,
-  "rating_count": 8941,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1660026803/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1660026803/shot1.jpg",
-   "images/one_piece/ios_1660026803/shot2.jpg",
-   "images/one_piece/ios_1660026803/shot3.jpg",
-   "images/one_piece/ios_1660026803/shot4.jpg",
-   "images/one_piece/ios_1660026803/shot5.jpg"
-  ],
-  "_idx": 40
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Treasure Masters",
-  "id": "6444407009",
-  "url": "https://apps.apple.com/us/app/treasure-masters/id6444407009?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2023-01-04",
-  "sort_key": "2023-01-04",
-  "developer": "Gimica GmbH",
-  "rating": 4.65428,
-  "rating_count": 23861,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_6444407009/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_6444407009/shot1.jpg",
-   "images/one_piece/ios_6444407009/shot2.jpg",
-   "images/one_piece/ios_6444407009/shot3.jpg"
-  ],
-  "_idx": 41
+  "_idx": 33
  },
  {
   "ip": "pokemon",
@@ -1277,36 +1042,7 @@ window.APPS = [
    "images/pokemon/ios_1557962344/shot4.jpg",
    "images/pokemon/ios_1557962344/shot5.jpg"
   ],
-  "_idx": 42
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Pirate Fighting",
-  "id": "1589472590",
-  "url": "https://apps.apple.com/us/app/pirate-fighting/id1589472590?uo=4",
-  "regions": [
-   "美国"
-  ],
-  "release_date": "2021-11-04",
-  "sort_key": "2021-11-04",
-  "developer": "Hung Nguyen",
-  "rating": 3.76923,
-  "rating_count": 91,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1589472590/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1589472590/shot1.jpg",
-   "images/one_piece/ios_1589472590/shot2.jpg",
-   "images/one_piece/ios_1589472590/shot3.jpg",
-   "images/one_piece/ios_1589472590/shot4.jpg",
-   "images/one_piece/ios_1589472590/shot5.jpg"
-  ],
-  "_idx": 43
+  "_idx": 34
  },
  {
   "ip": "naruto",
@@ -1337,7 +1073,7 @@ window.APPS = [
    "images/naruto/ios_1480516829/shot4.jpg",
    "images/naruto/ios_1480516829/shot5.jpg"
   ],
-  "_idx": 44
+  "_idx": 35
  },
  {
   "ip": "pokemon",
@@ -1368,37 +1104,7 @@ window.APPS = [
    "images/pokemon/ios_1512321575/shot4.jpg",
    "images/pokemon/ios_1512321575/shot5.jpg"
   ],
-  "_idx": 45
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "航海纷争-復古懷舊遊戲",
-  "id": "1557845520",
-  "url": "https://apps.apple.com/hk/app/%E8%88%AA%E6%B5%B7%E7%BA%B7%E4%BA%89-%E5%BE%A9%E5%8F%A4%E6%87%B7%E8%88%8A%E9%81%8A%E6%88%B2/id1557845520?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2021-06-11",
-  "sort_key": "2021-06-11",
-  "developer": "Hangzhou Qiwan Technology Co., Ltd.",
-  "rating": 4.875,
-  "rating_count": 16,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1557845520/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1557845520/shot1.jpg",
-   "images/one_piece/ios_1557845520/shot2.jpg",
-   "images/one_piece/ios_1557845520/shot3.jpg",
-   "images/one_piece/ios_1557845520/shot4.jpg",
-   "images/one_piece/ios_1557845520/shot5.jpg"
-  ],
-  "_idx": 46
+  "_idx": 36
  },
  {
   "ip": "naruto",
@@ -1428,7 +1134,7 @@ window.APPS = [
    "images/naruto/ios_1559182313/shot4.jpg",
    "images/naruto/ios_1559182313/shot5.jpg"
   ],
-  "_idx": 47
+  "_idx": 37
  },
  {
   "ip": "digimon",
@@ -1456,7 +1162,7 @@ window.APPS = [
    "images/digimon/ios_1537360543/shot3.jpg",
    "images/digimon/ios_1537360543/shot4.jpg"
   ],
-  "_idx": 48
+  "_idx": 38
  },
  {
   "ip": "bleach",
@@ -1484,7 +1190,7 @@ window.APPS = [
    "images/bleach/ios_1499958524/shot3.jpg",
    "images/bleach/ios_1499958524/shot4.jpg"
   ],
-  "_idx": 49
+  "_idx": 39
  },
  {
   "ip": "pokemon",
@@ -1515,7 +1221,7 @@ window.APPS = [
    "images/pokemon/ios_1496738228/shot4.jpg",
    "images/pokemon/ios_1496738228/shot5.jpg"
   ],
-  "_idx": 50
+  "_idx": 40
  },
  {
   "ip": "pokemon",
@@ -1546,97 +1252,7 @@ window.APPS = [
    "images/pokemon/ios_1512331079/shot4.jpg",
    "images/pokemon/ios_1512331079/shot5.jpg"
   ],
-  "_idx": 51
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Save The Pirate! Help! Escape!",
-  "id": "1509930367",
-  "url": "https://apps.apple.com/us/app/save-the-pirate-help-escape/id1509930367?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2020-04-25",
-  "sort_key": "2020-04-25",
-  "developer": "Mauris Games OU",
-  "rating": 4.60056,
-  "rating_count": 2521,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1509930367/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1509930367/shot1.jpg",
-   "images/one_piece/ios_1509930367/shot2.jpg",
-   "images/one_piece/ios_1509930367/shot3.jpg",
-   "images/one_piece/ios_1509930367/shot4.jpg",
-   "images/one_piece/ios_1509930367/shot5.jpg"
-  ],
-  "_idx": 52
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Jewel Ancient Treasure",
-  "id": "1499582999",
-  "url": "https://apps.apple.com/us/app/jewel-ancient-treasure/id1499582999?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2020-02-25",
-  "sort_key": "2020-02-25",
-  "developer": "Sa Doan",
-  "rating": 4.6445,
-  "rating_count": 5969,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1499582999/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1499582999/shot1.jpg",
-   "images/one_piece/ios_1499582999/shot2.jpg",
-   "images/one_piece/ios_1499582999/shot3.jpg",
-   "images/one_piece/ios_1499582999/shot4.jpg",
-   "images/one_piece/ios_1499582999/shot5.jpg"
-  ],
-  "_idx": 53
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "The Hidden Treasures・Mystery",
-  "id": "1466926109",
-  "url": "https://apps.apple.com/us/app/the-hidden-treasures-mystery/id1466926109?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2019-12-18",
-  "sort_key": "2019-12-18",
-  "developer": "G5 Entertainment AB",
-  "rating": 4.52634,
-  "rating_count": 12623,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1466926109/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1466926109/shot1.jpg",
-   "images/one_piece/ios_1466926109/shot2.jpg",
-   "images/one_piece/ios_1466926109/shot3.jpg",
-   "images/one_piece/ios_1466926109/shot4.jpg",
-   "images/one_piece/ios_1466926109/shot5.jpg"
-  ],
-  "_idx": 54
+  "_idx": 41
  },
  {
   "ip": "bleach",
@@ -1665,7 +1281,7 @@ window.APPS = [
    "images/bleach/ios_1480815980/shot4.jpg",
    "images/bleach/ios_1480815980/shot5.jpg"
   ],
-  "_idx": 55
+  "_idx": 42
  },
  {
   "ip": "pokemon",
@@ -1696,127 +1312,7 @@ window.APPS = [
    "images/pokemon/ios_1442061397/shot4.jpg",
    "images/pokemon/ios_1442061397/shot5.jpg"
   ],
-  "_idx": 56
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Battle of Sea: Pirate Fight",
-  "id": "1463073393",
-  "url": "https://apps.apple.com/us/app/battle-of-sea-pirate-fight/id1463073393?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2019-06-11",
-  "sort_key": "2019-06-11",
-  "developer": "Gamepatron Bilisim Sanayi Ve Ticaret Limited Sirketi",
-  "rating": 4.03125,
-  "rating_count": 32,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1463073393/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1463073393/shot1.jpg",
-   "images/one_piece/ios_1463073393/shot2.jpg",
-   "images/one_piece/ios_1463073393/shot3.jpg",
-   "images/one_piece/ios_1463073393/shot4.jpg",
-   "images/one_piece/ios_1463073393/shot5.jpg"
-  ],
-  "_idx": 57
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Last Pirate: Island Survival",
-  "id": "1449724605",
-  "url": "https://apps.apple.com/us/app/last-pirate-island-survival/id1449724605?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2019-01-28",
-  "sort_key": "2019-01-28",
-  "developer": "Pavel Konstantinov",
-  "rating": 4.37453,
-  "rating_count": 3949,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1449724605/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1449724605/shot1.jpg",
-   "images/one_piece/ios_1449724605/shot2.jpg",
-   "images/one_piece/ios_1449724605/shot3.jpg",
-   "images/one_piece/ios_1449724605/shot4.jpg",
-   "images/one_piece/ios_1449724605/shot5.jpg"
-  ],
-  "_idx": 58
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Pirate Code",
-  "id": "1439171194",
-  "url": "https://apps.apple.com/us/app/pirate-code/id1439171194?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2018-11-29",
-  "sort_key": "2018-11-29",
-  "developer": "Tangram Interactive B.V.",
-  "rating": 4.56898,
-  "rating_count": 3914,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1439171194/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1439171194/shot1.jpg",
-   "images/one_piece/ios_1439171194/shot2.jpg",
-   "images/one_piece/ios_1439171194/shot3.jpg",
-   "images/one_piece/ios_1439171194/shot4.jpg",
-   "images/one_piece/ios_1439171194/shot5.jpg"
-  ],
-  "_idx": 59
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "航海霸業（國際版）",
-  "id": "1435582926",
-  "url": "https://apps.apple.com/hk/app/%E8%88%AA%E6%B5%B7%E9%9C%B8%E6%A5%AD-%E5%9C%8B%E9%9A%9B%E7%89%88/id1435582926?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2018-11-15",
-  "sort_key": "2018-11-15",
-  "developer": "晓芬 樊",
-  "rating": 4.70417,
-  "rating_count": 720,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1435582926/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1435582926/shot1.jpg",
-   "images/one_piece/ios_1435582926/shot2.jpg",
-   "images/one_piece/ios_1435582926/shot3.jpg",
-   "images/one_piece/ios_1435582926/shot4.jpg",
-   "images/one_piece/ios_1435582926/shot5.jpg"
-  ],
-  "_idx": 60
+  "_idx": 43
  },
  {
   "ip": "pokemon",
@@ -1847,7 +1343,7 @@ window.APPS = [
    "images/pokemon/ios_1345187641/shot4.jpg",
    "images/pokemon/ios_1345187641/shot5.jpg"
   ],
-  "_idx": 61
+  "_idx": 44
  },
  {
   "ip": "dragon_ball",
@@ -1878,7 +1374,7 @@ window.APPS = [
    "images/dragon_ball/ios_1358222641/shot4.jpg",
    "images/dragon_ball/ios_1358222641/shot5.jpg"
   ],
-  "_idx": 62
+  "_idx": 45
  },
  {
   "ip": "dragon_ball",
@@ -1909,37 +1405,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.bandainamcoent.dblegends_ww/shot4.jpg",
    "images/dragon_ball/gp_com.bandainamcoent.dblegends_ww/shot5.jpg"
   ],
-  "_idx": 63
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Treasure Match 3: Mystery Game",
-  "id": "1278586077",
-  "url": "https://apps.apple.com/us/app/treasure-match-3-mystery-game/id1278586077?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2018-04-22",
-  "sort_key": "2018-04-22",
-  "developer": "Rolltower Studios Inc",
-  "rating": 4.46284,
-  "rating_count": 1359,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1278586077/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1278586077/shot1.jpg",
-   "images/one_piece/ios_1278586077/shot2.jpg",
-   "images/one_piece/ios_1278586077/shot3.jpg",
-   "images/one_piece/ios_1278586077/shot4.jpg",
-   "images/one_piece/ios_1278586077/shot5.jpg"
-  ],
-  "_idx": 64
+  "_idx": 46
  },
  {
   "ip": "dragon_ball",
@@ -1969,7 +1435,7 @@ window.APPS = [
    "images/dragon_ball/ios_1325374077/shot4.jpg",
    "images/dragon_ball/ios_1325374077/shot5.jpg"
   ],
-  "_idx": 65
+  "_idx": 47
  },
  {
   "ip": "naruto",
@@ -2000,97 +1466,7 @@ window.APPS = [
    "images/naruto/ios_1300146617/shot4.jpg",
    "images/naruto/ios_1300146617/shot5.jpg"
   ],
-  "_idx": 66
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Jewel Pop : Treasure Island",
-  "id": "1255013540",
-  "url": "https://apps.apple.com/us/app/jewel-pop-treasure-island/id1255013540?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2017-10-10",
-  "sort_key": "2017-10-10",
-  "developer": "XLsoft Corp.",
-  "rating": 4.72232,
-  "rating_count": 551,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1255013540/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1255013540/shot1.jpg",
-   "images/one_piece/ios_1255013540/shot2.jpg",
-   "images/one_piece/ios_1255013540/shot3.jpg",
-   "images/one_piece/ios_1255013540/shot4.jpg",
-   "images/one_piece/ios_1255013540/shot5.jpg"
-  ],
-  "_idx": 67
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Pirate Mosaic Puzzle. Caribbean Treasures Cruise",
-  "id": "1222857310",
-  "url": "https://apps.apple.com/us/app/pirate-mosaic-puzzle-caribbean-treasures-cruise/id1222857310?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2017-07-03",
-  "sort_key": "2017-07-03",
-  "developer": "8FLOOR COMPANY LIMITED",
-  "rating": 3.5,
-  "rating_count": 2,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1222857310/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1222857310/shot1.jpg",
-   "images/one_piece/ios_1222857310/shot2.jpg",
-   "images/one_piece/ios_1222857310/shot3.jpg",
-   "images/one_piece/ios_1222857310/shot4.jpg",
-   "images/one_piece/ios_1222857310/shot5.jpg"
-  ],
-  "_idx": 68
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Pirate Tales - Adventure of Jack to Carebbean",
-  "id": "1240024753",
-  "url": "https://apps.apple.com/us/app/pirate-tales-adventure-of-jack-to-carebbean/id1240024753?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2017-05-25",
-  "sort_key": "2017-05-25",
-  "developer": "Kevin Tran",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1240024753/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1240024753/shot1.jpg",
-   "images/one_piece/ios_1240024753/shot2.jpg",
-   "images/one_piece/ios_1240024753/shot3.jpg",
-   "images/one_piece/ios_1240024753/shot4.jpg",
-   "images/one_piece/ios_1240024753/shot5.jpg"
-  ],
-  "_idx": 69
+  "_idx": 48
  },
  {
   "ip": "pokemon",
@@ -2120,37 +1496,7 @@ window.APPS = [
    "images/pokemon/ios_1162679453/shot4.jpg",
    "images/pokemon/ios_1162679453/shot5.jpg"
   ],
-  "_idx": 70
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "大航海大戰:航海衝突",
-  "id": "1113986637",
-  "url": "https://apps.apple.com/hk/app/%E5%A4%A7%E8%88%AA%E6%B5%B7%E5%A4%A7%E6%88%B0-%E8%88%AA%E6%B5%B7%E8%A1%9D%E7%AA%81/id1113986637?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2016-11-16",
-  "sort_key": "2016-11-16",
-  "developer": "JOYCITY Corp",
-  "rating": 3.61538,
-  "rating_count": 13,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1113986637/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1113986637/shot1.jpg",
-   "images/one_piece/ios_1113986637/shot2.jpg",
-   "images/one_piece/ios_1113986637/shot3.jpg",
-   "images/one_piece/ios_1113986637/shot4.jpg",
-   "images/one_piece/ios_1113986637/shot5.jpg"
-  ],
-  "_idx": 71
+  "_idx": 49
  },
  {
   "ip": "pokemon",
@@ -2181,95 +1527,7 @@ window.APPS = [
    "images/pokemon/ios_1094591345/shot4.jpg",
    "images/pokemon/ios_1094591345/shot5.jpg"
   ],
-  "_idx": 72
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "The Pirate: Caribbean Hunt",
-  "id": "1108488687",
-  "url": "https://apps.apple.com/us/app/the-pirate-caribbean-hunt/id1108488687?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2016-06-04",
-  "sort_key": "2016-06-04",
-  "developer": "Teresa Dymek",
-  "rating": 4.46581,
-  "rating_count": 1009,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1108488687/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1108488687/shot1.jpg",
-   "images/one_piece/ios_1108488687/shot2.jpg",
-   "images/one_piece/ios_1108488687/shot3.jpg",
-   "images/one_piece/ios_1108488687/shot4.jpg",
-   "images/one_piece/ios_1108488687/shot5.jpg"
-  ],
-  "_idx": 73
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "Pirate Power",
-  "id": "605057245",
-  "url": "https://apps.apple.com/us/app/pirate-power/id605057245?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2016-01-20",
-  "sort_key": "2016-01-20",
-  "developer": "Limebolt Inc",
-  "rating": 4.62672,
-  "rating_count": 1602,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_605057245/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_605057245/shot1.jpg",
-   "images/one_piece/ios_605057245/shot2.jpg",
-   "images/one_piece/ios_605057245/shot3.jpg",
-   "images/one_piece/ios_605057245/shot4.jpg",
-   "images/one_piece/ios_605057245/shot5.jpg"
-  ],
-  "_idx": 74
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "App Store",
-  "name": "飞翔！孙悟空",
-  "id": "1068128138",
-  "url": "https://apps.apple.com/hk/app/%E9%A3%9E%E7%BF%94-%E5%AD%99%E6%82%9F%E7%A9%BA/id1068128138?uo=4",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "2016-01-14",
-  "sort_key": "2016-01-14",
-  "developer": "shinji kitamura",
-  "rating": 0,
-  "rating_count": 0,
-  "price": "免費",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/ios_1068128138/icon.jpg",
-  "shots": [
-   "images/dragon_ball/ios_1068128138/shot1.jpg",
-   "images/dragon_ball/ios_1068128138/shot2.jpg",
-   "images/dragon_ball/ios_1068128138/shot3.jpg"
-  ],
-  "_idx": 75
+  "_idx": 50
  },
  {
   "ip": "bleach",
@@ -2300,37 +1558,7 @@ window.APPS = [
    "images/bleach/ios_1003168863/shot4.jpg",
    "images/bleach/ios_1003168863/shot5.jpg"
   ],
-  "_idx": 76
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "The Lost Treasure",
-  "id": "1033049991",
-  "url": "https://apps.apple.com/us/app/the-lost-treasure/id1033049991?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2015-09-13",
-  "sort_key": "2015-09-13",
-  "developer": "Syntaxity Inc.",
-  "rating": 4.66159,
-  "rating_count": 854,
-  "price": "$3.99",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_1033049991/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_1033049991/shot1.jpg",
-   "images/one_piece/ios_1033049991/shot2.jpg",
-   "images/one_piece/ios_1033049991/shot3.jpg",
-   "images/one_piece/ios_1033049991/shot4.jpg",
-   "images/one_piece/ios_1033049991/shot5.jpg"
-  ],
-  "_idx": 77
+  "_idx": 51
  },
  {
   "ip": "pokemon",
@@ -2359,7 +1587,7 @@ window.APPS = [
    "images/pokemon/ios_1014919815/shot2.jpg",
    "images/pokemon/ios_1014919815/shot3.jpg"
   ],
-  "_idx": 78
+  "_idx": 52
  },
  {
   "ip": "dragon_ball",
@@ -2390,7 +1618,7 @@ window.APPS = [
    "images/dragon_ball/ios_951627425/shot4.jpg",
    "images/dragon_ball/ios_951627425/shot5.jpg"
   ],
-  "_idx": 79
+  "_idx": 53
  },
  {
   "ip": "dragon_ball",
@@ -2421,7 +1649,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkanww/shot4.jpg",
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkanww/shot5.jpg"
   ],
-  "_idx": 80
+  "_idx": 54
  },
  {
   "ip": "dragon_ball",
@@ -2452,7 +1680,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkan/shot4.jpg",
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkan/shot5.jpg"
   ],
-  "_idx": 81
+  "_idx": 55
  },
  {
   "ip": "pokemon",
@@ -2481,37 +1709,7 @@ window.APPS = [
    "images/pokemon/ios_905931708/shot3.jpg",
    "images/pokemon/ios_905931708/shot4.jpg"
   ],
-  "_idx": 82
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "App Store",
-  "name": "SonKorsan : Pirate MMO",
-  "id": "583643255",
-  "url": "https://apps.apple.com/us/app/sonkorsan-pirate-mmo/id583643255?uo=4",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "2012-12-10",
-  "sort_key": "2012-12-10",
-  "developer": "Consala International Inc",
-  "rating": 2.33333,
-  "rating_count": 3,
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/ios_583643255/icon.jpg",
-  "shots": [
-   "images/one_piece/ios_583643255/shot1.jpg",
-   "images/one_piece/ios_583643255/shot2.jpg",
-   "images/one_piece/ios_583643255/shot3.jpg",
-   "images/one_piece/ios_583643255/shot4.jpg",
-   "images/one_piece/ios_583643255/shot5.jpg"
-  ],
-  "_idx": 83
+  "_idx": 56
  },
  {
   "ip": "naruto",
@@ -2541,55 +1739,7 @@ window.APPS = [
    "images/naruto/gp_com.xcloudgame.aliancashinobih5.gp/shot4.jpg",
    "images/naruto/gp_com.xcloudgame.aliancashinobih5.gp/shot5.jpg"
   ],
-  "_idx": 84
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "Auto Pirates: Captains Cup",
-  "id": "com.featherweightgames.piratecards",
-  "url": "https://play.google.com/store/apps/details?id=com.featherweightgames.piratecards",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Featherweight",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.featherweightgames.piratecards/icon.jpg",
-  "shots": [],
-  "_idx": 85
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "Battle of Sea: Pirate Fight",
-  "id": "com.gamepatron.battleofsea",
-  "url": "https://play.google.com/store/apps/details?id=com.gamepatron.battleofsea",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Gamepatron",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.gamepatron.battleofsea/icon.jpg",
-  "shots": [],
-  "_idx": 86
+  "_idx": 57
  },
  {
   "ip": "bleach",
@@ -2620,7 +1770,7 @@ window.APPS = [
    "images/bleach/gp_com.bandainamcoent.bleach_mh_ww/shot4.jpg",
    "images/bleach/gp_com.bandainamcoent.bleach_mh_ww/shot5.jpg"
   ],
-  "_idx": 87
+  "_idx": 58
  },
  {
   "ip": "bleach",
@@ -2643,7 +1793,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.bandainamcoent.bleach_mh/icon.jpg",
   "shots": [],
-  "_idx": 88
+  "_idx": 59
  },
  {
   "ip": "bleach",
@@ -2673,7 +1823,7 @@ window.APPS = [
    "images/bleach/gp_com.koramgame.bleach.global/shot4.jpg",
    "images/bleach/gp_com.koramgame.bleach.global/shot5.jpg"
   ],
-  "_idx": 89
+  "_idx": 60
  },
  {
   "ip": "bleach",
@@ -2696,7 +1846,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.koramgame.ggplay.bleachjp/icon.jpg",
   "shots": [],
-  "_idx": 90
+  "_idx": 61
  },
  {
   "ip": "bleach",
@@ -2726,7 +1876,7 @@ window.APPS = [
    "images/bleach/gp_com.crunchyroll.bleachsoulres/shot4.jpg",
    "images/bleach/gp_com.crunchyroll.bleachsoulres/shot5.jpg"
   ],
-  "_idx": 91
+  "_idx": 62
  },
  {
   "ip": "bleach",
@@ -2757,7 +1907,7 @@ window.APPS = [
    "images/bleach/gp_com.klab.bleach/shot4.jpg",
    "images/bleach/gp_com.klab.bleach/shot5.jpg"
   ],
-  "_idx": 92
+  "_idx": 63
  },
  {
   "ip": "bleach",
@@ -2781,7 +1931,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.nxcmzka.kjrjnm/icon.jpg",
   "shots": [],
-  "_idx": 93
+  "_idx": 64
  },
  {
   "ip": "bleach",
@@ -2805,7 +1955,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.kehsjfwg.mwejgik/icon.jpg",
   "shots": [],
-  "_idx": 94
+  "_idx": 65
  },
  {
   "ip": "bleach",
@@ -2829,7 +1979,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.bleachib.sa/icon.jpg",
   "shots": [],
-  "_idx": 95
+  "_idx": 66
  },
  {
   "ip": "bleach",
@@ -2853,7 +2003,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.bladetw.bd/icon.jpg",
   "shots": [],
-  "_idx": 96
+  "_idx": 67
  },
  {
   "ip": "jujutsu_kaisen",
@@ -2882,7 +2032,7 @@ window.APPS = [
    "images/jujutsu_kaisen/gp_com.Anni.yw.gp10/shot4.jpg",
    "images/jujutsu_kaisen/gp_com.Anni.yw.gp10/shot5.jpg"
   ],
-  "_idx": 97
+  "_idx": 68
  },
  {
   "ip": "jujutsu_kaisen",
@@ -2912,7 +2062,7 @@ window.APPS = [
    "images/jujutsu_kaisen/gp_com.renzyes.ursa/shot4.jpg",
    "images/jujutsu_kaisen/gp_com.renzyes.ursa/shot5.jpg"
   ],
-  "_idx": 98
+  "_idx": 69
  },
  {
   "ip": "dragon_ball",
@@ -2943,7 +2093,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.dp2.gp.apk/shot4.jpg",
    "images/dragon_ball/gp_com.dp2.gp.apk/shot5.jpg"
   ],
-  "_idx": 99
+  "_idx": 70
  },
  {
   "ip": "dragon_ball",
@@ -2972,7 +2122,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.lzyxd.bdpfsgp/shot4.jpg",
    "images/dragon_ball/gp_com.lzyxd.bdpfsgp/shot5.jpg"
   ],
-  "_idx": 100
+  "_idx": 71
  },
  {
   "ip": "dragon_ball",
@@ -3003,7 +2153,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.saiyan.goku.saiyanbattlez7/shot4.jpg",
    "images/dragon_ball/gp_com.saiyan.goku.saiyanbattlez7/shot5.jpg"
   ],
-  "_idx": 101
+  "_idx": 72
  },
  {
   "ip": "demon_slayer",
@@ -3033,7 +2183,7 @@ window.APPS = [
    "images/demon_slayer/gp_com.owlmflp.acmlekd/shot4.jpg",
    "images/demon_slayer/gp_com.owlmflp.acmlekd/shot5.jpg"
   ],
-  "_idx": 102
+  "_idx": 73
  },
  {
   "ip": "one_piece",
@@ -3064,7 +2214,7 @@ window.APPS = [
    "images/one_piece/gp_com.vokkboaw.hakowe/shot4.jpg",
    "images/one_piece/gp_com.vokkboaw.hakowe/shot5.jpg"
   ],
-  "_idx": 103
+  "_idx": 74
  },
  {
   "ip": "digimon",
@@ -3095,7 +2245,7 @@ window.APPS = [
    "images/digimon/gp_com.bandai.digimonalysionw/shot4.jpg",
    "images/digimon/gp_com.bandai.digimonalysionw/shot5.jpg"
   ],
-  "_idx": 104
+  "_idx": 75
  },
  {
   "ip": "digimon",
@@ -3125,7 +2275,7 @@ window.APPS = [
    "images/digimon/gp_com.bandai.digimoncardgameworld/shot4.jpg",
    "images/digimon/gp_com.bandai.digimoncardgameworld/shot5.jpg"
   ],
-  "_idx": 105
+  "_idx": 76
  },
  {
   "ip": "digimon",
@@ -3155,7 +2305,7 @@ window.APPS = [
    "images/digimon/gp_com.moveint.drm/shot4.jpg",
    "images/digimon/gp_com.moveint.drm/shot5.jpg"
   ],
-  "_idx": 106
+  "_idx": 77
  },
  {
   "ip": "digimon",
@@ -3186,7 +2336,7 @@ window.APPS = [
    "images/digimon/gp_com.bandainamcoent.dgup_ww/shot4.jpg",
    "images/digimon/gp_com.bandainamcoent.dgup_ww/shot5.jpg"
   ],
-  "_idx": 107
+  "_idx": 78
  },
  {
   "ip": "misc",
@@ -3215,7 +2365,7 @@ window.APPS = [
    "images/misc/gp_com.exgaex.ion/shot4.jpg",
    "images/misc/gp_com.exgaex.ion/shot5.jpg"
   ],
-  "_idx": 108
+  "_idx": 79
  },
  {
   "ip": "dragon_ball",
@@ -3244,7 +2394,7 @@ window.APPS = [
    "images/misc/gp_com.fbnqdvumrgs.gp/shot4.jpg",
    "images/misc/gp_com.fbnqdvumrgs.gp/shot5.jpg"
   ],
-  "_idx": 109
+  "_idx": 80
  },
  {
   "ip": "dragon_ball",
@@ -3273,7 +2423,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.kdnzxxif.qjdfikz/shot4.jpg",
    "images/dragon_ball/gp_com.kdnzxxif.qjdfikz/shot5.jpg"
   ],
-  "_idx": 110
+  "_idx": 81
  },
  {
   "ip": "naruto",
@@ -3303,7 +2453,7 @@ window.APPS = [
    "images/naruto/gp_com.baibilim.guesstheshinobi/shot4.jpg",
    "images/naruto/gp_com.baibilim.guesstheshinobi/shot5.jpg"
   ],
-  "_idx": 111
+  "_idx": 82
  },
  {
   "ip": "naruto",
@@ -3333,7 +2483,7 @@ window.APPS = [
    "images/naruto/gp_com.a4gamezhokage.com/shot4.jpg",
    "images/naruto/gp_com.a4gamezhokage.com/shot5.jpg"
   ],
-  "_idx": 112
+  "_idx": 83
  },
  {
   "ip": "dragon_ball",
@@ -3364,7 +2514,7 @@ window.APPS = [
    "images/dragon_ball/gp_fvrgames.dragon.ballfive/shot4.jpg",
    "images/dragon_ball/gp_fvrgames.dragon.ballfive/shot5.jpg"
   ],
-  "_idx": 113
+  "_idx": 84
  },
  {
   "ip": "naruto",
@@ -3395,67 +2545,7 @@ window.APPS = [
    "images/naruto/gp_com.puzzlemonsters.growninja/shot4.jpg",
    "images/naruto/gp_com.puzzlemonsters.growninja/shot5.jpg"
   ],
-  "_idx": 114
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "Jewel Pirate - Treasure Legend",
-  "id": "com.ivy.jewelpirate.treasurehunter",
-  "url": "https://play.google.com/store/apps/details?id=com.ivy.jewelpirate.treasurehunter",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "IVYGAMES",
-  "rating": 4.64,
-  "rating_count": "13340",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.ivy.jewelpirate.treasurehunter/icon.jpg",
-  "shots": [
-   "images/one_piece/gp_com.ivy.jewelpirate.treasurehunter/shot1.jpg",
-   "images/one_piece/gp_com.ivy.jewelpirate.treasurehunter/shot2.jpg",
-   "images/one_piece/gp_com.ivy.jewelpirate.treasurehunter/shot3.jpg",
-   "images/one_piece/gp_com.ivy.jewelpirate.treasurehunter/shot4.jpg",
-   "images/one_piece/gp_com.ivy.jewelpirate.treasurehunter/shot5.jpg"
-  ],
-  "_idx": 115
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "Jewel Pirate :  Match 3",
-  "id": "com.zymobile.jewel.candy.pirate",
-  "url": "https://play.google.com/store/apps/details?id=com.zymobile.jewel.candy.pirate",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "ZYMOBILE LIMITED",
-  "rating": 4.84,
-  "rating_count": "10911",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.zymobile.jewel.candy.pirate/icon.jpg",
-  "shots": [
-   "images/one_piece/gp_com.zymobile.jewel.candy.pirate/shot1.jpg",
-   "images/one_piece/gp_com.zymobile.jewel.candy.pirate/shot2.jpg",
-   "images/one_piece/gp_com.zymobile.jewel.candy.pirate/shot3.jpg",
-   "images/one_piece/gp_com.zymobile.jewel.candy.pirate/shot4.jpg",
-   "images/one_piece/gp_com.zymobile.jewel.candy.pirate/shot5.jpg"
-  ],
-  "_idx": 116
+  "_idx": 85
  },
  {
   "ip": "jujutsu_kaisen",
@@ -3486,7 +2576,7 @@ window.APPS = [
    "images/jujutsu_kaisen/gp_com.bilibilihk.jujutsuphanparagp/shot4.jpg",
    "images/jujutsu_kaisen/gp_com.bilibilihk.jujutsuphanparagp/shot5.jpg"
   ],
-  "_idx": 117
+  "_idx": 86
  },
  {
   "ip": "jujutsu_kaisen",
@@ -3509,7 +2599,7 @@ window.APPS = [
   "tags": [],
   "icon": "",
   "shots": [],
-  "_idx": 118
+  "_idx": 87
  },
  {
   "ip": "jujutsu_kaisen",
@@ -3532,7 +2622,7 @@ window.APPS = [
   "tags": [],
   "icon": "",
   "shots": [],
-  "_idx": 119
+  "_idx": 88
  },
  {
   "ip": "jujutsu_kaisen",
@@ -3555,7 +2645,7 @@ window.APPS = [
   "tags": [],
   "icon": "",
   "shots": [],
-  "_idx": 120
+  "_idx": 89
  },
  {
   "ip": "naruto",
@@ -3585,7 +2675,7 @@ window.APPS = [
    "images/naruto/gp_com.ninja.warrior3.Shinobi.Legend/shot4.jpg",
    "images/naruto/gp_com.ninja.warrior3.Shinobi.Legend/shot5.jpg"
   ],
-  "_idx": 121
+  "_idx": 90
  },
  {
   "ip": "naruto",
@@ -3615,7 +2705,7 @@ window.APPS = [
    "images/naruto/gp_kunai.master.game/shot4.jpg",
    "images/naruto/gp_kunai.master.game/shot5.jpg"
   ],
-  "_idx": 122
+  "_idx": 91
  },
  {
   "ip": "naruto",
@@ -3639,31 +2729,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.mouseduck.boomerang/icon.jpg",
   "shots": [],
-  "_idx": 123
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "Mini Pirate Brawl",
-  "id": "com.minipiratebrawl.googlelb",
-  "url": "https://play.google.com/store/apps/details?id=com.minipiratebrawl.googlelb",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Hanzhong Technology Co., Ltd.",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.minipiratebrawl.googlelb/icon.jpg",
-  "shots": [],
-  "_idx": 124
+  "_idx": 92
  },
  {
   "ip": "naruto",
@@ -3693,7 +2759,7 @@ window.APPS = [
    "images/naruto/gp_naruto.shippuden.andgame.google.sa/shot4.jpg",
    "images/naruto/gp_naruto.shippuden.andgame.google.sa/shot5.jpg"
   ],
-  "_idx": 125
+  "_idx": 93
  },
  {
   "ip": "naruto",
@@ -3717,7 +2783,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_naruto.slugfest.andgame.thailand.google/icon.jpg",
   "shots": [],
-  "_idx": 126
+  "_idx": 94
  },
  {
   "ip": "naruto",
@@ -3747,7 +2813,7 @@ window.APPS = [
    "images/naruto/gp_naruto.shippuden.andgame.google.na/shot4.jpg",
    "images/naruto/gp_naruto.shippuden.andgame.google.na/shot5.jpg"
   ],
-  "_idx": 127
+  "_idx": 95
  },
  {
   "ip": "naruto",
@@ -3771,7 +2837,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_naruto.shippuden.andgame.google/icon.jpg",
   "shots": [],
-  "_idx": 128
+  "_idx": 96
  },
  {
   "ip": "naruto",
@@ -3802,7 +2868,7 @@ window.APPS = [
    "images/naruto/gp_gg.sekai.nnc/shot4.jpg",
    "images/naruto/gp_gg.sekai.nnc/shot5.jpg"
   ],
-  "_idx": 129
+  "_idx": 97
  },
  {
   "ip": "naruto",
@@ -3830,7 +2896,7 @@ window.APPS = [
    "images/naruto/gp_gg.sekai.beta.nncs/shot2.jpg",
    "images/naruto/gp_gg.sekai.beta.nncs/shot3.jpg"
   ],
-  "_idx": 130
+  "_idx": 98
  },
  {
   "ip": "naruto",
@@ -3861,7 +2927,7 @@ window.APPS = [
    "images/naruto/gp_com.bandainamcoent.ultimateninjastorm/shot4.jpg",
    "images/naruto/gp_com.bandainamcoent.ultimateninjastorm/shot5.jpg"
   ],
-  "_idx": 131
+  "_idx": 99
  },
  {
   "ip": "naruto",
@@ -3891,7 +2957,7 @@ window.APPS = [
    "images/naruto/gp_com.blackpanther.ninjaarashi/shot4.jpg",
    "images/naruto/gp_com.blackpanther.ninjaarashi/shot5.jpg"
   ],
-  "_idx": 132
+  "_idx": 100
  },
  {
   "ip": "naruto",
@@ -3921,7 +2987,7 @@ window.APPS = [
    "images/naruto/gp_com.blackpanther.ninjaarashi2/shot4.jpg",
    "images/naruto/gp_com.blackpanther.ninjaarashi2/shot5.jpg"
   ],
-  "_idx": 133
+  "_idx": 101
  },
  {
   "ip": "naruto",
@@ -3945,7 +3011,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.fpx.ninja.gp/icon.jpg",
   "shots": [],
-  "_idx": 134
+  "_idx": 102
  },
  {
   "ip": "naruto",
@@ -3976,7 +3042,7 @@ window.APPS = [
    "images/naruto/gp_com.shinobi.gpabraid/shot4.jpg",
    "images/naruto/gp_com.shinobi.gpabraid/shot5.jpg"
   ],
-  "_idx": 135
+  "_idx": 103
  },
  {
   "ip": "naruto",
@@ -4007,7 +3073,7 @@ window.APPS = [
    "images/naruto/gp_com.cookapps.catshinobi/shot4.jpg",
    "images/naruto/gp_com.cookapps.catshinobi/shot5.jpg"
   ],
-  "_idx": 136
+  "_idx": 104
  },
  {
   "ip": "naruto",
@@ -4037,7 +3103,7 @@ window.APPS = [
    "images/naruto/gp_com.gamenauts.ninjafishingfull/shot4.jpg",
    "images/naruto/gp_com.gamenauts.ninjafishingfull/shot5.jpg"
   ],
-  "_idx": 137
+  "_idx": 105
  },
  {
   "ip": "naruto",
@@ -4068,7 +3134,7 @@ window.APPS = [
    "images/naruto/gp_com.BitEasyInteractive.NinjaMaster/shot4.jpg",
    "images/naruto/gp_com.BitEasyInteractive.NinjaMaster/shot5.jpg"
   ],
-  "_idx": 138
+  "_idx": 106
  },
  {
   "ip": "naruto",
@@ -4099,7 +3165,7 @@ window.APPS = [
    "images/naruto/gp_com.pandadagames.ninja.global/shot4.jpg",
    "images/naruto/gp_com.pandadagames.ninja.global/shot5.jpg"
   ],
-  "_idx": 139
+  "_idx": 107
  },
  {
   "ip": "naruto",
@@ -4130,7 +3196,7 @@ window.APPS = [
    "images/naruto/gp_air.NinjaRift/shot4.jpg",
    "images/naruto/gp_air.NinjaRift/shot5.jpg"
   ],
-  "_idx": 140
+  "_idx": 108
  },
  {
   "ip": "naruto",
@@ -4154,7 +3220,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_id.ninjasage/icon.jpg",
   "shots": [],
-  "_idx": 141
+  "_idx": 109
  },
  {
   "ip": "naruto",
@@ -4184,7 +3250,7 @@ window.APPS = [
    "images/naruto/gp_com.NinjaShinobi.NinjaGame/shot4.jpg",
    "images/naruto/gp_com.NinjaShinobi.NinjaGame/shot5.jpg"
   ],
-  "_idx": 142
+  "_idx": 110
  },
  {
   "ip": "naruto",
@@ -4214,7 +3280,7 @@ window.APPS = [
    "images/naruto/gp_com.chronicleplay.ninjashinobi/shot4.jpg",
    "images/naruto/gp_com.chronicleplay.ninjashinobi/shot5.jpg"
   ],
-  "_idx": 143
+  "_idx": 111
  },
  {
   "ip": "naruto",
@@ -4238,7 +3304,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.dotgears.ninjabounce/icon.jpg",
   "shots": [],
-  "_idx": 144
+  "_idx": 112
  },
  {
   "ip": "naruto",
@@ -4268,7 +3334,7 @@ window.APPS = [
    "images/naruto/gp_com.kdjngrej.xcnbjq/shot4.jpg",
    "images/naruto/gp_com.kdjngrej.xcnbjq/shot5.jpg"
   ],
-  "_idx": 145
+  "_idx": 113
  },
  {
   "ip": "naruto",
@@ -4299,7 +3365,7 @@ window.APPS = [
    "images/naruto/gp_com.puzzlemonsters.ninjasurvivors/shot4.jpg",
    "images/naruto/gp_com.puzzlemonsters.ninjasurvivors/shot5.jpg"
   ],
-  "_idx": 146
+  "_idx": 114
  },
  {
   "ip": "naruto",
@@ -4329,7 +3395,7 @@ window.APPS = [
    "images/naruto/gp_com.cerebralfix.ninjatobu/shot4.jpg",
    "images/naruto/gp_com.cerebralfix.ninjatobu/shot5.jpg"
   ],
-  "_idx": 147
+  "_idx": 115
  },
  {
   "ip": "naruto",
@@ -4360,7 +3426,7 @@ window.APPS = [
    "images/naruto/gp_com.ludia.tmnt/shot4.jpg",
    "images/naruto/gp_com.ludia.tmnt/shot5.jpg"
   ],
-  "_idx": 148
+  "_idx": 116
  },
  {
   "ip": "naruto",
@@ -4384,7 +3450,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.nexeralabs.ninjarps/icon.jpg",
   "shots": [],
-  "_idx": 149
+  "_idx": 117
  },
  {
   "ip": "naruto",
@@ -4414,7 +3480,7 @@ window.APPS = [
    "images/naruto/gp_ninja.creed.sniper.real3d.action.free.android/shot4.jpg",
    "images/naruto/gp_ninja.creed.sniper.real3d.action.free.android/shot5.jpg"
   ],
-  "_idx": 150
+  "_idx": 118
  },
  {
   "ip": "naruto",
@@ -4443,7 +3509,7 @@ window.APPS = [
    "images/naruto/gp_com.shadowoops.and/shot4.jpg",
    "images/naruto/gp_com.shadowoops.and/shot5.jpg"
   ],
-  "_idx": 151
+  "_idx": 119
  },
  {
   "ip": "one_piece",
@@ -4474,7 +3540,7 @@ window.APPS = [
    "images/one_piece/gp_com.bandainamcoent.opbrww/shot4.jpg",
    "images/one_piece/gp_com.bandainamcoent.opbrww/shot5.jpg"
   ],
-  "_idx": 152
+  "_idx": 120
  },
  {
   "ip": "one_piece",
@@ -4505,7 +3571,7 @@ window.APPS = [
    "images/one_piece/gp_com.namcobandaigames.spmoja010E/shot4.jpg",
    "images/one_piece/gp_com.namcobandaigames.spmoja010E/shot5.jpg"
   ],
-  "_idx": 153
+  "_idx": 121
  },
  {
   "ip": "one_piece",
@@ -4536,7 +3602,7 @@ window.APPS = [
    "images/one_piece/gp_com.bandainamcoent.op_restaurant/shot4.jpg",
    "images/one_piece/gp_com.bandainamcoent.op_restaurant/shot5.jpg"
   ],
-  "_idx": 154
+  "_idx": 122
  },
  {
   "ip": "dragon_ball",
@@ -4565,121 +3631,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.mdkwujdf.qkfhjz/shot4.jpg",
    "images/dragon_ball/gp_com.mdkwujdf.qkfhjz/shot5.jpg"
   ],
-  "_idx": 155
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "Pirate Devil",
-  "id": "com.grus.game.devil.fruits",
-  "url": "https://play.google.com/store/apps/details?id=com.grus.game.devil.fruits",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Grus Studio",
-  "rating": 4.53,
-  "rating_count": "42840",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.grus.game.devil.fruits/icon.jpg",
-  "shots": [
-   "images/one_piece/gp_com.grus.game.devil.fruits/shot1.jpg",
-   "images/one_piece/gp_com.grus.game.devil.fruits/shot2.jpg",
-   "images/one_piece/gp_com.grus.game.devil.fruits/shot3.jpg",
-   "images/one_piece/gp_com.grus.game.devil.fruits/shot4.jpg",
-   "images/one_piece/gp_com.grus.game.devil.fruits/shot5.jpg"
-  ],
-  "_idx": 156
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "Pirate Kings海島冒險",
-  "id": "com.jellybtn.cashkingmobile",
-  "url": "https://play.google.com/store/apps/details?id=com.jellybtn.cashkingmobile",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Playtika",
-  "rating": 4.29,
-  "rating_count": "1397163",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.jellybtn.cashkingmobile/icon.jpg",
-  "shots": [],
-  "_idx": 157
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "Pirate Legend: Demon Fruit",
-  "id": "com.nexsync.pirate.adventure.devil.fruits",
-  "url": "https://play.google.com/store/apps/details?id=com.nexsync.pirate.adventure.devil.fruits",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Ragdoll Game",
-  "rating": 4.54,
-  "rating_count": "17767",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.nexsync.pirate.adventure.devil.fruits/icon.jpg",
-  "shots": [
-   "images/one_piece/gp_com.nexsync.pirate.adventure.devil.fruits/shot1.jpg",
-   "images/one_piece/gp_com.nexsync.pirate.adventure.devil.fruits/shot2.jpg",
-   "images/one_piece/gp_com.nexsync.pirate.adventure.devil.fruits/shot3.jpg",
-   "images/one_piece/gp_com.nexsync.pirate.adventure.devil.fruits/shot4.jpg",
-   "images/one_piece/gp_com.nexsync.pirate.adventure.devil.fruits/shot5.jpg"
-  ],
-  "_idx": 158
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "Pirate Treasures: Jewel & Gems",
-  "id": "com.orangeapps.piratetreasure",
-  "url": "https://play.google.com/store/apps/details?id=com.orangeapps.piratetreasure",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "TAPCLAP",
-  "rating": 4.2,
-  "rating_count": "920230",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.orangeapps.piratetreasure/icon.jpg",
-  "shots": [
-   "images/one_piece/gp_com.orangeapps.piratetreasure/shot1.jpg",
-   "images/one_piece/gp_com.orangeapps.piratetreasure/shot2.jpg",
-   "images/one_piece/gp_com.orangeapps.piratetreasure/shot3.jpg",
-   "images/one_piece/gp_com.orangeapps.piratetreasure/shot4.jpg",
-   "images/one_piece/gp_com.orangeapps.piratetreasure/shot5.jpg"
-  ],
-  "_idx": 159
+  "_idx": 123
  },
  {
   "ip": "one_piece",
@@ -4709,181 +3661,7 @@ window.APPS = [
    "images/one_piece/gp_com.evnsgerg.berbma/shot4.jpg",
    "images/one_piece/gp_com.evnsgerg.berbma/shot5.jpg"
   ],
-  "_idx": 160
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "Pirates & Puzzles：Ship Battles",
-  "id": "com.herocraft.game.pirates.and.puzzles.match.pvp",
-  "url": "https://play.google.com/store/apps/details?id=com.herocraft.game.pirates.and.puzzles.match.pvp",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "MAD PIXEL",
-  "rating": 4.57,
-  "rating_count": "74289",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.herocraft.game.pirates.and.puzzles.match.pvp/icon.jpg",
-  "shots": [
-   "images/one_piece/gp_com.herocraft.game.pirates.and.puzzles.match.pvp/shot1.jpg",
-   "images/one_piece/gp_com.herocraft.game.pirates.and.puzzles.match.pvp/shot2.jpg",
-   "images/one_piece/gp_com.herocraft.game.pirates.and.puzzles.match.pvp/shot3.jpg",
-   "images/one_piece/gp_com.herocraft.game.pirates.and.puzzles.match.pvp/shot4.jpg",
-   "images/one_piece/gp_com.herocraft.game.pirates.and.puzzles.match.pvp/shot5.jpg"
-  ],
-  "_idx": 161
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "Pirates and Traders: Gold!",
-  "id": "com.micabyte.android.pirates.gold",
-  "url": "https://play.google.com/store/apps/details?id=com.micabyte.android.pirates.gold",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "MicaBytes",
-  "rating": 4.61,
-  "rating_count": "1876",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.micabyte.android.pirates.gold/icon.jpg",
-  "shots": [
-   "images/one_piece/gp_com.micabyte.android.pirates.gold/shot1.jpg",
-   "images/one_piece/gp_com.micabyte.android.pirates.gold/shot2.jpg",
-   "images/one_piece/gp_com.micabyte.android.pirates.gold/shot3.jpg",
-   "images/one_piece/gp_com.micabyte.android.pirates.gold/shot4.jpg",
-   "images/one_piece/gp_com.micabyte.android.pirates.gold/shot5.jpg"
-  ],
-  "_idx": 162
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "Pirates Business",
-  "id": "at.development.IndustryIsland",
-  "url": "https://play.google.com/store/apps/details?id=at.development.IndustryIsland",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Daily Fun",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_at.development.IndustryIsland/icon.jpg",
-  "shots": [],
-  "_idx": 163
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "Pirates of Everseas",
-  "id": "com.glu.piratesever",
-  "url": "https://play.google.com/store/apps/details?id=com.glu.piratesever",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Moonmana LLC",
-  "rating": 4.17,
-  "rating_count": "26758",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.glu.piratesever/icon.jpg",
-  "shots": [
-   "images/one_piece/gp_com.glu.piratesever/shot1.jpg",
-   "images/one_piece/gp_com.glu.piratesever/shot2.jpg",
-   "images/one_piece/gp_com.glu.piratesever/shot3.jpg",
-   "images/one_piece/gp_com.glu.piratesever/shot4.jpg",
-   "images/one_piece/gp_com.glu.piratesever/shot5.jpg"
-  ],
-  "_idx": 164
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "Pirates of the Caribbean: ToW",
-  "id": "com.joycity.potc",
-  "url": "https://play.google.com/store/apps/details?id=com.joycity.potc",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "JOYCITY Corp.",
-  "rating": 4.41,
-  "rating_count": "215102",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.joycity.potc/icon.jpg",
-  "shots": [
-   "images/one_piece/gp_com.joycity.potc/shot1.jpg",
-   "images/one_piece/gp_com.joycity.potc/shot2.jpg",
-   "images/one_piece/gp_com.joycity.potc/shot3.jpg",
-   "images/one_piece/gp_com.joycity.potc/shot4.jpg",
-   "images/one_piece/gp_com.joycity.potc/shot5.jpg"
-  ],
-  "_idx": 165
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "Pirates Outlaws",
-  "id": "com.piratesoutlaws.fabledgame",
-  "url": "https://play.google.com/store/apps/details?id=com.piratesoutlaws.fabledgame",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Fabled Game",
-  "rating": 4.22,
-  "rating_count": "32472",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.piratesoutlaws.fabledgame/icon.jpg",
-  "shots": [
-   "images/one_piece/gp_com.piratesoutlaws.fabledgame/shot1.jpg",
-   "images/one_piece/gp_com.piratesoutlaws.fabledgame/shot2.jpg",
-   "images/one_piece/gp_com.piratesoutlaws.fabledgame/shot3.jpg",
-   "images/one_piece/gp_com.piratesoutlaws.fabledgame/shot4.jpg",
-   "images/one_piece/gp_com.piratesoutlaws.fabledgame/shot5.jpg"
-  ],
-  "_idx": 166
+  "_idx": 124
  },
  {
   "ip": "naruto",
@@ -4907,7 +3685,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.gp.pocket.ninja/icon.jpg",
   "shots": [],
-  "_idx": 167
+  "_idx": 125
  },
  {
   "ip": "pokemon",
@@ -4938,7 +3716,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemoncafemix/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemoncafemix/shot5.jpg"
   ],
-  "_idx": 168
+  "_idx": 126
  },
  {
   "ip": "pokemon",
@@ -4969,7 +3747,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonchampions/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonchampions/shot5.jpg"
   ],
-  "_idx": 169
+  "_idx": 127
  },
  {
   "ip": "pokemon",
@@ -5000,7 +3778,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonfriends/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonfriends/shot5.jpg"
   ],
-  "_idx": 170
+  "_idx": 128
  },
  {
   "ip": "pokemon",
@@ -5031,7 +3809,7 @@ window.APPS = [
    "images/pokemon/gp_com.nianticlabs.pokemongo/shot4.jpg",
    "images/pokemon/gp_com.nianticlabs.pokemongo/shot5.jpg"
   ],
-  "_idx": 171
+  "_idx": 129
  },
  {
   "ip": "pokemon",
@@ -5055,7 +3833,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/pokemon/gp_jp.pokemon.pokemongoita/icon.jpg",
   "shots": [],
-  "_idx": 172
+  "_idx": 130
  },
  {
   "ip": "pokemon",
@@ -5086,7 +3864,7 @@ window.APPS = [
    "images/pokemon/gp_com.dena.a12026418/shot4.jpg",
    "images/pokemon/gp_com.dena.a12026418/shot5.jpg"
   ],
-  "_idx": 173
+  "_idx": 131
  },
  {
   "ip": "pokemon",
@@ -5117,7 +3895,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonquest/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonquest/shot5.jpg"
   ],
-  "_idx": 174
+  "_idx": 132
  },
  {
   "ip": "pokemon",
@@ -5148,7 +3926,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.poketoru/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.poketoru/shot5.jpg"
   ],
-  "_idx": 175
+  "_idx": 133
  },
  {
   "ip": "pokemon",
@@ -5179,7 +3957,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonsleep/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonsleep/shot5.jpg"
   ],
-  "_idx": 176
+  "_idx": 134
  },
  {
   "ip": "pokemon",
@@ -5210,7 +3988,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonsmile/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonsmile/shot5.jpg"
   ],
-  "_idx": 177
+  "_idx": 135
  },
  {
   "ip": "pokemon",
@@ -5240,7 +4018,7 @@ window.APPS = [
    "images/pokemon/gp_com.pokemon.pokemontcgl/shot4.jpg",
    "images/pokemon/gp_com.pokemon.pokemontcgl/shot5.jpg"
   ],
-  "_idx": 178
+  "_idx": 136
  },
  {
   "ip": "pokemon",
@@ -5271,7 +4049,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemontcgp/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemontcgp/shot5.jpg"
   ],
-  "_idx": 179
+  "_idx": 137
  },
  {
   "ip": "pokemon",
@@ -5302,7 +4080,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonunite/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonunite/shot5.jpg"
   ],
-  "_idx": 180
+  "_idx": 138
  },
  {
   "ip": "pokemon",
@@ -5333,7 +4111,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.koiking/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.koiking/shot5.jpg"
   ],
-  "_idx": 181
+  "_idx": 139
  },
  {
   "ip": "naruto",
@@ -5363,7 +4141,7 @@ window.APPS = [
    "images/naruto/gp_com.prideofnindo.gp/shot4.jpg",
    "images/naruto/gp_com.prideofnindo.gp/shot5.jpg"
   ],
-  "_idx": 182
+  "_idx": 140
  },
  {
   "ip": "naruto",
@@ -5392,7 +4170,7 @@ window.APPS = [
    "images/naruto/gp_com.sage.path/shot4.jpg",
    "images/naruto/gp_com.sage.path/shot5.jpg"
   ],
-  "_idx": 183
+  "_idx": 141
  },
  {
   "ip": "one_piece",
@@ -5422,7 +4200,7 @@ window.APPS = [
    "images/one_piece/gp_com.roawigg.qrweongs/shot4.jpg",
    "images/one_piece/gp_com.roawigg.qrweongs/shot5.jpg"
   ],
-  "_idx": 184
+  "_idx": 142
  },
  {
   "ip": "dragon_ball",
@@ -5453,7 +4231,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.wehjdsk.pjrkldshj/shot4.jpg",
    "images/dragon_ball/gp_com.wehjdsk.pjrkldshj/shot5.jpg"
   ],
-  "_idx": 185
+  "_idx": 143
  },
  {
   "ip": "dragon_ball",
@@ -5484,68 +4262,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.nefejskl.owqfnfks/shot4.jpg",
    "images/dragon_ball/gp_com.nefejskl.owqfnfks/shot5.jpg"
   ],
-  "_idx": 186
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "Google Play",
-  "name": "Saiyan Stickman Fury",
-  "id": "com.nhp.saiyanstickmanfury",
-  "url": "https://play.google.com/store/apps/details?id=com.nhp.saiyanstickmanfury",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Benny Golden Studio",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/gp_com.nhp.saiyanstickmanfury/icon.jpg",
-  "shots": [
-   "images/dragon_ball/gp_com.nhp.saiyanstickmanfury/shot1.jpg",
-   "images/dragon_ball/gp_com.nhp.saiyanstickmanfury/shot2.jpg",
-   "images/dragon_ball/gp_com.nhp.saiyanstickmanfury/shot3.jpg",
-   "images/dragon_ball/gp_com.nhp.saiyanstickmanfury/shot4.jpg",
-   "images/dragon_ball/gp_com.nhp.saiyanstickmanfury/shot5.jpg"
-  ],
-  "_idx": 187
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "Google Play",
-  "name": "Saiyan Survivor",
-  "id": "com.lisanngame.saiyansurvivor",
-  "url": "https://play.google.com/store/apps/details?id=com.lisanngame.saiyansurvivor",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "VR Astra Teams ©️",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/gp_com.lisanngame.saiyansurvivor/icon.jpg",
-  "shots": [
-   "images/dragon_ball/gp_com.lisanngame.saiyansurvivor/shot1.jpg",
-   "images/dragon_ball/gp_com.lisanngame.saiyansurvivor/shot2.jpg",
-   "images/dragon_ball/gp_com.lisanngame.saiyansurvivor/shot3.jpg",
-   "images/dragon_ball/gp_com.lisanngame.saiyansurvivor/shot4.jpg",
-   "images/dragon_ball/gp_com.lisanngame.saiyansurvivor/shot5.jpg"
-  ],
-  "_idx": 188
+  "_idx": 144
  },
  {
   "ip": "naruto",
@@ -5575,7 +4292,7 @@ window.APPS = [
    "images/naruto/gp_ru.ruquon.sakurabranch/shot4.jpg",
    "images/naruto/gp_ru.ruquon.sakurabranch/shot5.jpg"
   ],
-  "_idx": 189
+  "_idx": 145
  },
  {
   "ip": "naruto",
@@ -5605,7 +4322,7 @@ window.APPS = [
    "images/naruto/gp_com.tapriquegames.mahjong/shot4.jpg",
    "images/naruto/gp_com.tapriquegames.mahjong/shot5.jpg"
   ],
-  "_idx": 190
+  "_idx": 146
  },
  {
   "ip": "naruto",
@@ -5635,7 +4352,7 @@ window.APPS = [
    "images/naruto/gp_uk.aixo.sakurafoodstory/shot4.jpg",
    "images/naruto/gp_uk.aixo.sakurafoodstory/shot5.jpg"
   ],
-  "_idx": 191
+  "_idx": 147
  },
  {
   "ip": "naruto",
@@ -5665,7 +4382,7 @@ window.APPS = [
    "images/naruto/gp_com.octavepixma.sasukeninja/shot3.jpg",
    "images/naruto/gp_com.octavepixma.sasukeninja/shot4.jpg"
   ],
-  "_idx": 192
+  "_idx": 148
  },
  {
   "ip": "naruto",
@@ -5696,7 +4413,7 @@ window.APPS = [
    "images/naruto/gp_com.lessatapo.craft1man.ninjaadventure/shot4.jpg",
    "images/naruto/gp_com.lessatapo.craft1man.ninjaadventure/shot5.jpg"
   ],
-  "_idx": 193
+  "_idx": 149
  },
  {
   "ip": "naruto",
@@ -5727,37 +4444,7 @@ window.APPS = [
    "images/naruto/gp_com.craftworld.craft.ninja.hero/shot4.jpg",
    "images/naruto/gp_com.craftworld.craft.ninja.hero/shot5.jpg"
   ],
-  "_idx": 194
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "Sea of Conquest: Pirate War",
-  "id": "com.seaofconquest.global",
-  "url": "https://play.google.com/store/apps/details?id=com.seaofconquest.global",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "FunPlus International AG",
-  "rating": 4.07,
-  "rating_count": "88797",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.seaofconquest.global/icon.jpg",
-  "shots": [
-   "images/one_piece/gp_com.seaofconquest.global/shot1.jpg",
-   "images/one_piece/gp_com.seaofconquest.global/shot2.jpg",
-   "images/one_piece/gp_com.seaofconquest.global/shot3.jpg",
-   "images/one_piece/gp_com.seaofconquest.global/shot4.jpg",
-   "images/one_piece/gp_com.seaofconquest.global/shot5.jpg"
-  ],
-  "_idx": 195
+  "_idx": 150
  },
  {
   "ip": "naruto",
@@ -5787,7 +4474,7 @@ window.APPS = [
    "images/naruto/gp_com.fansipan.stickman.shadow.knights.fightinggames/shot4.jpg",
    "images/naruto/gp_com.fansipan.stickman.shadow.knights.fightinggames/shot5.jpg"
   ],
-  "_idx": 196
+  "_idx": 151
  },
  {
   "ip": "naruto",
@@ -5817,7 +4504,7 @@ window.APPS = [
    "images/naruto/gp_com.fansipan.stickman.fight.shadow.knights/shot4.jpg",
    "images/naruto/gp_com.fansipan.stickman.fight.shadow.knights/shot5.jpg"
   ],
-  "_idx": 197
+  "_idx": 152
  },
  {
   "ip": "naruto",
@@ -5846,7 +4533,7 @@ window.APPS = [
    "images/naruto/gp_com.emperorsoft.shadowsamurai/shot4.jpg",
    "images/naruto/gp_com.emperorsoft.shadowsamurai/shot5.jpg"
   ],
-  "_idx": 198
+  "_idx": 153
  },
  {
   "ip": "one_piece",
@@ -5874,7 +4561,7 @@ window.APPS = [
    "images/one_piece/gp_appjk.ikyr.j6hz/shot3.jpg",
    "images/one_piece/gp_appjk.ikyr.j6hz/shot4.jpg"
   ],
-  "_idx": 199
+  "_idx": 154
  },
  {
   "ip": "bleach",
@@ -5904,7 +4591,7 @@ window.APPS = [
    "images/bleach/gp_com.shigak.reckon/shot4.jpg",
    "images/bleach/gp_com.shigak.reckon/shot5.jpg"
   ],
-  "_idx": 200
+  "_idx": 155
  },
  {
   "ip": "naruto",
@@ -5934,7 +4621,7 @@ window.APPS = [
    "images/naruto/gp_com.risesgame.shinobiepicbattle/shot4.jpg",
    "images/naruto/gp_com.risesgame.shinobiepicbattle/shot5.jpg"
   ],
-  "_idx": 201
+  "_idx": 156
  },
  {
   "ip": "naruto",
@@ -5964,7 +4651,7 @@ window.APPS = [
    "images/naruto/gp_jp.interactive_studio.newninjabishoujo/shot4.jpg",
    "images/naruto/gp_jp.interactive_studio.newninjabishoujo/shot5.jpg"
   ],
-  "_idx": 202
+  "_idx": 157
  },
  {
   "ip": "naruto",
@@ -5994,7 +4681,7 @@ window.APPS = [
    "images/naruto/gp_com.infinitygames.shinobi/shot4.jpg",
    "images/naruto/gp_com.infinitygames.shinobi/shot5.jpg"
   ],
-  "_idx": 203
+  "_idx": 158
  },
  {
   "ip": "naruto",
@@ -6024,7 +4711,7 @@ window.APPS = [
    "images/naruto/gp_com.canyougames.shinobiimmortals/shot4.jpg",
    "images/naruto/gp_com.canyougames.shinobiimmortals/shot5.jpg"
   ],
-  "_idx": 204
+  "_idx": 159
  },
  {
   "ip": "naruto",
@@ -6054,7 +4741,7 @@ window.APPS = [
    "images/naruto/gp_com.shinobijourney.app/shot4.jpg",
    "images/naruto/gp_com.shinobijourney.app/shot5.jpg"
   ],
-  "_idx": 205
+  "_idx": 160
  },
  {
   "ip": "naruto",
@@ -6084,7 +4771,7 @@ window.APPS = [
    "images/naruto/gp_com.weave.hykar/shot4.jpg",
    "images/naruto/gp_com.weave.hykar/shot5.jpg"
   ],
-  "_idx": 206
+  "_idx": 161
  },
  {
   "ip": "naruto",
@@ -6114,7 +4801,7 @@ window.APPS = [
    "images/naruto/gp_com.g4a.shinobilegends/shot4.jpg",
    "images/naruto/gp_com.g4a.shinobilegends/shot5.jpg"
   ],
-  "_idx": 207
+  "_idx": 162
  },
  {
   "ip": "naruto",
@@ -6144,7 +4831,7 @@ window.APPS = [
    "images/naruto/gp_com.TheAppMakerPro.ShinobiMaster/shot4.jpg",
    "images/naruto/gp_com.TheAppMakerPro.ShinobiMaster/shot5.jpg"
   ],
-  "_idx": 208
+  "_idx": 163
  },
  {
   "ip": "naruto",
@@ -6174,7 +4861,7 @@ window.APPS = [
    "images/naruto/gp_com.miniokey.shinobimatch/shot4.jpg",
    "images/naruto/gp_com.miniokey.shinobimatch/shot5.jpg"
   ],
-  "_idx": 209
+  "_idx": 164
  },
  {
   "ip": "naruto",
@@ -6204,7 +4891,7 @@ window.APPS = [
    "images/naruto/gp_com.risesgame.shinobimmorising/shot4.jpg",
    "images/naruto/gp_com.risesgame.shinobimmorising/shot5.jpg"
   ],
-  "_idx": 210
+  "_idx": 165
  },
  {
   "ip": "naruto",
@@ -6234,7 +4921,7 @@ window.APPS = [
    "images/naruto/gp_com.shodunveed.gp/shot4.jpg",
    "images/naruto/gp_com.shodunveed.gp/shot5.jpg"
   ],
-  "_idx": 211
+  "_idx": 166
  },
  {
   "ip": "naruto",
@@ -6264,7 +4951,7 @@ window.APPS = [
    "images/naruto/gp_com.BuGameStudio.ShinobiStormElementClash/shot4.jpg",
    "images/naruto/gp_com.BuGameStudio.ShinobiStormElementClash/shot5.jpg"
   ],
-  "_idx": 212
+  "_idx": 167
  },
  {
   "ip": "naruto",
@@ -6292,7 +4979,7 @@ window.APPS = [
    "images/naruto/gp_air.com.technotal.shinobiwarfare/shot2.jpg",
    "images/naruto/gp_air.com.technotal.shinobiwarfare/shot3.jpg"
   ],
-  "_idx": 213
+  "_idx": 168
  },
  {
   "ip": "naruto",
@@ -6322,7 +5009,7 @@ window.APPS = [
    "images/naruto/gp_com.clashofdestiny.gp/shot4.jpg",
    "images/naruto/gp_com.clashofdestiny.gp/shot5.jpg"
   ],
-  "_idx": 214
+  "_idx": 169
  },
  {
   "ip": "naruto",
@@ -6353,7 +5040,7 @@ window.APPS = [
    "images/naruto/gp_com.tailed.shinobi/shot4.jpg",
    "images/naruto/gp_com.tailed.shinobi/shot5.jpg"
   ],
-  "_idx": 215
+  "_idx": 170
  },
  {
   "ip": "bleach",
@@ -6384,7 +5071,7 @@ window.APPS = [
    "images/bleach/gp_com.sourpe.treia/shot4.jpg",
    "images/bleach/gp_com.sourpe.treia/shot5.jpg"
   ],
-  "_idx": 216
+  "_idx": 171
  },
  {
   "ip": "one_piece",
@@ -6413,7 +5100,7 @@ window.APPS = [
    "images/one_piece/gp_com.starryaseas.idle/shot4.jpg",
    "images/one_piece/gp_com.starryaseas.idle/shot5.jpg"
   ],
-  "_idx": 217
+  "_idx": 172
  },
  {
   "ip": "naruto",
@@ -6444,7 +5131,7 @@ window.APPS = [
    "images/naruto/gp_com.stealthgame.master/shot4.jpg",
    "images/naruto/gp_com.stealthgame.master/shot5.jpg"
   ],
-  "_idx": 218
+  "_idx": 173
  },
  {
   "ip": "jujutsu_kaisen",
@@ -6474,7 +5161,7 @@ window.APPS = [
    "images/jujutsu_kaisen/gp_com.mana.stickmancursed.phantomfight/shot4.jpg",
    "images/jujutsu_kaisen/gp_com.mana.stickmancursed.phantomfight/shot5.jpg"
   ],
-  "_idx": 219
+  "_idx": 174
  },
  {
   "ip": "naruto",
@@ -6498,7 +5185,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.managames.stickman.ninja3vs3.fight/icon.jpg",
   "shots": [],
-  "_idx": 220
+  "_idx": 175
  },
  {
   "ip": "naruto",
@@ -6529,38 +5216,7 @@ window.APPS = [
    "images/naruto/gp_com.mana.stickman.warrios.shinobi.fight/shot4.jpg",
    "images/naruto/gp_com.mana.stickman.warrios.shinobi.fight/shot5.jpg"
   ],
-  "_idx": 221
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "Google Play",
-  "name": "Super Goku World",
-  "id": "com.zgames.supergokuworld",
-  "url": "https://play.google.com/store/apps/details?id=com.zgames.supergokuworld",
-  "regions": [
-   "台湾",
-   "美国",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Andro Z Games",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/gp_com.zgames.supergokuworld/icon.jpg",
-  "shots": [
-   "images/dragon_ball/gp_com.zgames.supergokuworld/shot1.jpg",
-   "images/dragon_ball/gp_com.zgames.supergokuworld/shot2.jpg",
-   "images/dragon_ball/gp_com.zgames.supergokuworld/shot3.jpg",
-   "images/dragon_ball/gp_com.zgames.supergokuworld/shot4.jpg",
-   "images/dragon_ball/gp_com.zgames.supergokuworld/shot5.jpg"
-  ],
-  "_idx": 222
+  "_idx": 176
  },
  {
   "ip": "dragon_ball",
@@ -6587,7 +5243,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.shpower.gp.hwk/shot2.jpg",
    "images/dragon_ball/gp_com.shpower.gp.hwk/shot3.jpg"
   ],
-  "_idx": 223
+  "_idx": 177
  },
  {
   "ip": "naruto",
@@ -6618,7 +5274,7 @@ window.APPS = [
    "images/naruto/gp_com.hg.takashi.ninjagames/shot4.jpg",
    "images/naruto/gp_com.hg.takashi.ninjagames/shot5.jpg"
   ],
-  "_idx": 224
+  "_idx": 178
  },
  {
   "ip": "naruto",
@@ -6649,7 +5305,7 @@ window.APPS = [
    "images/naruto/gp_com.BrokenGlass.TapNinja/shot4.jpg",
    "images/naruto/gp_com.BrokenGlass.TapNinja/shot5.jpg"
   ],
-  "_idx": 225
+  "_idx": 179
  },
  {
   "ip": "naruto",
@@ -6680,37 +5336,7 @@ window.APPS = [
    "images/naruto/gp_com.resurgegames.tenno/shot4.jpg",
    "images/naruto/gp_com.resurgegames.tenno/shot5.jpg"
   ],
-  "_idx": 226
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "The Lost Treasure",
-  "id": "com.lonewolfgames.losttreasure",
-  "url": "https://play.google.com/store/apps/details?id=com.lonewolfgames.losttreasure",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Syntaxity",
-  "rating": 4.32,
-  "rating_count": "36404",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.lonewolfgames.losttreasure/icon.jpg",
-  "shots": [
-   "images/one_piece/gp_com.lonewolfgames.losttreasure/shot1.jpg",
-   "images/one_piece/gp_com.lonewolfgames.losttreasure/shot2.jpg",
-   "images/one_piece/gp_com.lonewolfgames.losttreasure/shot3.jpg",
-   "images/one_piece/gp_com.lonewolfgames.losttreasure/shot4.jpg",
-   "images/one_piece/gp_com.lonewolfgames.losttreasure/shot5.jpg"
-  ],
-  "_idx": 227
+  "_idx": 180
  },
  {
   "ip": "naruto",
@@ -6734,7 +5360,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.keshxcj.wrfudcfj/icon.jpg",
   "shots": [],
-  "_idx": 228
+  "_idx": 181
  },
  {
   "ip": "naruto",
@@ -6758,7 +5384,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.shjgrfhjk.rtuixnz/icon.jpg",
   "shots": [],
-  "_idx": 229
+  "_idx": 182
  },
  {
   "ip": "one_piece",
@@ -6786,7 +5412,7 @@ window.APPS = [
    "images/one_piece/gp_com.legendsseaof.and/shot3.jpg",
    "images/one_piece/gp_com.legendsseaof.and/shot4.jpg"
   ],
-  "_idx": 230
+  "_idx": 183
  },
  {
   "ip": "dragon_ball",
@@ -6816,37 +5442,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.fhgbfghj.aekq/shot4.jpg",
    "images/dragon_ball/gp_com.fhgbfghj.aekq/shot5.jpg"
   ],
-  "_idx": 231
- },
- {
-  "ip": "dragon_ball",
-  "ip_zh": "龙珠",
-  "platform": "Google Play",
-  "name": "Z-Fighter Saiyan Rumble",
-  "id": "dragon.battle.z.saiyan.goku.vs.moro",
-  "url": "https://play.google.com/store/apps/details?id=dragon.battle.z.saiyan.goku.vs.moro",
-  "regions": [
-   "台湾",
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Bouya-Studio21",
-  "rating": "",
-  "rating_count": "",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/dragon_ball/gp_dragon.battle.z.saiyan.goku.vs.moro/icon.jpg",
-  "shots": [
-   "images/dragon_ball/gp_dragon.battle.z.saiyan.goku.vs.moro/shot1.jpg",
-   "images/dragon_ball/gp_dragon.battle.z.saiyan.goku.vs.moro/shot2.jpg",
-   "images/dragon_ball/gp_dragon.battle.z.saiyan.goku.vs.moro/shot3.jpg",
-   "images/dragon_ball/gp_dragon.battle.z.saiyan.goku.vs.moro/shot4.jpg",
-   "images/dragon_ball/gp_dragon.battle.z.saiyan.goku.vs.moro/shot5.jpg"
-  ],
-  "_idx": 232
+  "_idx": 184
  },
  {
   "ip": "dragon_ball",
@@ -6875,7 +5471,7 @@ window.APPS = [
    "images/dragon_ball/gp_zeni.chaojiz.com/shot4.jpg",
    "images/dragon_ball/gp_zeni.chaojiz.com/shot5.jpg"
   ],
-  "_idx": 233
+  "_idx": 185
  },
  {
   "ip": "one_piece",
@@ -6899,7 +5495,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/one_piece/gp_com.xbomsde.khsaue/icon.jpg",
   "shots": [],
-  "_idx": 234
+  "_idx": 186
  },
  {
   "ip": "naruto",
@@ -6923,79 +5519,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_net.kairosoft.android.ninja_en/icon.jpg",
   "shots": [],
-  "_idx": 235
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "大海賊探險物語",
-  "id": "net.kairosoft.android.pirate_en",
-  "url": "https://play.google.com/store/apps/details?id=net.kairosoft.android.pirate_en",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Kairosoft",
-  "rating": 4.28,
-  "rating_count": "24796",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_net.kairosoft.android.pirate_en/icon.jpg",
-  "shots": [],
-  "_idx": 236
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "大海賊探險物語DX",
-  "id": "net.kairosoft.android.piratedx",
-  "url": "https://play.google.com/store/apps/details?id=net.kairosoft.android.piratedx",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Kairosoft",
-  "rating": 4.82,
-  "rating_count": "1695",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_net.kairosoft.android.piratedx/icon.jpg",
-  "shots": [],
-  "_idx": 237
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "大航海時代：傳說",
-  "id": "com.cayenne.gvl",
-  "url": "https://play.google.com/store/apps/details?id=com.cayenne.gvl",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "碩辣椒股份有限公司",
-  "rating": 4.04,
-  "rating_count": "2162",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.cayenne.gvl/icon.jpg",
-  "shots": [],
-  "_idx": 238
+  "_idx": 187
  },
  {
   "ip": "one_piece",
@@ -7025,31 +5549,7 @@ window.APPS = [
    "images/one_piece/gp_com.dhhai.mxian/shot4.jpg",
    "images/one_piece/gp_com.dhhai.mxian/shot5.jpg"
   ],
-  "_idx": 239
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "大航海：怒海遠征",
-  "id": "com.gamexdd.dhgg",
-  "url": "https://play.google.com/store/apps/details?id=com.gamexdd.dhgg",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "PLAYERS DIGITAL TECHNOLOGY",
-  "rating": 4.34,
-  "rating_count": "241",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.gamexdd.dhgg/icon.jpg",
-  "shots": [],
-  "_idx": 240
+  "_idx": 188
  },
  {
   "ip": "naruto",
@@ -7078,7 +5578,7 @@ window.APPS = [
    "images/naruto/gp_com.yhlzj.mt/shot4.jpg",
    "images/naruto/gp_com.yhlzj.mt/shot5.jpg"
   ],
-  "_idx": 241
+  "_idx": 189
  },
  {
   "ip": "naruto",
@@ -7102,7 +5602,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_net.gameduo.ninja/icon.jpg",
   "shots": [],
-  "_idx": 242
+  "_idx": 190
  },
  {
   "ip": "naruto",
@@ -7126,7 +5626,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.naruto.ilde.xm/icon.jpg",
   "shots": [],
-  "_idx": 243
+  "_idx": 191
  },
  {
   "ip": "naruto",
@@ -7150,7 +5650,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.halfbrick.fruitninjaclassicplusandroid/icon.jpg",
   "shots": [],
-  "_idx": 244
+  "_idx": 192
  },
  {
   "ip": "naruto",
@@ -7174,7 +5674,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.unimob.stickman.master.shadow/icon.jpg",
   "shots": [],
-  "_idx": 245
+  "_idx": 193
  },
  {
   "ip": "misc",
@@ -7198,7 +5698,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.mover.twqyfhl/icon.jpg",
   "shots": [],
-  "_idx": 246
+  "_idx": 194
  },
  {
   "ip": "misc",
@@ -7222,7 +5722,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.mover.twqyfhl/icon.jpg",
   "shots": [],
-  "_idx": 247
+  "_idx": 195
  },
  {
   "ip": "dragon_ball",
@@ -7252,7 +5752,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.gdbw.auel/shot4.jpg",
    "images/dragon_ball/gp_com.gdbw.auel/shot5.jpg"
   ],
-  "_idx": 248
+  "_idx": 196
  },
  {
   "ip": "one_piece",
@@ -7276,7 +5776,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/one_piece/gp_com.mfeurtv.psndygr/icon.jpg",
   "shots": [],
-  "_idx": 249
+  "_idx": 197
  },
  {
   "ip": "one_piece",
@@ -7306,30 +5806,6 @@ window.APPS = [
    "images/one_piece/gp_com.zsagamge.alsrgsh/shot4.jpg",
    "images/one_piece/gp_com.zsagamge.alsrgsh/shot5.jpg"
   ],
-  "_idx": 250
- },
- {
-  "ip": "one_piece",
-  "ip_zh": "海贼王",
-  "platform": "Google Play",
-  "name": "航海王：皇家海軍",
-  "id": "com.azurgames.sailships",
-  "url": "https://play.google.com/store/apps/details?id=com.azurgames.sailships",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Azur Interactive Games Limited",
-  "rating": 4.33,
-  "rating_count": "144007",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/one_piece/gp_com.azurgames.sailships/icon.jpg",
-  "shots": [],
-  "_idx": 251
+  "_idx": 198
  }
 ];
