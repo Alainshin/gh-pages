@@ -164,8 +164,8 @@ window.APPS = [
   "release_date": "2026-10-27",
   "sort_key": "2026-10-27",
   "developer": "Bandai Namco Entertainment Inc.",
-  "rating": 4.84392,
-  "rating_count": 15896,
+  "rating": 4.84394,
+  "rating_count": 15923,
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -222,8 +222,8 @@ window.APPS = [
   "release_date": "2026-10-19",
   "sort_key": "2026-10-19",
   "developer": "Andalon Limited",
-  "rating": 4.60415,
-  "rating_count": 2895,
+  "rating": 4.6049,
+  "rating_count": 2936,
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -340,8 +340,8 @@ window.APPS = [
   "release_date": "2026-09-20",
   "sort_key": "2026-09-20",
   "developer": "HONG KONG JOVA ROYAL TRADING LIMITED",
-  "rating": 4.57728,
-  "rating_count": 2096,
+  "rating": 4.5768,
+  "rating_count": 2103,
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -370,8 +370,8 @@ window.APPS = [
   "release_date": "2026-08-27",
   "sort_key": "2026-08-27",
   "developer": "Mana Holding Limited",
-  "rating": 4.9073,
-  "rating_count": 3150,
+  "rating": 4.90747,
+  "rating_count": 3156,
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -460,8 +460,8 @@ window.APPS = [
   "release_date": "2026-06-17",
   "sort_key": "2026-06-17",
   "developer": "The Pokemon Company",
-  "rating": 4.84103,
-  "rating_count": 37737,
+  "rating": 4.84126,
+  "rating_count": 37817,
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -578,8 +578,8 @@ window.APPS = [
   "release_date": "2025-11-21",
   "sort_key": "2025-11-21",
   "developer": "Crunchyroll Games, LLC",
-  "rating": 4.86315,
-  "rating_count": 23970,
+  "rating": 4.86323,
+  "rating_count": 23989,
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -731,7 +731,7 @@ window.APPS = [
   "sort_key": "2025-09",
   "developer": "Bandai Namco Entertainment Inc.",
   "rating": 4.21,
-  "rating_count": "66492",
+  "rating_count": "66503",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -881,8 +881,8 @@ window.APPS = [
   "release_date": "2024-10-30",
   "sort_key": "2024-10-30",
   "developer": "The Pokemon Company",
-  "rating": 4.79355,
-  "rating_count": 719318,
+  "rating": 4.79354,
+  "rating_count": 719565,
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -911,8 +911,8 @@ window.APPS = [
   "release_date": "2024-10-16",
   "sort_key": "2024-10-16",
   "developer": "Ta Thuc Binh",
-  "rating": 4.71617,
-  "rating_count": 909,
+  "rating": 4.71678,
+  "rating_count": 911,
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -1015,6 +1015,36 @@ window.APPS = [
   "_idx": 33
  },
  {
+  "ip": "one_piece",
+  "ip_zh": "海贼王",
+  "platform": "App Store",
+  "name": "Treasure Party: Puzzle Fun!",
+  "id": "1668898401",
+  "url": "https://apps.apple.com/us/app/treasure-party-puzzle-fun/id1668898401?uo=4",
+  "regions": [
+   "台湾",
+   "美国"
+  ],
+  "release_date": "2023-11-30",
+  "sort_key": "2023-11-30",
+  "developer": "PlayQ Inc.",
+  "rating": 4.77895,
+  "rating_count": 21417,
+  "price": "Free",
+  "is_official": false,
+  "link_dead": false,
+  "tags": [],
+  "icon": "images/one_piece/ios_1668898401/icon.jpg",
+  "shots": [
+   "images/one_piece/ios_1668898401/shot1.jpg",
+   "images/one_piece/ios_1668898401/shot2.jpg",
+   "images/one_piece/ios_1668898401/shot3.jpg",
+   "images/one_piece/ios_1668898401/shot4.jpg",
+   "images/one_piece/ios_1668898401/shot5.jpg"
+  ],
+  "_idx": 34
+ },
+ {
   "ip": "naruto",
   "ip_zh": "火影忍者",
   "platform": "App Store",
@@ -1042,7 +1072,7 @@ window.APPS = [
    "images/naruto/ios_6464289998/shot4.jpg",
    "images/naruto/ios_6464289998/shot5.jpg"
   ],
-  "_idx": 34
+  "_idx": 35
  },
  {
   "ip": "pokemon",
@@ -1059,8 +1089,8 @@ window.APPS = [
   "release_date": "2023-07-19",
   "sort_key": "2023-07-19",
   "developer": "The Pokemon Company",
-  "rating": 4.54049,
-  "rating_count": 25621,
+  "rating": 4.54044,
+  "rating_count": 25631,
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -1073,7 +1103,7 @@ window.APPS = [
    "images/pokemon/ios_1579464667/shot4.jpg",
    "images/pokemon/ios_1579464667/shot5.jpg"
   ],
-  "_idx": 35
+  "_idx": 36
  },
  {
   "ip": "pokemon",
@@ -1088,8 +1118,8 @@ window.APPS = [
   "release_date": "2022-11-15",
   "sort_key": "2022-11-15",
   "developer": "THE POKEMON COMPANY INTERNATIONAL, INC.",
-  "rating": 4.33528,
-  "rating_count": 41436,
+  "rating": 4.33541,
+  "rating_count": 41460,
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -1102,7 +1132,7 @@ window.APPS = [
    "images/pokemon/ios_1557962344/shot4.jpg",
    "images/pokemon/ios_1557962344/shot5.jpg"
   ],
-  "_idx": 36
+  "_idx": 37
  },
  {
   "ip": "naruto",
@@ -1133,7 +1163,7 @@ window.APPS = [
    "images/naruto/ios_1480516829/shot4.jpg",
    "images/naruto/ios_1480516829/shot5.jpg"
   ],
-  "_idx": 37
+  "_idx": 38
  },
  {
   "ip": "pokemon",
@@ -1150,8 +1180,8 @@ window.APPS = [
   "release_date": "2021-09-21",
   "sort_key": "2021-09-21",
   "developer": "The Pokemon Company",
-  "rating": 4.73101,
-  "rating_count": 208784,
+  "rating": 4.73102,
+  "rating_count": 208796,
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -1164,7 +1194,7 @@ window.APPS = [
    "images/pokemon/ios_1512321575/shot4.jpg",
    "images/pokemon/ios_1512321575/shot5.jpg"
   ],
-  "_idx": 38
+  "_idx": 39
  },
  {
   "ip": "naruto",
@@ -1194,7 +1224,7 @@ window.APPS = [
    "images/naruto/ios_1559182313/shot4.jpg",
    "images/naruto/ios_1559182313/shot5.jpg"
   ],
-  "_idx": 39
+  "_idx": 40
  },
  {
   "ip": "digimon",
@@ -1222,7 +1252,7 @@ window.APPS = [
    "images/digimon/ios_1537360543/shot3.jpg",
    "images/digimon/ios_1537360543/shot4.jpg"
   ],
-  "_idx": 40
+  "_idx": 41
  },
  {
   "ip": "bleach",
@@ -1250,7 +1280,7 @@ window.APPS = [
    "images/bleach/ios_1499958524/shot3.jpg",
    "images/bleach/ios_1499958524/shot4.jpg"
   ],
-  "_idx": 41
+  "_idx": 42
  },
  {
   "ip": "pokemon",
@@ -1267,8 +1297,8 @@ window.APPS = [
   "release_date": "2020-06-23",
   "sort_key": "2020-06-23",
   "developer": "The Pokemon Company",
-  "rating": 4.82114,
-  "rating_count": 61875,
+  "rating": 4.82115,
+  "rating_count": 61878,
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -1281,7 +1311,7 @@ window.APPS = [
    "images/pokemon/ios_1496738228/shot4.jpg",
    "images/pokemon/ios_1496738228/shot5.jpg"
   ],
-  "_idx": 42
+  "_idx": 43
  },
  {
   "ip": "pokemon",
@@ -1312,7 +1342,7 @@ window.APPS = [
    "images/pokemon/ios_1512331079/shot4.jpg",
    "images/pokemon/ios_1512331079/shot5.jpg"
   ],
-  "_idx": 43
+  "_idx": 44
  },
  {
   "ip": "naruto",
@@ -1342,7 +1372,7 @@ window.APPS = [
    "images/naruto/ios_1514419720/shot4.jpg",
    "images/naruto/ios_1514419720/shot5.jpg"
   ],
-  "_idx": 44
+  "_idx": 45
  },
  {
   "ip": "bleach",
@@ -1371,7 +1401,7 @@ window.APPS = [
    "images/bleach/ios_1480815980/shot4.jpg",
    "images/bleach/ios_1480815980/shot5.jpg"
   ],
-  "_idx": 45
+  "_idx": 46
  },
  {
   "ip": "pokemon",
@@ -1388,7 +1418,7 @@ window.APPS = [
   "release_date": "2019-08-28",
   "sort_key": "2019-08-28",
   "developer": "DeNA Co., Ltd.",
-  "rating": 4.70471,
+  "rating": 4.70472,
   "rating_count": 218708,
   "price": "Free",
   "is_official": true,
@@ -1402,7 +1432,37 @@ window.APPS = [
    "images/pokemon/ios_1442061397/shot4.jpg",
    "images/pokemon/ios_1442061397/shot5.jpg"
   ],
-  "_idx": 46
+  "_idx": 47
+ },
+ {
+  "ip": "naruto",
+  "ip_zh": "火影忍者",
+  "platform": "App Store",
+  "name": "跳躍忍者大戰 - 雙人對戰",
+  "id": "1448663840",
+  "url": "https://apps.apple.com/hk/app/%E8%B7%B3%E8%BA%8D%E5%BF%8D%E8%80%85%E5%A4%A7%E6%88%B0-%E9%9B%99%E4%BA%BA%E5%B0%8D%E6%88%B0/id1448663840?uo=4",
+  "regions": [
+   "台湾",
+   "香港"
+  ],
+  "release_date": "2019-03-19",
+  "sort_key": "2019-03-19",
+  "developer": "HIGHSCORE GAMES Inc",
+  "rating": 5,
+  "rating_count": 1,
+  "price": "免費",
+  "is_official": false,
+  "link_dead": false,
+  "tags": [],
+  "icon": "images/naruto/ios_1448663840/icon.jpg",
+  "shots": [
+   "images/naruto/ios_1448663840/shot1.jpg",
+   "images/naruto/ios_1448663840/shot2.jpg",
+   "images/naruto/ios_1448663840/shot3.jpg",
+   "images/naruto/ios_1448663840/shot4.jpg",
+   "images/naruto/ios_1448663840/shot5.jpg"
+  ],
+  "_idx": 48
  },
  {
   "ip": "naruto",
@@ -1432,7 +1492,7 @@ window.APPS = [
    "images/naruto/ios_1439420694/shot4.jpg",
    "images/naruto/ios_1439420694/shot5.jpg"
   ],
-  "_idx": 47
+  "_idx": 49
  },
  {
   "ip": "pokemon",
@@ -1450,7 +1510,7 @@ window.APPS = [
   "sort_key": "2018-06-28",
   "developer": "The Pokemon Company",
   "rating": 4.28674,
-  "rating_count": 19505,
+  "rating_count": 19509,
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -1463,7 +1523,7 @@ window.APPS = [
    "images/pokemon/ios_1345187641/shot4.jpg",
    "images/pokemon/ios_1345187641/shot5.jpg"
   ],
-  "_idx": 48
+  "_idx": 50
  },
  {
   "ip": "dragon_ball",
@@ -1494,7 +1554,7 @@ window.APPS = [
    "images/dragon_ball/ios_1358222641/shot4.jpg",
    "images/dragon_ball/ios_1358222641/shot5.jpg"
   ],
-  "_idx": 49
+  "_idx": 51
  },
  {
   "ip": "dragon_ball",
@@ -1511,8 +1571,8 @@ window.APPS = [
   "release_date": "May 2018",
   "sort_key": "2018-05",
   "developer": "Bandai Namco Entertainment Inc.",
-  "rating": 4.35,
-  "rating_count": "2162638",
+  "rating": 4.34,
+  "rating_count": "2162742",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -1525,7 +1585,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.bandainamcoent.dblegends_ww/shot4.jpg",
    "images/dragon_ball/gp_com.bandainamcoent.dblegends_ww/shot5.jpg"
   ],
-  "_idx": 50
+  "_idx": 52
  },
  {
   "ip": "dragon_ball",
@@ -1555,7 +1615,7 @@ window.APPS = [
    "images/dragon_ball/ios_1325374077/shot4.jpg",
    "images/dragon_ball/ios_1325374077/shot5.jpg"
   ],
-  "_idx": 51
+  "_idx": 53
  },
  {
   "ip": "naruto",
@@ -1586,7 +1646,7 @@ window.APPS = [
    "images/naruto/ios_1300146617/shot4.jpg",
    "images/naruto/ios_1300146617/shot5.jpg"
   ],
-  "_idx": 52
+  "_idx": 54
  },
  {
   "ip": "pokemon",
@@ -1602,8 +1662,8 @@ window.APPS = [
   "release_date": "2017-05-25",
   "sort_key": "2017-05-25",
   "developer": "The Pokemon Company",
-  "rating": 4.82497,
-  "rating_count": 33822,
+  "rating": 4.82495,
+  "rating_count": 33824,
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -1616,7 +1676,7 @@ window.APPS = [
    "images/pokemon/ios_1162679453/shot4.jpg",
    "images/pokemon/ios_1162679453/shot5.jpg"
   ],
-  "_idx": 53
+  "_idx": 55
  },
  {
   "ip": "one_piece",
@@ -1646,7 +1706,7 @@ window.APPS = [
    "images/one_piece/ios_1127729015/shot4.jpg",
    "images/one_piece/ios_1127729015/shot5.jpg"
   ],
-  "_idx": 54
+  "_idx": 56
  },
  {
   "ip": "naruto",
@@ -1676,7 +1736,7 @@ window.APPS = [
    "images/naruto/ios_1192972102/shot4.jpg",
    "images/naruto/ios_1192972102/shot5.jpg"
   ],
-  "_idx": 55
+  "_idx": 57
  },
  {
   "ip": "pokemon",
@@ -1693,8 +1753,8 @@ window.APPS = [
   "release_date": "2016-07-07",
   "sort_key": "2016-07-07",
   "developer": "Scopely Explore, Inc.",
-  "rating": 4.00446,
-  "rating_count": 658388,
+  "rating": 4.00474,
+  "rating_count": 658729,
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -1707,7 +1767,7 @@ window.APPS = [
    "images/pokemon/ios_1094591345/shot4.jpg",
    "images/pokemon/ios_1094591345/shot5.jpg"
   ],
-  "_idx": 56
+  "_idx": 58
  },
  {
   "ip": "naruto",
@@ -1736,7 +1796,7 @@ window.APPS = [
    "images/naruto/ios_1069715027/shot3.jpg",
    "images/naruto/ios_1069715027/shot4.jpg"
   ],
-  "_idx": 57
+  "_idx": 59
  },
  {
   "ip": "bleach",
@@ -1753,8 +1813,8 @@ window.APPS = [
   "release_date": "2016-01-13",
   "sort_key": "2016-01-13",
   "developer": "KLab Inc.",
-  "rating": 4.36632,
-  "rating_count": 15743,
+  "rating": 4.36636,
+  "rating_count": 15744,
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -1767,7 +1827,7 @@ window.APPS = [
    "images/bleach/ios_1003168863/shot4.jpg",
    "images/bleach/ios_1003168863/shot5.jpg"
   ],
-  "_idx": 58
+  "_idx": 60
  },
  {
   "ip": "pokemon",
@@ -1784,8 +1844,8 @@ window.APPS = [
   "release_date": "2015-08-31",
   "sort_key": "2015-08-31",
   "developer": "The Pokemon Company",
-  "rating": 4.67597,
-  "rating_count": 12573,
+  "rating": 4.67602,
+  "rating_count": 12575,
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -1796,7 +1856,7 @@ window.APPS = [
    "images/pokemon/ios_1014919815/shot2.jpg",
    "images/pokemon/ios_1014919815/shot3.jpg"
   ],
-  "_idx": 59
+  "_idx": 61
  },
  {
   "ip": "dragon_ball",
@@ -1827,7 +1887,7 @@ window.APPS = [
    "images/dragon_ball/ios_951627425/shot4.jpg",
    "images/dragon_ball/ios_951627425/shot5.jpg"
   ],
-  "_idx": 60
+  "_idx": 62
  },
  {
   "ip": "dragon_ball",
@@ -1845,7 +1905,7 @@ window.APPS = [
   "sort_key": "2015-07",
   "developer": "Bandai Namco Entertainment Inc.",
   "rating": 4.56,
-  "rating_count": "1294502",
+  "rating_count": "1294442",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -1858,7 +1918,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkanww/shot4.jpg",
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkanww/shot5.jpg"
   ],
-  "_idx": 61
+  "_idx": 63
  },
  {
   "ip": "dragon_ball",
@@ -1876,7 +1936,7 @@ window.APPS = [
   "sort_key": "2015-01",
   "developer": "Bandai Namco Entertainment Inc.",
   "rating": 4.6,
-  "rating_count": "256125",
+  "rating_count": "256115",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -1889,7 +1949,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkan/shot4.jpg",
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkan/shot5.jpg"
   ],
-  "_idx": 62
+  "_idx": 64
  },
  {
   "ip": "one_piece",
@@ -1919,7 +1979,7 @@ window.APPS = [
    "images/one_piece/ios_845129661/shot4.jpg",
    "images/one_piece/ios_845129661/shot5.jpg"
   ],
-  "_idx": 63
+  "_idx": 65
  },
  {
   "ip": "pokemon",
@@ -1948,7 +2008,37 @@ window.APPS = [
    "images/pokemon/ios_905931708/shot3.jpg",
    "images/pokemon/ios_905931708/shot4.jpg"
   ],
-  "_idx": 64
+  "_idx": 66
+ },
+ {
+  "ip": "one_piece",
+  "ip_zh": "海贼王",
+  "platform": "App Store",
+  "name": "Pirate Clan: Caribbean RPG",
+  "id": "740136022",
+  "url": "https://apps.apple.com/us/app/pirate-clan-caribbean-rpg/id740136022?uo=4",
+  "regions": [
+   "台湾",
+   "美国"
+  ],
+  "release_date": "2013-11-25",
+  "sort_key": "2013-11-25",
+  "developer": "Kano Applications Inc.",
+  "rating": 4.80246,
+  "rating_count": 405,
+  "price": "Free",
+  "is_official": false,
+  "link_dead": false,
+  "tags": [],
+  "icon": "images/one_piece/ios_740136022/icon.jpg",
+  "shots": [
+   "images/one_piece/ios_740136022/shot1.jpg",
+   "images/one_piece/ios_740136022/shot2.jpg",
+   "images/one_piece/ios_740136022/shot3.jpg",
+   "images/one_piece/ios_740136022/shot4.jpg",
+   "images/one_piece/ios_740136022/shot5.jpg"
+  ],
+  "_idx": 67
  },
  {
   "ip": "naruto",
@@ -1978,7 +2068,7 @@ window.APPS = [
    "images/naruto/gp_com.xcloudgame.aliancashinobih5.gp/shot4.jpg",
    "images/naruto/gp_com.xcloudgame.aliancashinobih5.gp/shot5.jpg"
   ],
-  "_idx": 65
+  "_idx": 68
  },
  {
   "ip": "bleach",
@@ -1996,7 +2086,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Bandai Namco Entertainment Inc.",
   "rating": 4.47,
-  "rating_count": "50942",
+  "rating_count": "51004",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -2009,7 +2099,7 @@ window.APPS = [
    "images/bleach/gp_com.bandainamcoent.bleach_mh_ww/shot4.jpg",
    "images/bleach/gp_com.bandainamcoent.bleach_mh_ww/shot5.jpg"
   ],
-  "_idx": 66
+  "_idx": 69
  },
  {
   "ip": "bleach",
@@ -2032,7 +2122,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.bandainamcoent.bleach_mh/icon.jpg",
   "shots": [],
-  "_idx": 67
+  "_idx": 70
  },
  {
   "ip": "bleach",
@@ -2049,7 +2139,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "SKYWORK AI Pte.Ltd.",
   "rating": 4.58,
-  "rating_count": "215642",
+  "rating_count": "215643",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -2062,7 +2152,7 @@ window.APPS = [
    "images/bleach/gp_com.koramgame.bleach.global/shot4.jpg",
    "images/bleach/gp_com.koramgame.bleach.global/shot5.jpg"
   ],
-  "_idx": 68
+  "_idx": 71
  },
  {
   "ip": "bleach",
@@ -2085,7 +2175,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.koramgame.ggplay.bleachjp/icon.jpg",
   "shots": [],
-  "_idx": 69
+  "_idx": 72
  },
  {
   "ip": "bleach",
@@ -2102,7 +2192,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Crunchyroll Games, LLC",
   "rating": 4.75,
-  "rating_count": "65394",
+  "rating_count": "65454",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -2115,7 +2205,7 @@ window.APPS = [
    "images/bleach/gp_com.crunchyroll.bleachsoulres/shot4.jpg",
    "images/bleach/gp_com.crunchyroll.bleachsoulres/shot5.jpg"
   ],
-  "_idx": 70
+  "_idx": 73
  },
  {
   "ip": "bleach",
@@ -2146,7 +2236,7 @@ window.APPS = [
    "images/bleach/gp_com.klab.bleach/shot4.jpg",
    "images/bleach/gp_com.klab.bleach/shot5.jpg"
   ],
-  "_idx": 71
+  "_idx": 74
  },
  {
   "ip": "bleach",
@@ -2170,7 +2260,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.nxcmzka.kjrjnm/icon.jpg",
   "shots": [],
-  "_idx": 72
+  "_idx": 75
  },
  {
   "ip": "bleach",
@@ -2194,7 +2284,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.kehsjfwg.mwejgik/icon.jpg",
   "shots": [],
-  "_idx": 73
+  "_idx": 76
  },
  {
   "ip": "bleach",
@@ -2218,7 +2308,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.bleachib.sa/icon.jpg",
   "shots": [],
-  "_idx": 74
+  "_idx": 77
  },
  {
   "ip": "bleach",
@@ -2235,14 +2325,14 @@ window.APPS = [
   "sort_key": "",
   "developer": "Nuverse Games",
   "rating": 4.61,
-  "rating_count": "69960",
+  "rating_count": "69994",
   "price": "Free",
   "is_official": false,
   "link_dead": true,
   "tags": [],
   "icon": "images/bleach/gp_com.bladetw.bd/icon.jpg",
   "shots": [],
-  "_idx": 75
+  "_idx": 78
  },
  {
   "ip": "jujutsu_kaisen",
@@ -2271,7 +2361,7 @@ window.APPS = [
    "images/jujutsu_kaisen/gp_com.Anni.yw.gp10/shot4.jpg",
    "images/jujutsu_kaisen/gp_com.Anni.yw.gp10/shot5.jpg"
   ],
-  "_idx": 76
+  "_idx": 79
  },
  {
   "ip": "jujutsu_kaisen",
@@ -2301,7 +2391,7 @@ window.APPS = [
    "images/jujutsu_kaisen/gp_com.renzyes.ursa/shot4.jpg",
    "images/jujutsu_kaisen/gp_com.renzyes.ursa/shot5.jpg"
   ],
-  "_idx": 77
+  "_idx": 80
  },
  {
   "ip": "dragon_ball",
@@ -2319,7 +2409,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "hx gaming",
   "rating": 3.89,
-  "rating_count": "546",
+  "rating_count": "545",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -2332,7 +2422,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.dp2.gp.apk/shot4.jpg",
    "images/dragon_ball/gp_com.dp2.gp.apk/shot5.jpg"
   ],
-  "_idx": 78
+  "_idx": 81
  },
  {
   "ip": "dragon_ball",
@@ -2361,7 +2451,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.lzyxd.bdpfsgp/shot4.jpg",
    "images/dragon_ball/gp_com.lzyxd.bdpfsgp/shot5.jpg"
   ],
-  "_idx": 79
+  "_idx": 82
  },
  {
   "ip": "dragon_ball",
@@ -2378,8 +2468,8 @@ window.APPS = [
   "release_date": "",
   "sort_key": "",
   "developer": "Fvrgames.Ltd",
-  "rating": 4.29,
-  "rating_count": "6998",
+  "rating": 4.3,
+  "rating_count": "7009",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -2392,7 +2482,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.saiyan.goku.saiyanbattlez7/shot4.jpg",
    "images/dragon_ball/gp_com.saiyan.goku.saiyanbattlez7/shot5.jpg"
   ],
-  "_idx": 80
+  "_idx": 83
  },
  {
   "ip": "demon_slayer",
@@ -2408,8 +2498,8 @@ window.APPS = [
   "release_date": "",
   "sort_key": "",
   "developer": "Vendorio XL",
-  "rating": 4.78,
-  "rating_count": "911",
+  "rating": 4.79,
+  "rating_count": "912",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -2422,7 +2512,7 @@ window.APPS = [
    "images/demon_slayer/gp_com.owlmflp.acmlekd/shot4.jpg",
    "images/demon_slayer/gp_com.owlmflp.acmlekd/shot5.jpg"
   ],
-  "_idx": 81
+  "_idx": 84
  },
  {
   "ip": "demon_slayer",
@@ -2451,7 +2541,7 @@ window.APPS = [
    "images/demon_slayer/gp_com.ewugfjk.leroghjfk/shot4.jpg",
    "images/demon_slayer/gp_com.ewugfjk.leroghjfk/shot5.jpg"
   ],
-  "_idx": 82
+  "_idx": 85
  },
  {
   "ip": "one_piece",
@@ -2482,7 +2572,7 @@ window.APPS = [
    "images/one_piece/gp_com.vokkboaw.hakowe/shot4.jpg",
    "images/one_piece/gp_com.vokkboaw.hakowe/shot5.jpg"
   ],
-  "_idx": 83
+  "_idx": 86
  },
  {
   "ip": "digimon",
@@ -2499,8 +2589,8 @@ window.APPS = [
   "release_date": "",
   "sort_key": "",
   "developer": "BANDAI CO.,LTD.",
-  "rating": 4.58,
-  "rating_count": "19694",
+  "rating": 4.53,
+  "rating_count": "19878",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -2513,7 +2603,7 @@ window.APPS = [
    "images/digimon/gp_com.bandai.digimonalysionw/shot4.jpg",
    "images/digimon/gp_com.bandai.digimonalysionw/shot5.jpg"
   ],
-  "_idx": 84
+  "_idx": 87
  },
  {
   "ip": "digimon",
@@ -2530,7 +2620,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "BANDAI CO.,LTD.",
   "rating": 3.6,
-  "rating_count": "3162",
+  "rating_count": "3161",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -2543,7 +2633,7 @@ window.APPS = [
    "images/digimon/gp_com.bandai.digimoncardgameworld/shot4.jpg",
    "images/digimon/gp_com.bandai.digimoncardgameworld/shot5.jpg"
   ],
-  "_idx": 85
+  "_idx": 88
  },
  {
   "ip": "digimon",
@@ -2573,7 +2663,7 @@ window.APPS = [
    "images/digimon/gp_com.moveint.drm/shot4.jpg",
    "images/digimon/gp_com.moveint.drm/shot5.jpg"
   ],
-  "_idx": 86
+  "_idx": 89
  },
  {
   "ip": "digimon",
@@ -2591,7 +2681,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Bandai Namco Entertainment Inc.",
   "rating": 3.85,
-  "rating_count": "68894",
+  "rating_count": "68906",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -2604,7 +2694,7 @@ window.APPS = [
    "images/digimon/gp_com.bandainamcoent.dgup_ww/shot4.jpg",
    "images/digimon/gp_com.bandainamcoent.dgup_ww/shot5.jpg"
   ],
-  "_idx": 87
+  "_idx": 90
  },
  {
   "ip": "misc",
@@ -2633,7 +2723,7 @@ window.APPS = [
    "images/misc/gp_com.exgaex.ion/shot4.jpg",
    "images/misc/gp_com.exgaex.ion/shot5.jpg"
   ],
-  "_idx": 88
+  "_idx": 91
  },
  {
   "ip": "dragon_ball",
@@ -2662,7 +2752,7 @@ window.APPS = [
    "images/misc/gp_com.fbnqdvumrgs.gp/shot4.jpg",
    "images/misc/gp_com.fbnqdvumrgs.gp/shot5.jpg"
   ],
-  "_idx": 89
+  "_idx": 92
  },
  {
   "ip": "dragon_ball",
@@ -2691,7 +2781,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.kdnzxxif.qjdfikz/shot4.jpg",
    "images/dragon_ball/gp_com.kdnzxxif.qjdfikz/shot5.jpg"
   ],
-  "_idx": 90
+  "_idx": 93
  },
  {
   "ip": "naruto",
@@ -2721,7 +2811,7 @@ window.APPS = [
    "images/naruto/gp_com.baibilim.guesstheshinobi/shot4.jpg",
    "images/naruto/gp_com.baibilim.guesstheshinobi/shot5.jpg"
   ],
-  "_idx": 91
+  "_idx": 94
  },
  {
   "ip": "naruto",
@@ -2751,7 +2841,7 @@ window.APPS = [
    "images/naruto/gp_com.a4gamezhokage.com/shot4.jpg",
    "images/naruto/gp_com.a4gamezhokage.com/shot5.jpg"
   ],
-  "_idx": 92
+  "_idx": 95
  },
  {
   "ip": "dragon_ball",
@@ -2769,7 +2859,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Fvrgames.Ltd",
   "rating": 4.24,
-  "rating_count": "35684",
+  "rating_count": "35686",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -2782,7 +2872,38 @@ window.APPS = [
    "images/dragon_ball/gp_fvrgames.dragon.ballfive/shot4.jpg",
    "images/dragon_ball/gp_fvrgames.dragon.ballfive/shot5.jpg"
   ],
-  "_idx": 93
+  "_idx": 96
+ },
+ {
+  "ip": "naruto",
+  "ip_zh": "火影忍者",
+  "platform": "Google Play",
+  "name": "Idle Ninja Online: NINJA AFK",
+  "id": "com.puzzlemonsters.growninja",
+  "url": "https://play.google.com/store/apps/details?id=com.puzzlemonsters.growninja",
+  "regions": [
+   "台湾",
+   "美国",
+   "香港"
+  ],
+  "release_date": "",
+  "sort_key": "",
+  "developer": "UnionJam",
+  "rating": 3.84,
+  "rating_count": "15185",
+  "price": "Free",
+  "is_official": false,
+  "link_dead": false,
+  "tags": [],
+  "icon": "images/naruto/gp_com.puzzlemonsters.growninja/icon.jpg",
+  "shots": [
+   "images/naruto/gp_com.puzzlemonsters.growninja/shot1.jpg",
+   "images/naruto/gp_com.puzzlemonsters.growninja/shot2.jpg",
+   "images/naruto/gp_com.puzzlemonsters.growninja/shot3.jpg",
+   "images/naruto/gp_com.puzzlemonsters.growninja/shot4.jpg",
+   "images/naruto/gp_com.puzzlemonsters.growninja/shot5.jpg"
+  ],
+  "_idx": 97
  },
  {
   "ip": "jujutsu_kaisen",
@@ -2800,7 +2921,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "BILIBILI",
   "rating": 3.4,
-  "rating_count": "63643",
+  "rating_count": "63651",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -2813,7 +2934,7 @@ window.APPS = [
    "images/jujutsu_kaisen/gp_com.bilibilihk.jujutsuphanparagp/shot4.jpg",
    "images/jujutsu_kaisen/gp_com.bilibilihk.jujutsuphanparagp/shot5.jpg"
   ],
-  "_idx": 94
+  "_idx": 98
  },
  {
   "ip": "jujutsu_kaisen",
@@ -2836,7 +2957,7 @@ window.APPS = [
   "tags": [],
   "icon": "",
   "shots": [],
-  "_idx": 95
+  "_idx": 99
  },
  {
   "ip": "jujutsu_kaisen",
@@ -2859,7 +2980,7 @@ window.APPS = [
   "tags": [],
   "icon": "",
   "shots": [],
-  "_idx": 96
+  "_idx": 100
  },
  {
   "ip": "jujutsu_kaisen",
@@ -2882,7 +3003,7 @@ window.APPS = [
   "tags": [],
   "icon": "",
   "shots": [],
-  "_idx": 97
+  "_idx": 101
  },
  {
   "ip": "naruto",
@@ -2899,7 +3020,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "TOH Games",
   "rating": 4.59,
-  "rating_count": "30977",
+  "rating_count": "30983",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -2912,7 +3033,7 @@ window.APPS = [
    "images/naruto/gp_com.ninja.warrior3.Shinobi.Legend/shot4.jpg",
    "images/naruto/gp_com.ninja.warrior3.Shinobi.Legend/shot5.jpg"
   ],
-  "_idx": 98
+  "_idx": 102
  },
  {
   "ip": "naruto",
@@ -2942,7 +3063,7 @@ window.APPS = [
    "images/naruto/gp_kunai.master.game/shot4.jpg",
    "images/naruto/gp_kunai.master.game/shot5.jpg"
   ],
-  "_idx": 99
+  "_idx": 103
  },
  {
   "ip": "naruto",
@@ -2966,7 +3087,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.mouseduck.boomerang/icon.jpg",
   "shots": [],
-  "_idx": 100
+  "_idx": 104
  },
  {
   "ip": "naruto",
@@ -2983,7 +3104,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "NAR Game",
   "rating": 3.51,
-  "rating_count": "1520",
+  "rating_count": "1523",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -2996,7 +3117,7 @@ window.APPS = [
    "images/naruto/gp_naruto.shippuden.andgame.google.sa/shot4.jpg",
    "images/naruto/gp_naruto.shippuden.andgame.google.sa/shot5.jpg"
   ],
-  "_idx": 101
+  "_idx": 105
  },
  {
   "ip": "naruto",
@@ -3020,7 +3141,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_naruto.slugfest.andgame.thailand.google/icon.jpg",
   "shots": [],
-  "_idx": 102
+  "_idx": 106
  },
  {
   "ip": "naruto",
@@ -3037,7 +3158,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "NAR Game",
   "rating": 3.85,
-  "rating_count": "1220",
+  "rating_count": "1221",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -3050,7 +3171,7 @@ window.APPS = [
    "images/naruto/gp_naruto.shippuden.andgame.google.na/shot4.jpg",
    "images/naruto/gp_naruto.shippuden.andgame.google.na/shot5.jpg"
   ],
-  "_idx": 103
+  "_idx": 107
  },
  {
   "ip": "naruto",
@@ -3067,14 +3188,14 @@ window.APPS = [
   "sort_key": "",
   "developer": "NAR Game",
   "rating": 4.11,
-  "rating_count": "2567",
+  "rating_count": "2568",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
   "tags": [],
   "icon": "images/naruto/gp_naruto.shippuden.andgame.google/icon.jpg",
   "shots": [],
-  "_idx": 104
+  "_idx": 108
  },
  {
   "ip": "naruto",
@@ -3091,8 +3212,8 @@ window.APPS = [
   "release_date": "",
   "sort_key": "",
   "developer": "Sekai Studio",
-  "rating": 4.47,
-  "rating_count": "9506",
+  "rating": 4.43,
+  "rating_count": "9533",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -3105,7 +3226,7 @@ window.APPS = [
    "images/naruto/gp_gg.sekai.nnc/shot4.jpg",
    "images/naruto/gp_gg.sekai.nnc/shot5.jpg"
   ],
-  "_idx": 105
+  "_idx": 109
  },
  {
   "ip": "naruto",
@@ -3133,7 +3254,7 @@ window.APPS = [
    "images/naruto/gp_gg.sekai.beta.nncs/shot2.jpg",
    "images/naruto/gp_gg.sekai.beta.nncs/shot3.jpg"
   ],
-  "_idx": 106
+  "_idx": 110
  },
  {
   "ip": "naruto",
@@ -3151,7 +3272,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Bandai Namco Entertainment Inc.",
   "rating": 4.19,
-  "rating_count": "15806",
+  "rating_count": "15809",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -3164,7 +3285,7 @@ window.APPS = [
    "images/naruto/gp_com.bandainamcoent.ultimateninjastorm/shot4.jpg",
    "images/naruto/gp_com.bandainamcoent.ultimateninjastorm/shot5.jpg"
   ],
-  "_idx": 107
+  "_idx": 111
  },
  {
   "ip": "naruto",
@@ -3181,7 +3302,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Black Panther",
   "rating": 4.57,
-  "rating_count": "700100",
+  "rating_count": "700131",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -3194,7 +3315,7 @@ window.APPS = [
    "images/naruto/gp_com.blackpanther.ninjaarashi/shot4.jpg",
    "images/naruto/gp_com.blackpanther.ninjaarashi/shot5.jpg"
   ],
-  "_idx": 108
+  "_idx": 112
  },
  {
   "ip": "naruto",
@@ -3211,7 +3332,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Black Panther",
   "rating": 4.53,
-  "rating_count": "404568",
+  "rating_count": "404650",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -3224,7 +3345,7 @@ window.APPS = [
    "images/naruto/gp_com.blackpanther.ninjaarashi2/shot4.jpg",
    "images/naruto/gp_com.blackpanther.ninjaarashi2/shot5.jpg"
   ],
-  "_idx": 109
+  "_idx": 113
  },
  {
   "ip": "naruto",
@@ -3241,14 +3362,14 @@ window.APPS = [
   "sort_key": "",
   "developer": "Sunny Rebirth Official",
   "rating": 3.0,
-  "rating_count": "3197",
+  "rating_count": "3215",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
   "tags": [],
   "icon": "images/naruto/gp_com.fpx.ninja.gp/icon.jpg",
   "shots": [],
-  "_idx": 110
+  "_idx": 114
  },
  {
   "ip": "naruto",
@@ -3266,7 +3387,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Funimaters",
   "rating": 2.5,
-  "rating_count": "190",
+  "rating_count": "196",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -3279,7 +3400,7 @@ window.APPS = [
    "images/naruto/gp_com.shinobi.gpabraid/shot4.jpg",
    "images/naruto/gp_com.shinobi.gpabraid/shot5.jpg"
   ],
-  "_idx": 111
+  "_idx": 115
  },
  {
   "ip": "naruto",
@@ -3297,7 +3418,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "CookApps",
   "rating": 4.36,
-  "rating_count": "38295",
+  "rating_count": "38301",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -3310,7 +3431,7 @@ window.APPS = [
    "images/naruto/gp_com.cookapps.catshinobi/shot4.jpg",
    "images/naruto/gp_com.cookapps.catshinobi/shot5.jpg"
   ],
-  "_idx": 112
+  "_idx": 116
  },
  {
   "ip": "naruto",
@@ -3327,7 +3448,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Gamenauts, Inc.",
   "rating": 3.5,
-  "rating_count": "100394",
+  "rating_count": "100372",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -3340,7 +3461,7 @@ window.APPS = [
    "images/naruto/gp_com.gamenauts.ninjafishingfull/shot4.jpg",
    "images/naruto/gp_com.gamenauts.ninjafishingfull/shot5.jpg"
   ],
-  "_idx": 113
+  "_idx": 117
  },
  {
   "ip": "naruto",
@@ -3358,7 +3479,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Bit Easy Interactive",
   "rating": 4.01,
-  "rating_count": "8291",
+  "rating_count": "8295",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -3371,7 +3492,7 @@ window.APPS = [
    "images/naruto/gp_com.BitEasyInteractive.NinjaMaster/shot4.jpg",
    "images/naruto/gp_com.BitEasyInteractive.NinjaMaster/shot5.jpg"
   ],
-  "_idx": 114
+  "_idx": 118
  },
  {
   "ip": "naruto",
@@ -3389,7 +3510,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Pandada Games",
   "rating": 4.36,
-  "rating_count": "41152",
+  "rating_count": "41150",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -3402,7 +3523,7 @@ window.APPS = [
    "images/naruto/gp_com.pandadagames.ninja.global/shot4.jpg",
    "images/naruto/gp_com.pandadagames.ninja.global/shot5.jpg"
   ],
-  "_idx": 115
+  "_idx": 119
  },
  {
   "ip": "naruto",
@@ -3433,7 +3554,7 @@ window.APPS = [
    "images/naruto/gp_com.mokuton.ninjanew/shot4.jpg",
    "images/naruto/gp_com.mokuton.ninjanew/shot5.jpg"
   ],
-  "_idx": 116
+  "_idx": 120
  },
  {
   "ip": "naruto",
@@ -3444,14 +3565,13 @@ window.APPS = [
   "url": "https://play.google.com/store/apps/details?id=air.NinjaRift",
   "regions": [
    "台湾",
-   "美国",
-   "香港"
+   "美国"
   ],
   "release_date": "",
   "sort_key": "",
   "developer": "Stax Studio",
   "rating": 3.71,
-  "rating_count": "779",
+  "rating_count": "780",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -3464,7 +3584,7 @@ window.APPS = [
    "images/naruto/gp_air.NinjaRift/shot4.jpg",
    "images/naruto/gp_air.NinjaRift/shot5.jpg"
   ],
-  "_idx": 117
+  "_idx": 121
  },
  {
   "ip": "naruto",
@@ -3488,7 +3608,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_id.ninjasage/icon.jpg",
   "shots": [],
-  "_idx": 118
+  "_idx": 122
  },
  {
   "ip": "naruto",
@@ -3518,7 +3638,7 @@ window.APPS = [
    "images/naruto/gp_com.NinjaShinobi.NinjaGame/shot4.jpg",
    "images/naruto/gp_com.NinjaShinobi.NinjaGame/shot5.jpg"
   ],
-  "_idx": 119
+  "_idx": 123
  },
  {
   "ip": "naruto",
@@ -3548,7 +3668,7 @@ window.APPS = [
    "images/naruto/gp_com.chronicleplay.ninjashinobi/shot4.jpg",
    "images/naruto/gp_com.chronicleplay.ninjashinobi/shot5.jpg"
   ],
-  "_idx": 120
+  "_idx": 124
  },
  {
   "ip": "naruto",
@@ -3572,7 +3692,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.dotgears.ninjabounce/icon.jpg",
   "shots": [],
-  "_idx": 121
+  "_idx": 125
  },
  {
   "ip": "naruto",
@@ -3602,7 +3722,7 @@ window.APPS = [
    "images/naruto/gp_com.kdjngrej.xcnbjq/shot4.jpg",
    "images/naruto/gp_com.kdjngrej.xcnbjq/shot5.jpg"
   ],
-  "_idx": 122
+  "_idx": 126
  },
  {
   "ip": "naruto",
@@ -3613,8 +3733,7 @@ window.APPS = [
   "url": "https://play.google.com/store/apps/details?id=com.puzzlemonsters.ninjasurvivors",
   "regions": [
    "台湾",
-   "美国",
-   "香港"
+   "美国"
   ],
   "release_date": "",
   "sort_key": "",
@@ -3633,7 +3752,7 @@ window.APPS = [
    "images/naruto/gp_com.puzzlemonsters.ninjasurvivors/shot4.jpg",
    "images/naruto/gp_com.puzzlemonsters.ninjasurvivors/shot5.jpg"
   ],
-  "_idx": 123
+  "_idx": 127
  },
  {
   "ip": "naruto",
@@ -3649,8 +3768,8 @@ window.APPS = [
   "release_date": "",
   "sort_key": "",
   "developer": "CerebralFix",
-  "rating": 4.17,
-  "rating_count": "48352",
+  "rating": 4.18,
+  "rating_count": "48353",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -3663,7 +3782,7 @@ window.APPS = [
    "images/naruto/gp_com.cerebralfix.ninjatobu/shot4.jpg",
    "images/naruto/gp_com.cerebralfix.ninjatobu/shot5.jpg"
   ],
-  "_idx": 124
+  "_idx": 128
  },
  {
   "ip": "naruto",
@@ -3681,7 +3800,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Ludia Inc",
   "rating": 4.54,
-  "rating_count": "601289",
+  "rating_count": "601267",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -3694,7 +3813,7 @@ window.APPS = [
    "images/naruto/gp_com.ludia.tmnt/shot4.jpg",
    "images/naruto/gp_com.ludia.tmnt/shot5.jpg"
   ],
-  "_idx": 125
+  "_idx": 129
  },
  {
   "ip": "naruto",
@@ -3718,7 +3837,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.nexeralabs.ninjarps/icon.jpg",
   "shots": [],
-  "_idx": 126
+  "_idx": 130
  },
  {
   "ip": "naruto",
@@ -3735,7 +3854,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "707 INTERACTIVE: Fun Epic Casual Games",
   "rating": 4.59,
-  "rating_count": "631654",
+  "rating_count": "631673",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -3748,7 +3867,7 @@ window.APPS = [
    "images/naruto/gp_ninja.creed.sniper.real3d.action.free.android/shot4.jpg",
    "images/naruto/gp_ninja.creed.sniper.real3d.action.free.android/shot5.jpg"
   ],
-  "_idx": 127
+  "_idx": 131
  },
  {
   "ip": "naruto",
@@ -3758,13 +3877,14 @@ window.APPS = [
   "id": "com.shadowoops.and",
   "url": "https://play.google.com/store/apps/details?id=com.shadowoops.and",
   "regions": [
+   "台湾",
    "美国"
   ],
   "release_date": "",
   "sort_key": "",
   "developer": "Nolrapzumhap Yoelruta",
-  "rating": 4.79,
-  "rating_count": "4206",
+  "rating": 4.72,
+  "rating_count": "4342",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -3777,7 +3897,7 @@ window.APPS = [
    "images/naruto/gp_com.shadowoops.and/shot4.jpg",
    "images/naruto/gp_com.shadowoops.and/shot5.jpg"
   ],
-  "_idx": 128
+  "_idx": 132
  },
  {
   "ip": "one_piece",
@@ -3795,7 +3915,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Bandai Namco Entertainment Inc.",
   "rating": 4.26,
-  "rating_count": "943768",
+  "rating_count": "943795",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -3808,7 +3928,7 @@ window.APPS = [
    "images/one_piece/gp_com.bandainamcoent.opbrww/shot4.jpg",
    "images/one_piece/gp_com.bandainamcoent.opbrww/shot5.jpg"
   ],
-  "_idx": 129
+  "_idx": 133
  },
  {
   "ip": "one_piece",
@@ -3826,7 +3946,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Bandai Namco Entertainment Inc.",
   "rating": 4.49,
-  "rating_count": "816437",
+  "rating_count": "816414",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -3839,7 +3959,7 @@ window.APPS = [
    "images/one_piece/gp_com.namcobandaigames.spmoja010E/shot4.jpg",
    "images/one_piece/gp_com.namcobandaigames.spmoja010E/shot5.jpg"
   ],
-  "_idx": 130
+  "_idx": 134
  },
  {
   "ip": "one_piece",
@@ -3857,7 +3977,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Bandai Namco Entertainment Inc.",
   "rating": 4.63,
-  "rating_count": "2047",
+  "rating_count": "2055",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -3870,7 +3990,7 @@ window.APPS = [
    "images/one_piece/gp_com.bandainamcoent.op_restaurant/shot4.jpg",
    "images/one_piece/gp_com.bandainamcoent.op_restaurant/shot5.jpg"
   ],
-  "_idx": 131
+  "_idx": 135
  },
  {
   "ip": "dragon_ball",
@@ -3899,7 +4019,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.mdkwujdf.qkfhjz/shot4.jpg",
    "images/dragon_ball/gp_com.mdkwujdf.qkfhjz/shot5.jpg"
   ],
-  "_idx": 132
+  "_idx": 136
  },
  {
   "ip": "one_piece",
@@ -3916,7 +4036,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "DAI DAI LING",
   "rating": 3.47,
-  "rating_count": "3334",
+  "rating_count": "3333",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -3929,7 +4049,7 @@ window.APPS = [
    "images/one_piece/gp_com.evnsgerg.berbma/shot4.jpg",
    "images/one_piece/gp_com.evnsgerg.berbma/shot5.jpg"
   ],
-  "_idx": 133
+  "_idx": 137
  },
  {
   "ip": "naruto",
@@ -3953,7 +4073,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.gp.pocket.ninja/icon.jpg",
   "shots": [],
-  "_idx": 134
+  "_idx": 138
  },
  {
   "ip": "pokemon",
@@ -3971,7 +4091,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "The Pokémon Company",
   "rating": 4.65,
-  "rating_count": "207781",
+  "rating_count": "207784",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -3984,7 +4104,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemoncafemix/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemoncafemix/shot5.jpg"
   ],
-  "_idx": 135
+  "_idx": 139
  },
  {
   "ip": "pokemon",
@@ -4002,7 +4122,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "The Pokémon Company",
   "rating": 4.57,
-  "rating_count": "258637",
+  "rating_count": "258859",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -4015,7 +4135,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonchampions/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonchampions/shot5.jpg"
   ],
-  "_idx": 136
+  "_idx": 140
  },
  {
   "ip": "pokemon",
@@ -4033,7 +4153,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "The Pokémon Company",
   "rating": 3.49,
-  "rating_count": "5672",
+  "rating_count": "5674",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -4046,7 +4166,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonfriends/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonfriends/shot5.jpg"
   ],
-  "_idx": 137
+  "_idx": 141
  },
  {
   "ip": "pokemon",
@@ -4064,7 +4184,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Scopely Explore, Inc.",
   "rating": 3.45,
-  "rating_count": "15355189",
+  "rating_count": "15354714",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -4077,7 +4197,7 @@ window.APPS = [
    "images/pokemon/gp_com.nianticlabs.pokemongo/shot4.jpg",
    "images/pokemon/gp_com.nianticlabs.pokemongo/shot5.jpg"
   ],
-  "_idx": 138
+  "_idx": 142
  },
  {
   "ip": "pokemon",
@@ -4101,7 +4221,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/pokemon/gp_jp.pokemon.pokemongoita/icon.jpg",
   "shots": [],
-  "_idx": 139
+  "_idx": 143
  },
  {
   "ip": "pokemon",
@@ -4119,7 +4239,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "DeNA Co., Ltd.",
   "rating": 4.19,
-  "rating_count": "529119",
+  "rating_count": "529123",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -4132,7 +4252,7 @@ window.APPS = [
    "images/pokemon/gp_com.dena.a12026418/shot4.jpg",
    "images/pokemon/gp_com.dena.a12026418/shot5.jpg"
   ],
-  "_idx": 140
+  "_idx": 144
  },
  {
   "ip": "pokemon",
@@ -4150,7 +4270,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "The Pokémon Company",
   "rating": 4.22,
-  "rating_count": "222360",
+  "rating_count": "222362",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -4163,7 +4283,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonquest/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonquest/shot5.jpg"
   ],
-  "_idx": 141
+  "_idx": 145
  },
  {
   "ip": "pokemon",
@@ -4181,7 +4301,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "The Pokémon Company",
   "rating": 4.48,
-  "rating_count": "311578",
+  "rating_count": "311565",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -4194,7 +4314,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.poketoru/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.poketoru/shot5.jpg"
   ],
-  "_idx": 142
+  "_idx": 146
  },
  {
   "ip": "pokemon",
@@ -4212,7 +4332,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "The Pokémon Company",
   "rating": 4.42,
-  "rating_count": "140736",
+  "rating_count": "140782",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -4225,7 +4345,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonsleep/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonsleep/shot5.jpg"
   ],
-  "_idx": 143
+  "_idx": 147
  },
  {
   "ip": "pokemon",
@@ -4256,7 +4376,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonsmile/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonsmile/shot5.jpg"
   ],
-  "_idx": 144
+  "_idx": 148
  },
  {
   "ip": "pokemon",
@@ -4273,7 +4393,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "The Pokémon Company International",
   "rating": 4.51,
-  "rating_count": "108793",
+  "rating_count": "108852",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -4286,7 +4406,7 @@ window.APPS = [
    "images/pokemon/gp_com.pokemon.pokemontcgl/shot4.jpg",
    "images/pokemon/gp_com.pokemon.pokemontcgl/shot5.jpg"
   ],
-  "_idx": 145
+  "_idx": 149
  },
  {
   "ip": "pokemon",
@@ -4304,7 +4424,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "The Pokémon Company",
   "rating": 4.61,
-  "rating_count": "1877147",
+  "rating_count": "1877670",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -4317,7 +4437,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemontcgp/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemontcgp/shot5.jpg"
   ],
-  "_idx": 146
+  "_idx": 150
  },
  {
   "ip": "pokemon",
@@ -4335,7 +4455,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "The Pokémon Company",
   "rating": 4.37,
-  "rating_count": "1866362",
+  "rating_count": "1866423",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -4348,7 +4468,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonunite/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonunite/shot5.jpg"
   ],
-  "_idx": 147
+  "_idx": 151
  },
  {
   "ip": "pokemon",
@@ -4366,7 +4486,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "The Pokémon Company",
   "rating": 4.69,
-  "rating_count": "514066",
+  "rating_count": "514057",
   "price": "Free",
   "is_official": true,
   "link_dead": false,
@@ -4379,7 +4499,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.koiking/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.koiking/shot5.jpg"
   ],
-  "_idx": 148
+  "_idx": 152
  },
  {
   "ip": "naruto",
@@ -4396,7 +4516,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "VJOY Global",
   "rating": 4.56,
-  "rating_count": "61780",
+  "rating_count": "61782",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -4409,7 +4529,7 @@ window.APPS = [
    "images/naruto/gp_com.prideofnindo.gp/shot4.jpg",
    "images/naruto/gp_com.prideofnindo.gp/shot5.jpg"
   ],
-  "_idx": 149
+  "_idx": 153
  },
  {
   "ip": "naruto",
@@ -4438,7 +4558,7 @@ window.APPS = [
    "images/naruto/gp_com.sage.path/shot4.jpg",
    "images/naruto/gp_com.sage.path/shot5.jpg"
   ],
-  "_idx": 150
+  "_idx": 154
  },
  {
   "ip": "one_piece",
@@ -4468,7 +4588,7 @@ window.APPS = [
    "images/one_piece/gp_com.roawigg.qrweongs/shot4.jpg",
    "images/one_piece/gp_com.roawigg.qrweongs/shot5.jpg"
   ],
-  "_idx": 151
+  "_idx": 155
  },
  {
   "ip": "dragon_ball",
@@ -4499,7 +4619,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.wehjdsk.pjrkldshj/shot4.jpg",
    "images/dragon_ball/gp_com.wehjdsk.pjrkldshj/shot5.jpg"
   ],
-  "_idx": 152
+  "_idx": 156
  },
  {
   "ip": "dragon_ball",
@@ -4517,7 +4637,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "PrianganDev",
   "rating": 4.31,
-  "rating_count": "37",
+  "rating_count": "38",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -4530,7 +4650,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.nefejskl.owqfnfks/shot4.jpg",
    "images/dragon_ball/gp_com.nefejskl.owqfnfks/shot5.jpg"
   ],
-  "_idx": 153
+  "_idx": 157
  },
  {
   "ip": "naruto",
@@ -4560,7 +4680,7 @@ window.APPS = [
    "images/naruto/gp_ru.ruquon.sakurabranch/shot4.jpg",
    "images/naruto/gp_ru.ruquon.sakurabranch/shot5.jpg"
   ],
-  "_idx": 154
+  "_idx": 158
  },
  {
   "ip": "naruto",
@@ -4590,7 +4710,7 @@ window.APPS = [
    "images/naruto/gp_com.tapriquegames.mahjong/shot4.jpg",
    "images/naruto/gp_com.tapriquegames.mahjong/shot5.jpg"
   ],
-  "_idx": 155
+  "_idx": 159
  },
  {
   "ip": "naruto",
@@ -4620,7 +4740,7 @@ window.APPS = [
    "images/naruto/gp_uk.aixo.sakurafoodstory/shot4.jpg",
    "images/naruto/gp_uk.aixo.sakurafoodstory/shot5.jpg"
   ],
-  "_idx": 156
+  "_idx": 160
  },
  {
   "ip": "naruto",
@@ -4650,7 +4770,7 @@ window.APPS = [
    "images/naruto/gp_com.octavepixma.sasukeninja/shot3.jpg",
    "images/naruto/gp_com.octavepixma.sasukeninja/shot4.jpg"
   ],
-  "_idx": 157
+  "_idx": 161
  },
  {
   "ip": "naruto",
@@ -4681,7 +4801,7 @@ window.APPS = [
    "images/naruto/gp_com.lessatapo.craft1man.ninjaadventure/shot4.jpg",
    "images/naruto/gp_com.lessatapo.craft1man.ninjaadventure/shot5.jpg"
   ],
-  "_idx": 158
+  "_idx": 162
  },
  {
   "ip": "naruto",
@@ -4699,7 +4819,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "SimulationCraft Studios",
   "rating": 2.98,
-  "rating_count": "941",
+  "rating_count": "943",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -4712,7 +4832,7 @@ window.APPS = [
    "images/naruto/gp_com.craftworld.craft.ninja.hero/shot4.jpg",
    "images/naruto/gp_com.craftworld.craft.ninja.hero/shot5.jpg"
   ],
-  "_idx": 159
+  "_idx": 163
  },
  {
   "ip": "naruto",
@@ -4742,7 +4862,7 @@ window.APPS = [
    "images/naruto/gp_com.fansipan.stickman.shadow.knights.fightinggames/shot4.jpg",
    "images/naruto/gp_com.fansipan.stickman.shadow.knights.fightinggames/shot5.jpg"
   ],
-  "_idx": 160
+  "_idx": 164
  },
  {
   "ip": "naruto",
@@ -4759,7 +4879,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Fansipan Limited",
   "rating": 4.54,
-  "rating_count": "178698",
+  "rating_count": "178707",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -4772,7 +4892,7 @@ window.APPS = [
    "images/naruto/gp_com.fansipan.stickman.fight.shadow.knights/shot4.jpg",
    "images/naruto/gp_com.fansipan.stickman.fight.shadow.knights/shot5.jpg"
   ],
-  "_idx": 161
+  "_idx": 165
  },
  {
   "ip": "naruto",
@@ -4801,7 +4921,7 @@ window.APPS = [
    "images/naruto/gp_com.emperorsoft.shadowsamurai/shot4.jpg",
    "images/naruto/gp_com.emperorsoft.shadowsamurai/shot5.jpg"
   ],
-  "_idx": 162
+  "_idx": 166
  },
  {
   "ip": "one_piece",
@@ -4829,7 +4949,7 @@ window.APPS = [
    "images/one_piece/gp_appjk.ikyr.j6hz/shot3.jpg",
    "images/one_piece/gp_appjk.ikyr.j6hz/shot4.jpg"
   ],
-  "_idx": 163
+  "_idx": 167
  },
  {
   "ip": "bleach",
@@ -4859,7 +4979,7 @@ window.APPS = [
    "images/bleach/gp_com.shigak.reckon/shot4.jpg",
    "images/bleach/gp_com.shigak.reckon/shot5.jpg"
   ],
-  "_idx": 164
+  "_idx": 168
  },
  {
   "ip": "naruto",
@@ -4876,7 +4996,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Rises Game Developers",
   "rating": 4.92,
-  "rating_count": "532",
+  "rating_count": "531",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -4889,7 +5009,7 @@ window.APPS = [
    "images/naruto/gp_com.risesgame.shinobiepicbattle/shot4.jpg",
    "images/naruto/gp_com.risesgame.shinobiepicbattle/shot5.jpg"
   ],
-  "_idx": 165
+  "_idx": 169
  },
  {
   "ip": "naruto",
@@ -4919,7 +5039,7 @@ window.APPS = [
    "images/naruto/gp_jp.interactive_studio.newninjabishoujo/shot4.jpg",
    "images/naruto/gp_jp.interactive_studio.newninjabishoujo/shot5.jpg"
   ],
-  "_idx": 166
+  "_idx": 170
  },
  {
   "ip": "naruto",
@@ -4949,7 +5069,7 @@ window.APPS = [
    "images/naruto/gp_com.infinitygames.shinobi/shot4.jpg",
    "images/naruto/gp_com.infinitygames.shinobi/shot5.jpg"
   ],
-  "_idx": 167
+  "_idx": 171
  },
  {
   "ip": "naruto",
@@ -4979,7 +5099,7 @@ window.APPS = [
    "images/naruto/gp_com.canyougames.shinobiimmortals/shot4.jpg",
    "images/naruto/gp_com.canyougames.shinobiimmortals/shot5.jpg"
   ],
-  "_idx": 168
+  "_idx": 172
  },
  {
   "ip": "naruto",
@@ -5009,7 +5129,7 @@ window.APPS = [
    "images/naruto/gp_com.shinobijourney.app/shot4.jpg",
    "images/naruto/gp_com.shinobijourney.app/shot5.jpg"
   ],
-  "_idx": 169
+  "_idx": 173
  },
  {
   "ip": "naruto",
@@ -5025,8 +5145,8 @@ window.APPS = [
   "release_date": "",
   "sort_key": "",
   "developer": "dev6633",
-  "rating": 3.87,
-  "rating_count": "466",
+  "rating": 3.92,
+  "rating_count": "471",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -5039,7 +5159,7 @@ window.APPS = [
    "images/naruto/gp_com.weave.hykar/shot4.jpg",
    "images/naruto/gp_com.weave.hykar/shot5.jpg"
   ],
-  "_idx": 170
+  "_idx": 174
  },
  {
   "ip": "naruto",
@@ -5069,7 +5189,7 @@ window.APPS = [
    "images/naruto/gp_com.g4a.shinobilegends/shot4.jpg",
    "images/naruto/gp_com.g4a.shinobilegends/shot5.jpg"
   ],
-  "_idx": 171
+  "_idx": 175
  },
  {
   "ip": "naruto",
@@ -5099,7 +5219,7 @@ window.APPS = [
    "images/naruto/gp_com.TheAppMakerPro.ShinobiMaster/shot4.jpg",
    "images/naruto/gp_com.TheAppMakerPro.ShinobiMaster/shot5.jpg"
   ],
-  "_idx": 172
+  "_idx": 176
  },
  {
   "ip": "naruto",
@@ -5129,7 +5249,7 @@ window.APPS = [
    "images/naruto/gp_com.miniokey.shinobimatch/shot4.jpg",
    "images/naruto/gp_com.miniokey.shinobimatch/shot5.jpg"
   ],
-  "_idx": 173
+  "_idx": 177
  },
  {
   "ip": "naruto",
@@ -5146,7 +5266,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Rises Game Developers",
   "rating": 3.74,
-  "rating_count": "1877",
+  "rating_count": "1879",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -5159,7 +5279,7 @@ window.APPS = [
    "images/naruto/gp_com.risesgame.shinobimmorising/shot4.jpg",
    "images/naruto/gp_com.risesgame.shinobimmorising/shot5.jpg"
   ],
-  "_idx": 174
+  "_idx": 178
  },
  {
   "ip": "naruto",
@@ -5189,7 +5309,7 @@ window.APPS = [
    "images/naruto/gp_com.shodunveed.gp/shot4.jpg",
    "images/naruto/gp_com.shodunveed.gp/shot5.jpg"
   ],
-  "_idx": 175
+  "_idx": 179
  },
  {
   "ip": "naruto",
@@ -5219,7 +5339,7 @@ window.APPS = [
    "images/naruto/gp_com.BuGameStudio.ShinobiStormElementClash/shot4.jpg",
    "images/naruto/gp_com.BuGameStudio.ShinobiStormElementClash/shot5.jpg"
   ],
-  "_idx": 176
+  "_idx": 180
  },
  {
   "ip": "naruto",
@@ -5249,7 +5369,7 @@ window.APPS = [
    "images/naruto/gp_org.ttbitz.shinobiwar.ii/shot4.jpg",
    "images/naruto/gp_org.ttbitz.shinobiwar.ii/shot5.jpg"
   ],
-  "_idx": 177
+  "_idx": 181
  },
  {
   "ip": "naruto",
@@ -5266,7 +5386,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "TechnoTal",
   "rating": 4.23,
-  "rating_count": "12139",
+  "rating_count": "12146",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -5277,7 +5397,7 @@ window.APPS = [
    "images/naruto/gp_air.com.technotal.shinobiwarfare/shot2.jpg",
    "images/naruto/gp_air.com.technotal.shinobiwarfare/shot3.jpg"
   ],
-  "_idx": 178
+  "_idx": 182
  },
  {
   "ip": "naruto",
@@ -5294,7 +5414,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Renewit Metaverse",
   "rating": 4.0,
-  "rating_count": "50",
+  "rating_count": "55",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -5307,7 +5427,7 @@ window.APPS = [
    "images/naruto/gp_com.clashofdestiny.gp/shot4.jpg",
    "images/naruto/gp_com.clashofdestiny.gp/shot5.jpg"
   ],
-  "_idx": 179
+  "_idx": 183
  },
  {
   "ip": "naruto",
@@ -5325,7 +5445,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "iMgg Bu Tech",
   "rating": 3.5,
-  "rating_count": "1246",
+  "rating_count": "1245",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -5338,7 +5458,7 @@ window.APPS = [
    "images/naruto/gp_com.tailed.shinobi/shot4.jpg",
    "images/naruto/gp_com.tailed.shinobi/shot5.jpg"
   ],
-  "_idx": 180
+  "_idx": 184
  },
  {
   "ip": "bleach",
@@ -5356,7 +5476,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "SIRIUS GAMES",
   "rating": 4.63,
-  "rating_count": "7140",
+  "rating_count": "7139",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -5369,7 +5489,7 @@ window.APPS = [
    "images/bleach/gp_com.sourpe.treia/shot4.jpg",
    "images/bleach/gp_com.sourpe.treia/shot5.jpg"
   ],
-  "_idx": 181
+  "_idx": 185
  },
  {
   "ip": "one_piece",
@@ -5398,7 +5518,7 @@ window.APPS = [
    "images/one_piece/gp_com.starryaseas.idle/shot4.jpg",
    "images/one_piece/gp_com.starryaseas.idle/shot5.jpg"
   ],
-  "_idx": 182
+  "_idx": 186
  },
  {
   "ip": "naruto",
@@ -5409,14 +5529,13 @@ window.APPS = [
   "url": "https://play.google.com/store/apps/details?id=com.stealthgame.master",
   "regions": [
    "台湾",
-   "美国",
-   "香港"
+   "美国"
   ],
   "release_date": "",
   "sort_key": "",
   "developer": "SayGames Ltd",
   "rating": 4.22,
-  "rating_count": "384988",
+  "rating_count": "385003",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -5429,7 +5548,7 @@ window.APPS = [
    "images/naruto/gp_com.stealthgame.master/shot4.jpg",
    "images/naruto/gp_com.stealthgame.master/shot5.jpg"
   ],
-  "_idx": 183
+  "_idx": 187
  },
  {
   "ip": "jujutsu_kaisen",
@@ -5447,7 +5566,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Mana Games Studio",
   "rating": 4.9,
-  "rating_count": "90914",
+  "rating_count": "91039",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -5460,7 +5579,7 @@ window.APPS = [
    "images/jujutsu_kaisen/gp_com.mana.stickmancursed.phantomfight/shot4.jpg",
    "images/jujutsu_kaisen/gp_com.mana.stickmancursed.phantomfight/shot5.jpg"
   ],
-  "_idx": 184
+  "_idx": 188
  },
  {
   "ip": "naruto",
@@ -5477,14 +5596,14 @@ window.APPS = [
   "sort_key": "",
   "developer": "PhanGia",
   "rating": 4.64,
-  "rating_count": "81523",
+  "rating_count": "81532",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
   "tags": [],
   "icon": "images/naruto/gp_com.managames.stickman.ninja3vs3.fight/icon.jpg",
   "shots": [],
-  "_idx": 185
+  "_idx": 189
  },
  {
   "ip": "naruto",
@@ -5502,7 +5621,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "NAGOO STUDIO",
   "rating": 4.75,
-  "rating_count": "149577",
+  "rating_count": "149609",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -5515,7 +5634,7 @@ window.APPS = [
    "images/naruto/gp_com.mana.stickman.warrios.shinobi.fight/shot4.jpg",
    "images/naruto/gp_com.mana.stickman.warrios.shinobi.fight/shot5.jpg"
   ],
-  "_idx": 186
+  "_idx": 190
  },
  {
   "ip": "dragon_ball",
@@ -5542,7 +5661,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.shpower.gp.hwk/shot2.jpg",
    "images/dragon_ball/gp_com.shpower.gp.hwk/shot3.jpg"
   ],
-  "_idx": 187
+  "_idx": 191
  },
  {
   "ip": "naruto",
@@ -5560,7 +5679,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Horizon Games, Inc.",
   "rating": 4.61,
-  "rating_count": "182097",
+  "rating_count": "182241",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -5573,7 +5692,7 @@ window.APPS = [
    "images/naruto/gp_com.hg.takashi.ninjagames/shot4.jpg",
    "images/naruto/gp_com.hg.takashi.ninjagames/shot5.jpg"
   ],
-  "_idx": 188
+  "_idx": 192
  },
  {
   "ip": "naruto",
@@ -5584,8 +5703,7 @@ window.APPS = [
   "url": "https://play.google.com/store/apps/details?id=com.BrokenGlass.TapNinja",
   "regions": [
    "台湾",
-   "美国",
-   "香港"
+   "美国"
   ],
   "release_date": "",
   "sort_key": "",
@@ -5604,7 +5722,7 @@ window.APPS = [
    "images/naruto/gp_com.BrokenGlass.TapNinja/shot4.jpg",
    "images/naruto/gp_com.BrokenGlass.TapNinja/shot5.jpg"
   ],
-  "_idx": 189
+  "_idx": 193
  },
  {
   "ip": "naruto",
@@ -5635,7 +5753,7 @@ window.APPS = [
    "images/naruto/gp_com.resurgegames.tenno/shot4.jpg",
    "images/naruto/gp_com.resurgegames.tenno/shot5.jpg"
   ],
-  "_idx": 190
+  "_idx": 194
  },
  {
   "ip": "naruto",
@@ -5659,7 +5777,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.keshxcj.wrfudcfj/icon.jpg",
   "shots": [],
-  "_idx": 191
+  "_idx": 195
  },
  {
   "ip": "naruto",
@@ -5683,7 +5801,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.shjgrfhjk.rtuixnz/icon.jpg",
   "shots": [],
-  "_idx": 192
+  "_idx": 196
  },
  {
   "ip": "one_piece",
@@ -5711,7 +5829,7 @@ window.APPS = [
    "images/one_piece/gp_com.legendsseaof.and/shot3.jpg",
    "images/one_piece/gp_com.legendsseaof.and/shot4.jpg"
   ],
-  "_idx": 193
+  "_idx": 197
  },
  {
   "ip": "dragon_ball",
@@ -5728,7 +5846,7 @@ window.APPS = [
   "sort_key": "",
   "developer": "Kauai Rooster Games",
   "rating": 4.73,
-  "rating_count": "13378",
+  "rating_count": "13467",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -5741,7 +5859,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.fhgbfghj.aekq/shot4.jpg",
    "images/dragon_ball/gp_com.fhgbfghj.aekq/shot5.jpg"
   ],
-  "_idx": 194
+  "_idx": 198
  },
  {
   "ip": "dragon_ball",
@@ -5770,7 +5888,7 @@ window.APPS = [
    "images/dragon_ball/gp_zeni.chaojiz.com/shot4.jpg",
    "images/dragon_ball/gp_zeni.chaojiz.com/shot5.jpg"
   ],
-  "_idx": 195
+  "_idx": 199
  },
  {
   "ip": "one_piece",
@@ -5787,14 +5905,14 @@ window.APPS = [
   "sort_key": "",
   "developer": "iLoveTOOLS",
   "rating": 4.27,
-  "rating_count": "6231",
+  "rating_count": "6237",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
   "tags": [],
   "icon": "images/one_piece/gp_com.xbomsde.khsaue/icon.jpg",
   "shots": [],
-  "_idx": 196
+  "_idx": 200
  },
  {
   "ip": "naruto",
@@ -5818,7 +5936,31 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_net.kairosoft.android.ninja_en/icon.jpg",
   "shots": [],
-  "_idx": 197
+  "_idx": 201
+ },
+ {
+  "ip": "one_piece",
+  "ip_zh": "海贼王",
+  "platform": "Google Play",
+  "name": "大航海時代：起源",
+  "id": "com.linegames.uwogl",
+  "url": "https://play.google.com/store/apps/details?id=com.linegames.uwogl",
+  "regions": [
+   "台湾",
+   "香港"
+  ],
+  "release_date": "",
+  "sort_key": "",
+  "developer": "LINE Games",
+  "rating": 3.17,
+  "rating_count": "3446",
+  "price": "Free",
+  "is_official": false,
+  "link_dead": false,
+  "tags": [],
+  "icon": "images/one_piece/gp_com.linegames.uwogl/icon.jpg",
+  "shots": [],
+  "_idx": 202
  },
  {
   "ip": "one_piece",
@@ -5848,7 +5990,7 @@ window.APPS = [
    "images/one_piece/gp_com.dhhai.mxian/shot4.jpg",
    "images/one_piece/gp_com.dhhai.mxian/shot5.jpg"
   ],
-  "_idx": 198
+  "_idx": 203
  },
  {
   "ip": "naruto",
@@ -5858,13 +6000,14 @@ window.APPS = [
   "id": "com.yhlzj.mt",
   "url": "https://play.google.com/store/apps/details?id=com.yhlzj.mt",
   "regions": [
-   "美国"
+   "台湾",
+   "香港"
   ],
   "release_date": "",
   "sort_key": "",
   "developer": "Yuejiang Technology Co., Ltd.",
-  "rating": "",
-  "rating_count": "",
+  "rating": 2.88,
+  "rating_count": "106",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
@@ -5877,7 +6020,7 @@ window.APPS = [
    "images/naruto/gp_com.yhlzj.mt/shot4.jpg",
    "images/naruto/gp_com.yhlzj.mt/shot5.jpg"
   ],
-  "_idx": 199
+  "_idx": 204
  },
  {
   "ip": "naruto",
@@ -5901,7 +6044,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_net.gameduo.ninja/icon.jpg",
   "shots": [],
-  "_idx": 200
+  "_idx": 205
  },
  {
   "ip": "naruto",
@@ -5925,7 +6068,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.naruto.ilde.xm/icon.jpg",
   "shots": [],
-  "_idx": 201
+  "_idx": 206
  },
  {
   "ip": "demon_slayer",
@@ -5954,7 +6097,7 @@ window.APPS = [
    "images/demon_slayer/gp_com.rlunxk.miegz/shot4.jpg",
    "images/demon_slayer/gp_com.rlunxk.miegz/shot5.jpg"
   ],
-  "_idx": 202
+  "_idx": 207
  },
  {
   "ip": "naruto",
@@ -5978,7 +6121,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/naruto/gp_com.halfbrick.fruitninjaclassicplusandroid/icon.jpg",
   "shots": [],
-  "_idx": 203
+  "_idx": 208
  },
  {
   "ip": "naruto",
@@ -5995,14 +6138,14 @@ window.APPS = [
   "sort_key": "",
   "developer": "Unimob",
   "rating": 4.6,
-  "rating_count": "40720",
+  "rating_count": "40727",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
   "tags": [],
   "icon": "images/naruto/gp_com.unimob.stickman.master.shadow/icon.jpg",
   "shots": [],
-  "_idx": 204
+  "_idx": 209
  },
  {
   "ip": "bleach",
@@ -6019,14 +6162,14 @@ window.APPS = [
   "sort_key": "",
   "developer": "Mover Games Limited",
   "rating": 4.63,
-  "rating_count": "7595",
+  "rating_count": "7594",
   "price": "Free",
   "is_official": false,
   "link_dead": false,
   "tags": [],
   "icon": "images/bleach/gp_com.mover.twqyfhl/icon.jpg",
   "shots": [],
-  "_idx": 205
+  "_idx": 210
  },
  {
   "ip": "misc",
@@ -6050,7 +6193,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/bleach/gp_com.mover.twqyfhl/icon.jpg",
   "shots": [],
-  "_idx": 206
+  "_idx": 211
  },
  {
   "ip": "dragon_ball",
@@ -6080,7 +6223,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.gdbw.auel/shot4.jpg",
    "images/dragon_ball/gp_com.gdbw.auel/shot5.jpg"
   ],
-  "_idx": 207
+  "_idx": 212
  },
  {
   "ip": "one_piece",
@@ -6104,7 +6247,7 @@ window.APPS = [
   "tags": [],
   "icon": "images/one_piece/gp_com.mfeurtv.psndygr/icon.jpg",
   "shots": [],
-  "_idx": 208
+  "_idx": 213
  },
  {
   "ip": "one_piece",
@@ -6134,36 +6277,6 @@ window.APPS = [
    "images/one_piece/gp_com.zsagamge.alsrgsh/shot4.jpg",
    "images/one_piece/gp_com.zsagamge.alsrgsh/shot5.jpg"
   ],
-  "_idx": 209
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "Google Play",
-  "name": "開心忍者村Online：放置型成長RPG",
-  "id": "com.puzzlemonsters.growninja",
-  "url": "https://play.google.com/store/apps/details?id=com.puzzlemonsters.growninja",
-  "regions": [
-   "台湾",
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "UnionJam",
-  "rating": 3.35,
-  "rating_count": "15185",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "icon": "images/naruto/gp_com.puzzlemonsters.growninja/icon.jpg",
-  "shots": [
-   "images/naruto/gp_com.puzzlemonsters.growninja/shot1.jpg",
-   "images/naruto/gp_com.puzzlemonsters.growninja/shot2.jpg",
-   "images/naruto/gp_com.puzzlemonsters.growninja/shot3.jpg",
-   "images/naruto/gp_com.puzzlemonsters.growninja/shot4.jpg",
-   "images/naruto/gp_com.puzzlemonsters.growninja/shot5.jpg"
-  ],
-  "_idx": 210
+  "_idx": 214
  }
 ];
