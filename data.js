@@ -18,6 +18,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/ios_6804969759/icon.jpg",
   "shots": [
    "images/naruto/ios_6804969759/shot1.jpg",
@@ -48,6 +49,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": true,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/ios_6793058646/icon.jpg",
   "shots": [
    "images/naruto/ios_6793058646/shot1.jpg",
@@ -78,6 +80,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:11:54",
   "icon": "images/digimon/ios_6745321429/icon.jpg",
   "shots": [
    "images/digimon/ios_6745321429/shot1.jpg",
@@ -107,6 +110,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/ios_6823241473/icon.jpg",
   "shots": [
    "images/naruto/ios_6823241473/shot1.jpg",
@@ -136,6 +140,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/ios_6758332966/icon.jpg",
   "shots": [
    "images/bleach/ios_6758332966/shot1.jpg",
@@ -165,6 +170,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": true,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/ios_6747328897/icon.jpg",
   "shots": [
    "images/bleach/ios_6747328897/shot1.jpg",
@@ -194,6 +200,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/ios_6807320775/icon.jpg",
   "shots": [
    "images/one_piece/ios_6807320775/shot1.jpg",
@@ -222,6 +229,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/ios_6820983010/icon.jpg",
   "shots": [
    "images/naruto/ios_6820983010/shot1.jpg",
@@ -251,6 +259,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/ios_6821355754/icon.jpg",
   "shots": [
    "images/naruto/ios_6821355754/shot1.jpg",
@@ -280,6 +289,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/ios_6803820100/icon.jpg",
   "shots": [
    "images/one_piece/ios_6803820100/shot1.jpg",
@@ -309,6 +319,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:50",
   "icon": "images/jujutsu_kaisen/ios_6797452544/icon.jpg",
   "shots": [
    "images/jujutsu_kaisen/ios_6797452544/shot1.jpg",
@@ -337,6 +348,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": true,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/ios_6760985120/icon.jpg",
   "shots": [
    "images/one_piece/ios_6760985120/shot1.jpg",
@@ -367,6 +379,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:11:54",
   "icon": "images/digimon/ios_6756247787/icon.jpg",
   "shots": [
    "images/digimon/ios_6756247787/shot1.jpg",
@@ -396,6 +409,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/ios_6741503079/icon.jpg",
   "shots": [
    "images/pokemon/ios_6741503079/shot1.jpg",
@@ -426,6 +440,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/ios_6745524419/icon.jpg",
   "shots": [
    "images/naruto/ios_6745524419/shot1.jpg",
@@ -455,6 +470,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/ios_6745006459/icon.jpg",
   "shots": [
    "images/naruto/ios_6745006459/shot1.jpg",
@@ -483,6 +499,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/ios_6751220183/icon.jpg",
   "shots": [
    "images/bleach/ios_6751220183/shot1.jpg",
@@ -512,6 +529,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": true,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/ios_6745081346/icon.jpg",
   "shots": [
    "images/bleach/ios_6745081346/shot1.jpg",
@@ -541,6 +559,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": true,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/ios_6745937584/icon.jpg",
   "shots": [
    "images/bleach/ios_6745937584/shot1.jpg",
@@ -571,6 +590,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": true,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/ios_6745937584/icon.jpg",
   "shots": [
    "images/bleach/ios_6745937584/shot1.jpg",
@@ -601,6 +621,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/ios_6744439943/icon.jpg",
   "shots": [
    "images/dragon_ball/ios_6744439943/shot1.jpg",
@@ -631,6 +652,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/gp_com.bandainamcoent.dbgekishinsquadra/icon.jpg",
   "shots": [
    "images/dragon_ball/gp_com.bandainamcoent.dbgekishinsquadra/shot1.jpg",
@@ -660,6 +682,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/ios_6741408067/icon.jpg",
   "shots": [
    "images/pokemon/ios_6741408067/shot1.jpg",
@@ -689,6 +712,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": true,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/ios_6747391989/icon.jpg",
   "shots": [
    "images/naruto/ios_6747391989/shot1.jpg",
@@ -718,6 +742,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:50",
   "icon": "images/jujutsu_kaisen/ios_6475925341/icon.jpg",
   "shots": [
    "images/jujutsu_kaisen/ios_6475925341/shot1.jpg",
@@ -748,6 +773,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/ios_6479970832/icon.jpg",
   "shots": [
    "images/pokemon/ios_6479970832/shot1.jpg",
@@ -777,6 +803,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/ios_6479682163/icon.jpg",
   "shots": [
    "images/one_piece/ios_6479682163/shot1.jpg",
@@ -806,6 +833,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/ios_6479512734/icon.jpg",
   "shots": [
    "images/naruto/ios_6479512734/shot1.jpg",
@@ -833,6 +861,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/ios_6475667180/icon.jpg",
   "shots": [
    "images/naruto/ios_6475667180/shot1.jpg",
@@ -862,6 +891,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:11:54",
   "icon": "images/digimon/ios_1630691814/icon.jpg",
   "shots": [
    "images/digimon/ios_1630691814/shot1.jpg",
@@ -891,6 +921,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/ios_6464289998/icon.jpg",
   "shots": [
    "images/naruto/ios_6464289998/shot1.jpg",
@@ -921,6 +952,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/ios_1579464667/icon.jpg",
   "shots": [
    "images/pokemon/ios_1579464667/shot1.jpg",
@@ -950,6 +982,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/ios_1557962344/icon.jpg",
   "shots": [
    "images/pokemon/ios_1557962344/shot1.jpg",
@@ -980,6 +1013,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/ios_1480516829/icon.jpg",
   "shots": [
    "images/naruto/ios_1480516829/shot1.jpg",
@@ -1010,6 +1044,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/ios_1512321575/icon.jpg",
   "shots": [
    "images/pokemon/ios_1512321575/shot1.jpg",
@@ -1039,6 +1074,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/ios_1559182313/icon.jpg",
   "shots": [
    "images/naruto/ios_1559182313/shot1.jpg",
@@ -1068,6 +1104,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:11:54",
   "icon": "images/digimon/ios_1537360543/icon.jpg",
   "shots": [
    "images/digimon/ios_1537360543/shot1.jpg",
@@ -1096,6 +1133,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": true,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/ios_1499958524/icon.jpg",
   "shots": [
    "images/bleach/ios_1499958524/shot1.jpg",
@@ -1125,6 +1163,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/ios_1496738228/icon.jpg",
   "shots": [
    "images/pokemon/ios_1496738228/shot1.jpg",
@@ -1155,6 +1194,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/ios_1512331079/icon.jpg",
   "shots": [
    "images/pokemon/ios_1512331079/shot1.jpg",
@@ -1184,6 +1224,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/ios_1480815980/icon.jpg",
   "shots": [
    "images/bleach/ios_1480815980/shot1.jpg",
@@ -1214,6 +1255,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/ios_1442061397/icon.jpg",
   "shots": [
    "images/pokemon/ios_1442061397/shot1.jpg",
@@ -1244,6 +1286,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/ios_1345187641/icon.jpg",
   "shots": [
    "images/pokemon/ios_1345187641/shot1.jpg",
@@ -1274,6 +1317,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/ios_1358222641/icon.jpg",
   "shots": [
    "images/dragon_ball/ios_1358222641/shot1.jpg",
@@ -1304,6 +1348,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/gp_com.bandainamcoent.dblegends_ww/icon.jpg",
   "shots": [
    "images/dragon_ball/gp_com.bandainamcoent.dblegends_ww/shot1.jpg",
@@ -1333,6 +1378,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/ios_1325374077/icon.jpg",
   "shots": [
    "images/dragon_ball/ios_1325374077/shot1.jpg",
@@ -1363,6 +1409,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/ios_1300146617/icon.jpg",
   "shots": [
    "images/naruto/ios_1300146617/shot1.jpg",
@@ -1392,6 +1439,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/ios_1162679453/icon.jpg",
   "shots": [
    "images/pokemon/ios_1162679453/shot1.jpg",
@@ -1422,6 +1470,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/ios_1094591345/icon.jpg",
   "shots": [
    "images/pokemon/ios_1094591345/shot1.jpg",
@@ -1452,6 +1501,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/ios_1003168863/icon.jpg",
   "shots": [
    "images/bleach/ios_1003168863/shot1.jpg",
@@ -1482,6 +1532,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/ios_1014919815/icon.jpg",
   "shots": [
    "images/pokemon/ios_1014919815/shot1.jpg",
@@ -1510,6 +1561,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/ios_951627425/icon.jpg",
   "shots": [
    "images/dragon_ball/ios_951627425/shot1.jpg",
@@ -1540,6 +1592,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/gp_com.bandainamcogames.dbzdokkanww/icon.jpg",
   "shots": [
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkanww/shot1.jpg",
@@ -1570,6 +1623,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/gp_com.bandainamcogames.dbzdokkan/icon.jpg",
   "shots": [
    "images/dragon_ball/gp_com.bandainamcogames.dbzdokkan/shot1.jpg",
@@ -1599,6 +1653,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/ios_905931708/icon.jpg",
   "shots": [
    "images/pokemon/ios_905931708/shot1.jpg",
@@ -1627,6 +1682,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.xcloudgame.aliancashinobih5.gp/icon.jpg",
   "shots": [
    "images/naruto/gp_com.xcloudgame.aliancashinobih5.gp/shot1.jpg",
@@ -1657,6 +1713,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/gp_com.bandainamcoent.bleach_mh_ww/icon.jpg",
   "shots": [
    "images/bleach/gp_com.bandainamcoent.bleach_mh_ww/shot1.jpg",
@@ -1686,6 +1743,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/gp_com.bandainamcoent.bleach_mh/icon.jpg",
   "shots": [],
   "_idx": 57
@@ -1709,6 +1767,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/gp_com.koramgame.bleach.global/icon.jpg",
   "shots": [
    "images/bleach/gp_com.koramgame.bleach.global/shot1.jpg",
@@ -1738,6 +1797,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/gp_com.koramgame.ggplay.bleachjp/icon.jpg",
   "shots": [],
   "_idx": 59
@@ -1761,6 +1821,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/gp_com.crunchyroll.bleachsoulres/icon.jpg",
   "shots": [
    "images/bleach/gp_com.crunchyroll.bleachsoulres/shot1.jpg",
@@ -1791,6 +1852,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/gp_com.klab.bleach/icon.jpg",
   "shots": [
    "images/bleach/gp_com.klab.bleach/shot1.jpg",
@@ -1820,6 +1882,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/gp_com.nxcmzka.kjrjnm/icon.jpg",
   "shots": [],
   "_idx": 62
@@ -1843,6 +1906,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/gp_com.kehsjfwg.mwejgik/icon.jpg",
   "shots": [],
   "_idx": 63
@@ -1866,6 +1930,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/gp_com.bleachib.sa/icon.jpg",
   "shots": [],
   "_idx": 64
@@ -1889,6 +1954,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": true,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/gp_com.bladetw.bd/icon.jpg",
   "shots": [],
   "_idx": 65
@@ -1912,6 +1978,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:50",
   "icon": "images/jujutsu_kaisen/gp_com.Anni.yw.gp10/icon.jpg",
   "shots": [
    "images/jujutsu_kaisen/gp_com.Anni.yw.gp10/shot1.jpg",
@@ -1941,6 +2008,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:50",
   "icon": "images/jujutsu_kaisen/gp_com.renzyes.ursa/icon.jpg",
   "shots": [
    "images/jujutsu_kaisen/gp_com.renzyes.ursa/shot1.jpg",
@@ -1971,6 +2039,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/gp_com.dp2.gp.apk/icon.jpg",
   "shots": [
    "images/dragon_ball/gp_com.dp2.gp.apk/shot1.jpg",
@@ -2000,6 +2069,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/gp_com.lzyxd.bdpfsgp/icon.jpg",
   "shots": [
    "images/dragon_ball/gp_com.lzyxd.bdpfsgp/shot1.jpg",
@@ -2030,6 +2100,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/gp_com.saiyan.goku.saiyanbattlez7/icon.jpg",
   "shots": [
    "images/dragon_ball/gp_com.saiyan.goku.saiyanbattlez7/shot1.jpg",
@@ -2059,6 +2130,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:08:53",
   "icon": "images/demon_slayer/gp_com.owlmflp.acmlekd/icon.jpg",
   "shots": [
    "images/demon_slayer/gp_com.owlmflp.acmlekd/shot1.jpg",
@@ -2088,6 +2160,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:08:53",
   "icon": "images/demon_slayer/gp_com.ewugfjk.leroghjfk/icon.jpg",
   "shots": [
    "images/demon_slayer/gp_com.ewugfjk.leroghjfk/shot1.jpg",
@@ -2118,6 +2191,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/gp_com.vokkboaw.hakowe/icon.jpg",
   "shots": [
    "images/one_piece/gp_com.vokkboaw.hakowe/shot1.jpg",
@@ -2148,6 +2222,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:11:54",
   "icon": "images/digimon/gp_com.bandai.digimonalysionw/icon.jpg",
   "shots": [
    "images/digimon/gp_com.bandai.digimonalysionw/shot1.jpg",
@@ -2177,6 +2252,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:11:54",
   "icon": "images/digimon/gp_com.bandai.digimoncardgameworld/icon.jpg",
   "shots": [
    "images/digimon/gp_com.bandai.digimoncardgameworld/shot1.jpg",
@@ -2206,6 +2282,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:11:54",
   "icon": "images/digimon/gp_com.moveint.drm/icon.jpg",
   "shots": [
    "images/digimon/gp_com.moveint.drm/shot1.jpg",
@@ -2236,6 +2313,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:11:54",
   "icon": "images/digimon/gp_com.bandainamcoent.dgup_ww/icon.jpg",
   "shots": [
    "images/digimon/gp_com.bandainamcoent.dgup_ww/shot1.jpg",
@@ -2265,6 +2343,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/misc/gp_com.exgaex.ion/icon.jpg",
   "shots": [
    "images/misc/gp_com.exgaex.ion/shot1.jpg",
@@ -2294,6 +2373,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/misc/gp_com.fbnqdvumrgs.gp/icon.jpg",
   "shots": [
    "images/misc/gp_com.fbnqdvumrgs.gp/shot1.jpg",
@@ -2323,6 +2403,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/gp_com.kdnzxxif.qjdfikz/icon.jpg",
   "shots": [
    "images/dragon_ball/gp_com.kdnzxxif.qjdfikz/shot1.jpg",
@@ -2352,6 +2433,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.a4gamezhokage.com/icon.jpg",
   "shots": [
    "images/naruto/gp_com.a4gamezhokage.com/shot1.jpg",
@@ -2382,6 +2464,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/gp_fvrgames.dragon.ballfive/icon.jpg",
   "shots": [
    "images/dragon_ball/gp_fvrgames.dragon.ballfive/shot1.jpg",
@@ -2412,6 +2495,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:50",
   "icon": "images/jujutsu_kaisen/gp_com.bilibilihk.jujutsuphanparagp/icon.jpg",
   "shots": [
    "images/jujutsu_kaisen/gp_com.bilibilihk.jujutsuphanparagp/shot1.jpg",
@@ -2441,6 +2525,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": true,
   "tags": [],
+  "added_at": "2026-12-15 10:59:50",
   "icon": "",
   "shots": [],
   "_idx": 84
@@ -2464,6 +2549,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": true,
   "tags": [],
+  "added_at": "2026-12-15 10:59:50",
   "icon": "",
   "shots": [],
   "_idx": 85
@@ -2487,6 +2573,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": true,
   "tags": [],
+  "added_at": "2026-12-15 10:59:50",
   "icon": "",
   "shots": [],
   "_idx": 86
@@ -2510,6 +2597,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.MaarcoDev.kagestrikeninjahero/icon.jpg",
   "shots": [],
   "_idx": 87
@@ -2533,6 +2621,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.ninja.warrior3.Shinobi.Legend/icon.jpg",
   "shots": [
    "images/naruto/gp_com.ninja.warrior3.Shinobi.Legend/shot1.jpg",
@@ -2562,6 +2651,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_kunai.master.game/icon.jpg",
   "shots": [
    "images/naruto/gp_kunai.master.game/shot1.jpg",
@@ -2591,6 +2681,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.legendshinobiidle.google/icon.jpg",
   "shots": [
    "images/naruto/gp_com.legendshinobiidle.google/shot1.jpg",
@@ -2620,6 +2711,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/gp_com.minipirateclash.googlelb/icon.jpg",
   "shots": [
    "images/one_piece/gp_com.minipirateclash.googlelb/shot1.jpg",
@@ -2649,6 +2741,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_naruto.shippuden.andgame.google.sa/icon.jpg",
   "shots": [
    "images/naruto/gp_naruto.shippuden.andgame.google.sa/shot1.jpg",
@@ -2678,6 +2771,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_naruto.slugfest.andgame.thailand.google/icon.jpg",
   "shots": [],
   "_idx": 93
@@ -2701,6 +2795,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_naruto.shippuden.andgame.google.na/icon.jpg",
   "shots": [
    "images/naruto/gp_naruto.shippuden.andgame.google.na/shot1.jpg",
@@ -2730,6 +2825,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_naruto.shippuden.andgame.google/icon.jpg",
   "shots": [],
   "_idx": 95
@@ -2754,6 +2850,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_gg.sekai.nnc/icon.jpg",
   "shots": [
    "images/naruto/gp_gg.sekai.nnc/shot1.jpg",
@@ -2783,6 +2880,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_gg.sekai.beta.nncs/icon.jpg",
   "shots": [
    "images/naruto/gp_gg.sekai.beta.nncs/shot1.jpg",
@@ -2811,6 +2909,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.bandainamcoent.ultimateninjastorm/icon.jpg",
   "shots": [
    "images/naruto/gp_com.bandainamcoent.ultimateninjastorm/shot1.jpg",
@@ -2841,6 +2940,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.fpx.ninja.gp/icon.jpg",
   "shots": [
    "images/naruto/gp_com.fpx.ninja.gp/shot1.jpg",
@@ -2871,6 +2971,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.shinobi.gpabraid/icon.jpg",
   "shots": [
    "images/naruto/gp_com.shinobi.gpabraid/shot1.jpg",
@@ -2901,6 +3002,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.BitEasyInteractive.NinjaMaster/icon.jpg",
   "shots": [
    "images/naruto/gp_com.BitEasyInteractive.NinjaMaster/shot1.jpg",
@@ -2932,6 +3034,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.mokuton.ninjanew/icon.jpg",
   "shots": [
    "images/naruto/gp_com.mokuton.ninjanew/shot1.jpg",
@@ -2961,6 +3064,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_air.NinjaRift/icon.jpg",
   "shots": [
    "images/naruto/gp_air.NinjaRift/shot1.jpg",
@@ -2990,6 +3094,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.NinjaShinobi.NinjaGame/icon.jpg",
   "shots": [
    "images/naruto/gp_com.NinjaShinobi.NinjaGame/shot1.jpg",
@@ -3019,6 +3124,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.chronicleplay.ninjashinobi/icon.jpg",
   "shots": [
    "images/naruto/gp_com.chronicleplay.ninjashinobi/shot1.jpg",
@@ -3048,6 +3154,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.dotgears.ninjabounce/icon.jpg",
   "shots": [],
   "_idx": 106
@@ -3071,6 +3178,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.kdjngrej.xcnbjq/icon.jpg",
   "shots": [
    "images/naruto/gp_com.kdjngrej.xcnbjq/shot1.jpg",
@@ -3100,6 +3208,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.puzzlemonsters.ninjasurvivors/icon.jpg",
   "shots": [
    "images/naruto/gp_com.puzzlemonsters.ninjasurvivors/shot1.jpg",
@@ -3129,6 +3238,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.shadowoops.and/icon.jpg",
   "shots": [
    "images/naruto/gp_com.shadowoops.and/shot1.jpg",
@@ -3159,6 +3269,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/gp_com.bandainamcoent.opbrww/icon.jpg",
   "shots": [
    "images/one_piece/gp_com.bandainamcoent.opbrww/shot1.jpg",
@@ -3189,6 +3300,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/gp_com.namcobandaigames.spmoja010E/icon.jpg",
   "shots": [
    "images/one_piece/gp_com.namcobandaigames.spmoja010E/shot1.jpg",
@@ -3219,6 +3331,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/gp_com.bandainamcoent.op_restaurant/icon.jpg",
   "shots": [
    "images/one_piece/gp_com.bandainamcoent.op_restaurant/shot1.jpg",
@@ -3248,6 +3361,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/gp_com.mdkwujdf.qkfhjz/icon.jpg",
   "shots": [
    "images/dragon_ball/gp_com.mdkwujdf.qkfhjz/shot1.jpg",
@@ -3277,6 +3391,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/gp_com.evnsgerg.berbma/icon.jpg",
   "shots": [
    "images/one_piece/gp_com.evnsgerg.berbma/shot1.jpg",
@@ -3307,6 +3422,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.gp.pocket.ninja/icon.jpg",
   "shots": [],
   "_idx": 115
@@ -3331,6 +3447,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/gp_jp.pokemon.pokemoncafemix/icon.jpg",
   "shots": [
    "images/pokemon/gp_jp.pokemon.pokemoncafemix/shot1.jpg",
@@ -3361,6 +3478,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/gp_jp.pokemon.pokemonchampions/icon.jpg",
   "shots": [
    "images/pokemon/gp_jp.pokemon.pokemonchampions/shot1.jpg",
@@ -3391,6 +3509,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/gp_jp.pokemon.pokemonfriends/icon.jpg",
   "shots": [
    "images/pokemon/gp_jp.pokemon.pokemonfriends/shot1.jpg",
@@ -3421,6 +3540,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/gp_com.nianticlabs.pokemongo/icon.jpg",
   "shots": [
    "images/pokemon/gp_com.nianticlabs.pokemongo/shot1.jpg",
@@ -3450,6 +3570,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/gp_jp.pokemon.pokemongoita/icon.jpg",
   "shots": [],
   "_idx": 120
@@ -3474,6 +3595,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/gp_com.dena.a12026418/icon.jpg",
   "shots": [
    "images/pokemon/gp_com.dena.a12026418/shot1.jpg",
@@ -3504,6 +3626,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/gp_jp.pokemon.pokemonquest/icon.jpg",
   "shots": [
    "images/pokemon/gp_jp.pokemon.pokemonquest/shot1.jpg",
@@ -3534,6 +3657,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/gp_jp.pokemon.poketoru/icon.jpg",
   "shots": [
    "images/pokemon/gp_jp.pokemon.poketoru/shot1.jpg",
@@ -3564,6 +3688,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/gp_jp.pokemon.pokemonsleep/icon.jpg",
   "shots": [
    "images/pokemon/gp_jp.pokemon.pokemonsleep/shot1.jpg",
@@ -3594,6 +3719,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/gp_jp.pokemon.pokemonsmile/icon.jpg",
   "shots": [
    "images/pokemon/gp_jp.pokemon.pokemonsmile/shot1.jpg",
@@ -3623,6 +3749,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/gp_com.pokemon.pokemontcgl/icon.jpg",
   "shots": [
    "images/pokemon/gp_com.pokemon.pokemontcgl/shot1.jpg",
@@ -3653,6 +3780,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/gp_jp.pokemon.pokemontcgp/icon.jpg",
   "shots": [
    "images/pokemon/gp_jp.pokemon.pokemontcgp/shot1.jpg",
@@ -3683,6 +3811,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/gp_jp.pokemon.pokemonunite/icon.jpg",
   "shots": [
    "images/pokemon/gp_jp.pokemon.pokemonunite/shot1.jpg",
@@ -3712,6 +3841,7 @@ window.APPS = [
   "is_official": true,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/gp_jp.pokemon.koiking/icon.jpg",
   "shots": [
    "images/pokemon/gp_jp.pokemon.koiking/shot1.jpg",
@@ -3741,6 +3871,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.prideofnindo.gp/icon.jpg",
   "shots": [
    "images/naruto/gp_com.prideofnindo.gp/shot1.jpg",
@@ -3770,6 +3901,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.sage.path/icon.jpg",
   "shots": [
    "images/naruto/gp_com.sage.path/shot1.jpg",
@@ -3799,6 +3931,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/gp_com.roawigg.qrweongs/icon.jpg",
   "shots": [
    "images/one_piece/gp_com.roawigg.qrweongs/shot1.jpg",
@@ -3829,6 +3962,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/gp_com.wehjdsk.pjrkldshj/icon.jpg",
   "shots": [
    "images/dragon_ball/gp_com.wehjdsk.pjrkldshj/shot1.jpg",
@@ -3859,6 +3993,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/gp_com.nefejskl.owqfnfks/icon.jpg",
   "shots": [
    "images/dragon_ball/gp_com.nefejskl.owqfnfks/shot1.jpg",
@@ -3888,6 +4023,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.emperorsoft.shadowsamurai/icon.jpg",
   "shots": [
    "images/naruto/gp_com.emperorsoft.shadowsamurai/shot1.jpg",
@@ -3917,6 +4053,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/gp_appjk.ikyr.j6hz/icon.jpg",
   "shots": [
    "images/one_piece/gp_appjk.ikyr.j6hz/shot1.jpg",
@@ -3945,6 +4082,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/gp_com.shigak.reckon/icon.jpg",
   "shots": [
    "images/bleach/gp_com.shigak.reckon/shot1.jpg",
@@ -3974,6 +4112,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.shinobijourney.app/icon.jpg",
   "shots": [
    "images/naruto/gp_com.shinobijourney.app/shot1.jpg",
@@ -4003,6 +4142,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.weave.hykar/icon.jpg",
   "shots": [
    "images/naruto/gp_com.weave.hykar/shot1.jpg",
@@ -4033,6 +4173,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.g4a.shinobilegends/icon.jpg",
   "shots": [
    "images/naruto/gp_com.g4a.shinobilegends/shot1.jpg",
@@ -4062,6 +4203,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.risesgame.shinobimmorising/icon.jpg",
   "shots": [
    "images/naruto/gp_com.risesgame.shinobimmorising/shot1.jpg",
@@ -4091,6 +4233,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.shodunveed.gp/icon.jpg",
   "shots": [
    "images/naruto/gp_com.shodunveed.gp/shot1.jpg",
@@ -4120,6 +4263,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.BuGameStudio.ShinobiStormElementClash/icon.jpg",
   "shots": [
    "images/naruto/gp_com.BuGameStudio.ShinobiStormElementClash/shot1.jpg",
@@ -4149,6 +4293,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_org.ttbitz.shinobiwar.ii/icon.jpg",
   "shots": [
    "images/naruto/gp_org.ttbitz.shinobiwar.ii/shot1.jpg",
@@ -4178,6 +4323,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_air.com.technotal.shinobiwarfare/icon.jpg",
   "shots": [
    "images/naruto/gp_air.com.technotal.shinobiwarfare/shot1.jpg",
@@ -4205,6 +4351,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.clashofdestiny.gp/icon.jpg",
   "shots": [
    "images/naruto/gp_com.clashofdestiny.gp/shot1.jpg",
@@ -4235,6 +4382,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.tailed.shinobi/icon.jpg",
   "shots": [
    "images/naruto/gp_com.tailed.shinobi/shot1.jpg",
@@ -4265,6 +4413,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/gp_com.sourpe.treia/icon.jpg",
   "shots": [
    "images/bleach/gp_com.sourpe.treia/shot1.jpg",
@@ -4294,6 +4443,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/gp_com.starryaseas.idle/icon.jpg",
   "shots": [
    "images/one_piece/gp_com.starryaseas.idle/shot1.jpg",
@@ -4323,6 +4473,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/gp_com.shpower.gp.hwk/icon.jpg",
   "shots": [
    "images/dragon_ball/gp_com.shpower.gp.hwk/shot1.jpg",
@@ -4350,6 +4501,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.resurgegames.tenno/icon.jpg",
   "shots": [
    "images/naruto/gp_com.resurgegames.tenno/shot1.jpg",
@@ -4379,6 +4531,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.keshxcj.wrfudcfj/icon.jpg",
   "shots": [],
   "_idx": 152
@@ -4402,6 +4555,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.shjgrfhjk.rtuixnz/icon.jpg",
   "shots": [],
   "_idx": 153
@@ -4425,6 +4579,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/gp_com.legendsseaof.and/icon.jpg",
   "shots": [
    "images/one_piece/gp_com.legendsseaof.and/shot1.jpg",
@@ -4453,6 +4608,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/gp_com.fhgbfghj.aekq/icon.jpg",
   "shots": [
    "images/dragon_ball/gp_com.fhgbfghj.aekq/shot1.jpg",
@@ -4482,6 +4638,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/gp_zeni.chaojiz.com/icon.jpg",
   "shots": [
    "images/dragon_ball/gp_zeni.chaojiz.com/shot1.jpg",
@@ -4511,6 +4668,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/gp_com.xbomsde.khsaue/icon.jpg",
   "shots": [],
   "_idx": 157
@@ -4534,6 +4692,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/gp_com.dhhai.mxian/icon.jpg",
   "shots": [
    "images/one_piece/gp_com.dhhai.mxian/shot1.jpg",
@@ -4564,6 +4723,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.yhlzj.mt/icon.jpg",
   "shots": [
    "images/naruto/gp_com.yhlzj.mt/shot1.jpg",
@@ -4593,6 +4753,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.naruto.ilde.xm/icon.jpg",
   "shots": [],
   "_idx": 160
@@ -4616,6 +4777,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:08:53",
   "icon": "images/demon_slayer/gp_com.rlunxk.miegz/icon.jpg",
   "shots": [
    "images/demon_slayer/gp_com.rlunxk.miegz/shot1.jpg",
@@ -4646,6 +4808,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/gp_com.mover.twqyfhl/icon.jpg",
   "shots": [],
   "_idx": 162
@@ -4669,6 +4832,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/gp_com.mover.twqyfhl/icon.jpg",
   "shots": [],
   "_idx": 163
@@ -4692,6 +4856,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 08:01:18",
   "icon": "images/dragon_ball/gp_com.gdbw.auel/icon.jpg",
   "shots": [
    "images/dragon_ball/gp_com.gdbw.auel/shot1.jpg",
@@ -4721,6 +4886,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/gp_com.mfeurtv.psndygr/icon.jpg",
   "shots": [],
   "_idx": 165
@@ -4744,6 +4910,7 @@ window.APPS = [
   "is_official": false,
   "link_dead": false,
   "tags": [],
+  "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/gp_com.zsagamge.alsrgsh/icon.jpg",
   "shots": [
    "images/one_piece/gp_com.zsagamge.alsrgsh/shot1.jpg",

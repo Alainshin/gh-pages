@@ -102,6 +102,14 @@
   .app-grid {
     display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px;
   }
+  .recent-section { margin-bottom: 24px; background: #f0f7ff; border: 1px solid #d6e6ff; border-radius: var(--radius); padding: 14px 16px; }
+  .recent-header { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .recent-header h2 { font-size: 15px; font-weight: 700; color: #0a4da3; }
+  .recent-header .tag { font-size: 11px; color: var(--muted); background: #fff; border: 1px solid #d6e6ff; padding: 2px 8px; border-radius: 6px; }
+  .recent-scroll { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 6px; }
+  .recent-scroll .app-card { flex: 0 0 240px; }
+  .recent-scroll::-webkit-scrollbar { height: 8px; }
+  .recent-scroll::-webkit-scrollbar-thumb { background: #c7ddfc; border-radius: 4px; }
   .app-card {
     background: var(--card); border: 1px solid var(--border); border-radius: var(--radius);
     padding: 14px; cursor: pointer; transition: all .18s; display: flex; flex-direction: column; gap: 10px;
@@ -276,6 +284,7 @@
       显示官方应用（Bandai 等正版开发商）
     </label>
   </div>
+  <div id="recentSection" style="display:none;"></div>
   <div id="listContainer"></div>
 </div>
 
@@ -410,7 +419,22 @@
       '</div>';
   }
 
+  function renderRecent() {
+    var el = document.getElementById('recentSection');
+    if (!el) return;
+    var recent = APPS.filter(function (a) { return a.added_at; })
+      .sort(function (x, y) { return (y.added_at || '').localeCompare(x.added_at || ''); })
+      .slice(0, 12);
+    if (!recent.length) { el.style.display = 'none'; return; }
+    el.style.display = 'block';
+    el.className = 'recent-section';
+    el.innerHTML = '<div class="recent-header"><h2>近期记录</h2>' +
+      '<span class="tag">最近录入 ' + recent.length + ' 款</span></div>' +
+      '<div class="recent-scroll">' + recent.map(appCard).join('') + '</div>';
+  }
+
   function renderList() {
+    renderRecent();
     var list = sortList(filtered());
     var c = document.getElementById('listContainer');
     var total = APPS.length;
@@ -466,6 +490,7 @@
       ['评分', (a.rating !== '' && a.rating != null ? Number(a.rating).toFixed(2) : '—') + ' / 5'],
       ['评价数', a.rating_count != null && a.rating_count !== '' ? String(a.rating_count) : '—'],
       ['价格', a.price || 'Free'],
+      ['录入时间', a.added_at || '—'],
       ['商店链接', a.url ? '<a href="' + esc(a.url) + '" target="_blank" rel="noopener">' + esc(a.url) + '</a>' : '—']
     ];
     var infoRows = rows.map(function (r) {
