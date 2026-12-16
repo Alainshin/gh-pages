@@ -98,6 +98,8 @@
   .platform-title .dot { width: 8px; height: 8px; border-radius: 50%; }
   .platform-title .dot.ios { background: var(--ios); }
   .platform-title .dot.gp { background: var(--gp); }
+  .platform-title .dot.dy { background: #fe2c55; }
+  .platform-title .dot.cn { background: #fb7299; }
 
   .app-grid {
     display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px;
@@ -137,6 +139,8 @@
   }
   .platform-badge.ios { background: var(--ios); }
   .platform-badge.gp { background: var(--gp); }
+  .platform-badge.dy { background: #fe2c55; }
+  .platform-badge.cn { background: #fb7299; }
   .rating { display: flex; align-items: center; gap: 4px; font-weight: 600; color: #f59e0b; }
   .rating .stars { color: #f59e0b; letter-spacing: 1px; font-size: 12px; }
   .rating .num { font-size: 12px; }
@@ -246,6 +250,7 @@
       </div>
     </div>
     <div class="stat-pill" id="statPill"></div>
+    <button id="modeSwitch" style="margin-left:12px;padding:6px 16px;border-radius:999px;border:1px solid var(--border);background:#fff;font-size:13px;font-weight:600;cursor:pointer;color:var(--text);">国内</button>
   </div>
 </div>
 
@@ -261,11 +266,7 @@
   </div>
   <div class="toolbar" style="margin-bottom: 18px;">
     <span style="font-size:13px;color:var(--muted);font-weight:600;">平台</span>
-    <div class="chip-group" id="platformFilter">
-      <div class="chip active" data-p="all">全部</div>
-      <div class="chip" data-p="App Store">App Store</div>
-      <div class="chip gp" data-p="Google Play">Google Play</div>
-    </div>
+    <div class="chip-group" id="platformFilter"></div>
     <span style="font-size:13px;color:var(--muted);font-weight:600;margin-left:6px;">地区</span>
     <div class="chip-group" id="regionFilter"></div>
     <span style="font-size:13px;color:var(--muted);font-weight:600;margin-left:6px;">排序</span>
@@ -295,9 +296,13 @@
 <footer>数据来源：iTunes Search API / Google Play · 采集缓存于 database/IP监控/data/</footer>
 
 <script src="data.js"></script>
+<script src="data_cn.js"></script>
 <script>
 (function () {
-  var APPS = window.APPS || [];
+  var APPS_OVERSEAS = window.APPS || [];
+  var APPS_CN = window.APPS_CN || [];
+  var DATA_MODE = 'overseas';
+  var APPS = APPS_OVERSEAS.slice();
   var IP_LIST = [];
   var state = { ip: 'all', platform: 'all', region: 'all', sort: 'new', q: '', showOfficial: false };
   var isAdmin = false;
@@ -392,15 +397,37 @@
     el.innerHTML = html;
   }
 
+  function uniquePlatforms() {
+    var seen = {}, out = [];
+    APPS.forEach(function (a) { if (a.platform && !seen[a.platform]) { seen[a.platform] = 1; out.push(a.platform); } });
+    return out;
+  }
+
+  function platformCls(p) {
+    if (p === 'App Store') return 'ios';
+    if (p === 'Google Play') return 'gp';
+    if (p === '抖音直播') return 'dy';
+    return 'cn';
+  }
+
+  function renderPlatformFilter() {
+    var el = document.getElementById('platformFilter');
+    var html = '<div class="chip' + (state.platform === 'all' ? ' active' : '') + '" data-p="all">全部</div>';
+    uniquePlatforms().forEach(function (p) {
+      html += '<div class="chip' + (state.platform === p ? ' active' : '') + '" data-p="' + esc(p) + '">' + esc(p) + '</div>';
+    });
+    el.innerHTML = html;
+  }
+
   function appCard(a) {
-    var pClass = a.platform === 'App Store' ? 'ios' : 'gp';
+    var pClass = platformCls(a.platform);
     var icon = a.icon ? '<img class="icon" src="' + esc(a.icon) + '" loading="lazy" alt="">'
       : '<div class="icon"></div>';
     var officialTag = a.is_official ? '<span class="official-tag">官方</span>' : '';
     var deadTag = a.link_dead ? '<span class="dead-tag">链接失效</span>' : '';
     var regions = (a.regions || []).slice(0, 3).join(' / ') + ((a.regions || []).length > 3 ? '…' : '');
     var tags = (a.tags || []).slice(0, 3).map(function (t) { return '<span class="tag-chip">' + esc(t) + '</span>'; }).join('');
-    var rmBtn = (isAdmin && isLocal)
+    var rmBtn = (isAdmin && isLocal && DATA_MODE === 'overseas')
       ? '<button class="card-remove" data-rm-platform="' + esc(a.platform) + '" data-rm-id="' + esc(a.id) + '" title="移除该应用">移除</button>'
       : '';
     return '<div class="app-card" data-idx="' + a._idx + '">' +
@@ -451,16 +478,18 @@
         '<span class="tag">' + esc(ip) + ' · ' + arr.length + ' 款</span></div>';
 
       if (state.platform === 'all') {
-        ['App Store', 'Google Play'].forEach(function (p) {
+        var plats = [];
+        arr.forEach(function (a) { if (a.platform && plats.indexOf(a.platform) === -1) plats.push(a.platform); });
+        plats.forEach(function (p) {
           var sub = arr.filter(function (a) { return a.platform === p; });
           if (!sub.length) return;
-          var pc = p === 'App Store' ? 'ios' : 'gp';
-          html += '<div class="platform-col"><div class="platform-title"><span class="dot ' + pc + '"></span>' + p + '（' + sub.length + '）</div>';
+          var pc = platformCls(p);
+          html += '<div class="platform-col"><div class="platform-title"><span class="dot ' + pc + '"></span>' + esc(p) + '（' + sub.length + '）</div>';
           html += '<div class="app-grid">' + sub.map(appCard).join('') + '</div></div>';
         });
       } else {
-        var pc = state.platform === 'App Store' ? 'ios' : 'gp';
-        html += '<div class="platform-col"><div class="platform-title"><span class="dot ' + pc + '"></span>' + state.platform + '（' + arr.length + '）</div>';
+        var pc = platformCls(state.platform);
+        html += '<div class="platform-col"><div class="platform-title"><span class="dot ' + pc + '"></span>' + esc(state.platform) + '（' + arr.length + '）</div>';
         html += '<div class="app-grid">' + arr.map(appCard).join('') + '</div></div>';
       }
       html += '</div>';
@@ -469,8 +498,9 @@
   }
 
   function renderDetail(a) {
-    document.getElementById('statPill').textContent = a.platform + ' · ' + (a.release_date || '上架时间未知');
-    var pClass = a.platform === 'App Store' ? 'ios' : 'gp';
+    document.getElementById('statPill').textContent = a.platform + ' · ' + (a.release_date || (DATA_MODE === 'cn' ? a.added_at || '' : '上架时间未知'));
+    var pClass = platformCls(a.platform);
+    var isCn = (a.platform === '抖音直播' || a.platform === '抖音小游戏');
     var icon = a.icon ? '<img class="detail-icon" src="' + esc(a.icon) + '" alt="">' : '<div class="detail-icon"></div>';
     var shotsHtml = '';
     if (a.shots && a.shots.length) {
@@ -481,25 +511,31 @@
     var rows = [
       ['平台', a.platform],
       ['IP', a.ip_zh + '（' + a.ip + '）'],
-      ['商店地区', (a.regions || []).join(', ') || '—'],
-      ['上架时间', a.release_date || '待补'],
-      ['开发商', a.developer || '—'],
-      ['官方应用', a.is_official ? '是（正版授权开发商）' : '否（伪 IP 衍生应用）'],
-      ['评分', (a.rating !== '' && a.rating != null ? Number(a.rating).toFixed(2) : '—') + ' / 5'],
-      ['评价数', a.rating_count != null && a.rating_count !== '' ? String(a.rating_count) : '—'],
-      ['价格', a.price || 'Free'],
-      ['录入时间', a.added_at || '—'],
-      ['商店链接', a.url ? '<a href="' + esc(a.url) + '" target="_blank" rel="noopener">' + esc(a.url) + '</a>' : '—']
+      [isCn ? '地区' : '商店地区', (a.regions || []).join(', ') || '—']
     ];
+    if (isCn) {
+      if (a.platform === '抖音直播') rows.push(['主播', a.developer || '—']);
+      if (a.rating_count) rows.push([a.platform === '抖音直播' ? '状态' : '人气', String(a.rating_count)]);
+    } else {
+      rows.push(['上架时间', a.release_date || '待补']);
+      rows.push(['开发商', a.developer || '—']);
+      rows.push(['官方应用', a.is_official ? '是（正版授权开发商）' : '否（伪 IP 衍生应用）']);
+      rows.push(['评分', (a.rating !== '' && a.rating != null ? Number(a.rating).toFixed(2) : '—') + ' / 5']);
+      rows.push(['评价数', a.rating_count != null && a.rating_count !== '' ? String(a.rating_count) : '—']);
+      rows.push(['价格', a.price || 'Free']);
+    }
+    rows.push(['录入时间', a.added_at || '—']);
+    rows.push([isCn ? '链接' : '商店链接', a.url ? '<a href="' + esc(a.url) + '" target="_blank" rel="noopener">' + esc(a.url) + '</a>' : '—']);
     var infoRows = rows.map(function (r) {
       return '<tr><td class="k">' + r[0] + '</td><td>' + r[1] + '</td></tr>';
     }).join('');
 
+    var btnText = isCn ? (a.platform === '抖音直播' ? '进入直播间 ↗' : '打开小游戏 ↗') : '在商店中查看 ↗';
     var btn = a.url
-      ? '<a class="btn primary ' + pClass + '" href="' + esc(a.url) + '" target="_blank" rel="noopener">在商店中查看 ↗</a>'
+      ? '<a class="btn primary ' + pClass + '" href="' + esc(a.url) + '" target="_blank" rel="noopener">' + btnText + '</a>'
       : '';
 
-    var editable = isAdmin && isLocal;
+    var editable = isAdmin && isLocal && DATA_MODE === 'overseas';
     var removeBtn = editable
       ? '<button class="btn" id="removeAppBtn" style="background:#fee2e2;color:#b91c1c;">移除该应用</button>'
       : '';
@@ -782,8 +818,36 @@
     }
   });
 
+  function setMode(mode) {
+    DATA_MODE = mode;
+    APPS = (mode === 'cn' ? APPS_CN : APPS_OVERSEAS).slice();
+    APPS.forEach(function (x, i) { x._idx = i; });
+    state.ip = 'all'; state.platform = 'all'; state.region = 'all';
+    state.q = ''; state.showOfficial = false;
+    var si = document.getElementById('searchInput');
+    if (si) si.value = '';
+    var so = document.getElementById('showOfficial');
+    if (so) so.checked = false;
+    document.getElementById('modeSwitch').textContent = mode === 'cn' ? '海外' : '国内';
+    var subEl = document.querySelector('.brand .sub');
+    if (subEl) subEl.textContent = mode === 'cn' ? '抖音直播 + 小游戏 · 国内' : 'App Store + Google Play · 英语区';
+    currentApp = null;
+    document.getElementById('detailPage').style.display = 'none';
+    document.getElementById('listPage').style.display = 'block';
+    renderIPFilter();
+    renderPlatformFilter();
+    renderRegionFilter();
+    renderList();
+    window.scrollTo(0, 0);
+  }
+
+  document.getElementById('modeSwitch').addEventListener('click', function () {
+    setMode(DATA_MODE === 'cn' ? 'overseas' : 'cn');
+  });
+
   function init() {
     renderIPFilter();
+    renderPlatformFilter();
     renderRegionFilter();
     renderList();
     var m = location.hash.match(/^#app=(\d+)$/);
