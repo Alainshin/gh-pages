@@ -3106,36 +3106,6 @@ window.APPS = [
   "ip": "naruto",
   "ip_zh": "火影忍者",
   "platform": "Google Play",
-  "name": "Ninja Gear",
-  "id": "com.twitchyfinger.google.cyberninja",
-  "url": "https://play.google.com/store/apps/details?id=com.twitchyfinger.google.cyberninja",
-  "regions": [
-   "美国"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Twitchy Finger Ltd.",
-  "rating": 4.84,
-  "rating_count": "2666",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "added_at": "2026-12-16 08:07:16",
-  "icon": "images/naruto/gp_com.twitchyfinger.google.cyberninja/icon.jpg",
-  "shots": [
-   "images/naruto/gp_com.twitchyfinger.google.cyberninja/shot1.jpg",
-   "images/naruto/gp_com.twitchyfinger.google.cyberninja/shot2.jpg",
-   "images/naruto/gp_com.twitchyfinger.google.cyberninja/shot3.jpg",
-   "images/naruto/gp_com.twitchyfinger.google.cyberninja/shot4.jpg",
-   "images/naruto/gp_com.twitchyfinger.google.cyberninja/shot5.jpg"
-  ],
-  "_idx": 105
- },
- {
-  "ip": "naruto",
-  "ip_zh": "火影忍者",
-  "platform": "Google Play",
   "name": "Ninja Master: A Shinobi Saga",
   "id": "com.BitEasyInteractive.NinjaMaster",
   "url": "https://play.google.com/store/apps/details?id=com.BitEasyInteractive.NinjaMaster",
@@ -3161,7 +3131,7 @@ window.APPS = [
    "images/naruto/gp_com.BitEasyInteractive.NinjaMaster/shot4.jpg",
    "images/naruto/gp_com.BitEasyInteractive.NinjaMaster/shot5.jpg"
   ],
-  "_idx": 106
+  "_idx": 105
  },
  {
   "ip": "naruto",
@@ -3193,7 +3163,7 @@ window.APPS = [
    "images/naruto/gp_com.mokuton.ninjanew/shot4.jpg",
    "images/naruto/gp_com.mokuton.ninjanew/shot5.jpg"
   ],
-  "_idx": 107
+  "_idx": 106
  },
  {
   "ip": "naruto",
@@ -3224,7 +3194,7 @@ window.APPS = [
    "images/naruto/gp_air.NinjaRift/shot4.jpg",
    "images/naruto/gp_air.NinjaRift/shot5.jpg"
   ],
-  "_idx": 108
+  "_idx": 107
  },
  {
   "ip": "naruto",
@@ -3254,7 +3224,7 @@ window.APPS = [
    "images/naruto/gp_com.NinjaShinobi.NinjaGame/shot4.jpg",
    "images/naruto/gp_com.NinjaShinobi.NinjaGame/shot5.jpg"
   ],
-  "_idx": 109
+  "_idx": 108
  },
  {
   "ip": "naruto",
@@ -3284,7 +3254,7 @@ window.APPS = [
    "images/naruto/gp_com.chronicleplay.ninjashinobi/shot4.jpg",
    "images/naruto/gp_com.chronicleplay.ninjashinobi/shot5.jpg"
   ],
-  "_idx": 110
+  "_idx": 109
  },
  {
   "ip": "naruto",
@@ -3308,7 +3278,7 @@ window.APPS = [
   "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.dotgears.ninjabounce/icon.jpg",
   "shots": [],
-  "_idx": 111
+  "_idx": 110
  },
  {
   "ip": "naruto",
@@ -3338,7 +3308,7 @@ window.APPS = [
    "images/naruto/gp_com.kdjngrej.xcnbjq/shot4.jpg",
    "images/naruto/gp_com.kdjngrej.xcnbjq/shot5.jpg"
   ],
-  "_idx": 112
+  "_idx": 111
  },
  {
   "ip": "naruto",
@@ -3369,7 +3339,7 @@ window.APPS = [
    "images/naruto/gp_com.puzzlemonsters.ninjasurvivors/shot4.jpg",
    "images/naruto/gp_com.puzzlemonsters.ninjasurvivors/shot5.jpg"
   ],
-  "_idx": 113
+  "_idx": 112
  },
  {
   "ip": "naruto",
@@ -3399,7 +3369,7 @@ window.APPS = [
    "images/naruto/gp_com.shadowoops.and/shot4.jpg",
    "images/naruto/gp_com.shadowoops.and/shot5.jpg"
   ],
-  "_idx": 114
+  "_idx": 113
  },
  {
   "ip": "one_piece",
@@ -3430,7 +3400,7 @@ window.APPS = [
    "images/one_piece/gp_com.bandainamcoent.opbrww/shot4.jpg",
    "images/one_piece/gp_com.bandainamcoent.opbrww/shot5.jpg"
   ],
-  "_idx": 115
+  "_idx": 114
  },
  {
   "ip": "one_piece",
@@ -3461,7 +3431,7 @@ window.APPS = [
    "images/one_piece/gp_com.namcobandaigames.spmoja010E/shot4.jpg",
    "images/one_piece/gp_com.namcobandaigames.spmoja010E/shot5.jpg"
   ],
-  "_idx": 116
+  "_idx": 115
  },
  {
   "ip": "one_piece",
@@ -3492,7 +3462,7 @@ window.APPS = [
    "images/one_piece/gp_com.bandainamcoent.op_restaurant/shot4.jpg",
    "images/one_piece/gp_com.bandainamcoent.op_restaurant/shot5.jpg"
   ],
-  "_idx": 117
+  "_idx": 116
  },
  {
   "ip": "dragon_ball",
@@ -3522,7 +3492,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.mdkwujdf.qkfhjz/shot4.jpg",
    "images/dragon_ball/gp_com.mdkwujdf.qkfhjz/shot5.jpg"
   ],
-  "_idx": 118
+  "_idx": 117
  },
  {
   "ip": "one_piece",
@@ -3552,7 +3522,7 @@ window.APPS = [
    "images/one_piece/gp_com.evnsgerg.berbma/shot4.jpg",
    "images/one_piece/gp_com.evnsgerg.berbma/shot5.jpg"
   ],
-  "_idx": 119
+  "_idx": 118
  },
  {
   "ip": "naruto",
@@ -3577,7 +3547,7 @@ window.APPS = [
   "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.gp.pocket.ninja/icon.jpg",
   "shots": [],
-  "_idx": 120
+  "_idx": 119
  },
  {
   "ip": "pokemon",
@@ -3608,7 +3578,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemoncafemix/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemoncafemix/shot5.jpg"
   ],
-  "_idx": 121
+  "_idx": 120
  },
  {
   "ip": "pokemon",
@@ -3639,7 +3609,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonchampions/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonchampions/shot5.jpg"
   ],
-  "_idx": 122
+  "_idx": 121
  },
  {
   "ip": "pokemon",
@@ -3670,7 +3640,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonfriends/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonfriends/shot5.jpg"
   ],
-  "_idx": 123
+  "_idx": 122
  },
  {
   "ip": "pokemon",
@@ -3701,7 +3671,7 @@ window.APPS = [
    "images/pokemon/gp_com.nianticlabs.pokemongo/shot4.jpg",
    "images/pokemon/gp_com.nianticlabs.pokemongo/shot5.jpg"
   ],
-  "_idx": 124
+  "_idx": 123
  },
  {
   "ip": "pokemon",
@@ -3725,7 +3695,7 @@ window.APPS = [
   "added_at": "2026-12-15 11:00:11",
   "icon": "images/pokemon/gp_jp.pokemon.pokemongoita/icon.jpg",
   "shots": [],
-  "_idx": 125
+  "_idx": 124
  },
  {
   "ip": "pokemon",
@@ -3756,7 +3726,7 @@ window.APPS = [
    "images/pokemon/gp_com.dena.a12026418/shot4.jpg",
    "images/pokemon/gp_com.dena.a12026418/shot5.jpg"
   ],
-  "_idx": 126
+  "_idx": 125
  },
  {
   "ip": "pokemon",
@@ -3787,7 +3757,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonquest/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonquest/shot5.jpg"
   ],
-  "_idx": 127
+  "_idx": 126
  },
  {
   "ip": "pokemon",
@@ -3818,7 +3788,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.poketoru/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.poketoru/shot5.jpg"
   ],
-  "_idx": 128
+  "_idx": 127
  },
  {
   "ip": "pokemon",
@@ -3849,7 +3819,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonsleep/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonsleep/shot5.jpg"
   ],
-  "_idx": 129
+  "_idx": 128
  },
  {
   "ip": "pokemon",
@@ -3880,7 +3850,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonsmile/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonsmile/shot5.jpg"
   ],
-  "_idx": 130
+  "_idx": 129
  },
  {
   "ip": "pokemon",
@@ -3910,7 +3880,7 @@ window.APPS = [
    "images/pokemon/gp_com.pokemon.pokemontcgl/shot4.jpg",
    "images/pokemon/gp_com.pokemon.pokemontcgl/shot5.jpg"
   ],
-  "_idx": 131
+  "_idx": 130
  },
  {
   "ip": "pokemon",
@@ -3941,7 +3911,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemontcgp/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemontcgp/shot5.jpg"
   ],
-  "_idx": 132
+  "_idx": 131
  },
  {
   "ip": "pokemon",
@@ -3972,7 +3942,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.pokemonunite/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.pokemonunite/shot5.jpg"
   ],
-  "_idx": 133
+  "_idx": 132
  },
  {
   "ip": "pokemon",
@@ -4002,7 +3972,7 @@ window.APPS = [
    "images/pokemon/gp_jp.pokemon.koiking/shot4.jpg",
    "images/pokemon/gp_jp.pokemon.koiking/shot5.jpg"
   ],
-  "_idx": 134
+  "_idx": 133
  },
  {
   "ip": "naruto",
@@ -4032,7 +4002,7 @@ window.APPS = [
    "images/naruto/gp_com.prideofnindo.gp/shot4.jpg",
    "images/naruto/gp_com.prideofnindo.gp/shot5.jpg"
   ],
-  "_idx": 135
+  "_idx": 134
  },
  {
   "ip": "naruto",
@@ -4062,7 +4032,7 @@ window.APPS = [
    "images/naruto/gp_com.sage.path/shot4.jpg",
    "images/naruto/gp_com.sage.path/shot5.jpg"
   ],
-  "_idx": 136
+  "_idx": 135
  },
  {
   "ip": "one_piece",
@@ -4092,7 +4062,7 @@ window.APPS = [
    "images/one_piece/gp_com.roawigg.qrweongs/shot4.jpg",
    "images/one_piece/gp_com.roawigg.qrweongs/shot5.jpg"
   ],
-  "_idx": 137
+  "_idx": 136
  },
  {
   "ip": "dragon_ball",
@@ -4123,7 +4093,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.wehjdsk.pjrkldshj/shot4.jpg",
    "images/dragon_ball/gp_com.wehjdsk.pjrkldshj/shot5.jpg"
   ],
-  "_idx": 138
+  "_idx": 137
  },
  {
   "ip": "dragon_ball",
@@ -4154,7 +4124,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.nefejskl.owqfnfks/shot4.jpg",
    "images/dragon_ball/gp_com.nefejskl.owqfnfks/shot5.jpg"
   ],
-  "_idx": 139
+  "_idx": 138
  },
  {
   "ip": "naruto",
@@ -4184,7 +4154,7 @@ window.APPS = [
    "images/naruto/gp_com.emperorsoft.shadowsamurai/shot4.jpg",
    "images/naruto/gp_com.emperorsoft.shadowsamurai/shot5.jpg"
   ],
-  "_idx": 140
+  "_idx": 139
  },
  {
   "ip": "one_piece",
@@ -4213,7 +4183,7 @@ window.APPS = [
    "images/one_piece/gp_appjk.ikyr.j6hz/shot3.jpg",
    "images/one_piece/gp_appjk.ikyr.j6hz/shot4.jpg"
   ],
-  "_idx": 141
+  "_idx": 140
  },
  {
   "ip": "bleach",
@@ -4243,7 +4213,7 @@ window.APPS = [
    "images/bleach/gp_com.shigak.reckon/shot4.jpg",
    "images/bleach/gp_com.shigak.reckon/shot5.jpg"
   ],
-  "_idx": 142
+  "_idx": 141
  },
  {
   "ip": "naruto",
@@ -4273,7 +4243,7 @@ window.APPS = [
    "images/naruto/gp_com.shinobijourney.app/shot4.jpg",
    "images/naruto/gp_com.shinobijourney.app/shot5.jpg"
   ],
-  "_idx": 143
+  "_idx": 142
  },
  {
   "ip": "naruto",
@@ -4303,7 +4273,7 @@ window.APPS = [
    "images/naruto/gp_com.weave.hykar/shot4.jpg",
    "images/naruto/gp_com.weave.hykar/shot5.jpg"
   ],
-  "_idx": 144
+  "_idx": 143
  },
  {
   "ip": "naruto",
@@ -4334,7 +4304,7 @@ window.APPS = [
    "images/naruto/gp_com.g4a.shinobilegends/shot4.jpg",
    "images/naruto/gp_com.g4a.shinobilegends/shot5.jpg"
   ],
-  "_idx": 145
+  "_idx": 144
  },
  {
   "ip": "naruto",
@@ -4364,7 +4334,7 @@ window.APPS = [
    "images/naruto/gp_com.risesgame.shinobimmorising/shot4.jpg",
    "images/naruto/gp_com.risesgame.shinobimmorising/shot5.jpg"
   ],
-  "_idx": 146
+  "_idx": 145
  },
  {
   "ip": "naruto",
@@ -4394,7 +4364,7 @@ window.APPS = [
    "images/naruto/gp_com.shodunveed.gp/shot4.jpg",
    "images/naruto/gp_com.shodunveed.gp/shot5.jpg"
   ],
-  "_idx": 147
+  "_idx": 146
  },
  {
   "ip": "naruto",
@@ -4424,7 +4394,7 @@ window.APPS = [
    "images/naruto/gp_com.BuGameStudio.ShinobiStormElementClash/shot4.jpg",
    "images/naruto/gp_com.BuGameStudio.ShinobiStormElementClash/shot5.jpg"
   ],
-  "_idx": 148
+  "_idx": 147
  },
  {
   "ip": "naruto",
@@ -4454,7 +4424,7 @@ window.APPS = [
    "images/naruto/gp_org.ttbitz.shinobiwar.ii/shot4.jpg",
    "images/naruto/gp_org.ttbitz.shinobiwar.ii/shot5.jpg"
   ],
-  "_idx": 149
+  "_idx": 148
  },
  {
   "ip": "naruto",
@@ -4482,7 +4452,7 @@ window.APPS = [
    "images/naruto/gp_air.com.technotal.shinobiwarfare/shot2.jpg",
    "images/naruto/gp_air.com.technotal.shinobiwarfare/shot3.jpg"
   ],
-  "_idx": 150
+  "_idx": 149
  },
  {
   "ip": "naruto",
@@ -4512,7 +4482,7 @@ window.APPS = [
    "images/naruto/gp_com.clashofdestiny.gp/shot4.jpg",
    "images/naruto/gp_com.clashofdestiny.gp/shot5.jpg"
   ],
-  "_idx": 151
+  "_idx": 150
  },
  {
   "ip": "naruto",
@@ -4543,7 +4513,7 @@ window.APPS = [
    "images/naruto/gp_com.tailed.shinobi/shot4.jpg",
    "images/naruto/gp_com.tailed.shinobi/shot5.jpg"
   ],
-  "_idx": 152
+  "_idx": 151
  },
  {
   "ip": "bleach",
@@ -4574,7 +4544,7 @@ window.APPS = [
    "images/bleach/gp_com.sourpe.treia/shot4.jpg",
    "images/bleach/gp_com.sourpe.treia/shot5.jpg"
   ],
-  "_idx": 153
+  "_idx": 152
  },
  {
   "ip": "one_piece",
@@ -4604,7 +4574,7 @@ window.APPS = [
    "images/one_piece/gp_com.starryaseas.idle/shot4.jpg",
    "images/one_piece/gp_com.starryaseas.idle/shot5.jpg"
   ],
-  "_idx": 154
+  "_idx": 153
  },
  {
   "ip": "dragon_ball",
@@ -4632,7 +4602,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.shpower.gp.hwk/shot2.jpg",
    "images/dragon_ball/gp_com.shpower.gp.hwk/shot3.jpg"
   ],
-  "_idx": 155
+  "_idx": 154
  },
  {
   "ip": "naruto",
@@ -4662,7 +4632,7 @@ window.APPS = [
    "images/naruto/gp_com.resurgegames.tenno/shot4.jpg",
    "images/naruto/gp_com.resurgegames.tenno/shot5.jpg"
   ],
-  "_idx": 156
+  "_idx": 155
  },
  {
   "ip": "naruto",
@@ -4686,7 +4656,7 @@ window.APPS = [
   "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.keshxcj.wrfudcfj/icon.jpg",
   "shots": [],
-  "_idx": 157
+  "_idx": 156
  },
  {
   "ip": "naruto",
@@ -4710,7 +4680,7 @@ window.APPS = [
   "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.shjgrfhjk.rtuixnz/icon.jpg",
   "shots": [],
-  "_idx": 158
+  "_idx": 157
  },
  {
   "ip": "one_piece",
@@ -4739,7 +4709,7 @@ window.APPS = [
    "images/one_piece/gp_com.legendsseaof.and/shot3.jpg",
    "images/one_piece/gp_com.legendsseaof.and/shot4.jpg"
   ],
-  "_idx": 159
+  "_idx": 158
  },
  {
   "ip": "dragon_ball",
@@ -4769,7 +4739,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.fhgbfghj.aekq/shot4.jpg",
    "images/dragon_ball/gp_com.fhgbfghj.aekq/shot5.jpg"
   ],
-  "_idx": 160
+  "_idx": 159
  },
  {
   "ip": "dragon_ball",
@@ -4799,7 +4769,7 @@ window.APPS = [
    "images/dragon_ball/gp_zeni.chaojiz.com/shot4.jpg",
    "images/dragon_ball/gp_zeni.chaojiz.com/shot5.jpg"
   ],
-  "_idx": 161
+  "_idx": 160
  },
  {
   "ip": "one_piece",
@@ -4823,7 +4793,7 @@ window.APPS = [
   "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/gp_com.xbomsde.khsaue/icon.jpg",
   "shots": [],
-  "_idx": 162
+  "_idx": 161
  },
  {
   "ip": "one_piece",
@@ -4853,7 +4823,7 @@ window.APPS = [
    "images/one_piece/gp_com.dhhai.mxian/shot4.jpg",
    "images/one_piece/gp_com.dhhai.mxian/shot5.jpg"
   ],
-  "_idx": 163
+  "_idx": 162
  },
  {
   "ip": "naruto",
@@ -4884,7 +4854,7 @@ window.APPS = [
    "images/naruto/gp_com.yhlzj.mt/shot4.jpg",
    "images/naruto/gp_com.yhlzj.mt/shot5.jpg"
   ],
-  "_idx": 164
+  "_idx": 163
  },
  {
   "ip": "naruto",
@@ -4908,7 +4878,7 @@ window.APPS = [
   "added_at": "2026-12-16 08:07:16",
   "icon": "images/naruto/gp_com.yosec.ninjaway/icon.jpg",
   "shots": [],
-  "_idx": 165
+  "_idx": 164
  },
  {
   "ip": "naruto",
@@ -4932,7 +4902,7 @@ window.APPS = [
   "added_at": "2026-12-15 10:59:22",
   "icon": "images/naruto/gp_com.naruto.ilde.xm/icon.jpg",
   "shots": [],
-  "_idx": 166
+  "_idx": 165
  },
  {
   "ip": "demon_slayer",
@@ -4962,31 +4932,7 @@ window.APPS = [
    "images/demon_slayer/gp_com.rlunxk.miegz/shot4.jpg",
    "images/demon_slayer/gp_com.rlunxk.miegz/shot5.jpg"
   ],
-  "_idx": 167
- },
- {
-  "ip": "bleach",
-  "ip_zh": "死神",
-  "platform": "Google Play",
-  "name": "異界三國：死神契約",
-  "id": "com.mover.twqyfhl",
-  "url": "https://play.google.com/store/apps/details?id=com.mover.twqyfhl",
-  "regions": [
-   "香港"
-  ],
-  "release_date": "",
-  "sort_key": "",
-  "developer": "Mover Games Limited",
-  "rating": 4.63,
-  "rating_count": "7593",
-  "price": "Free",
-  "is_official": false,
-  "link_dead": false,
-  "tags": [],
-  "added_at": "2026-12-16 08:13:00",
-  "icon": "images/bleach/gp_com.mover.twqyfhl/icon.jpg",
-  "shots": [],
-  "_idx": 168
+  "_idx": 166
  },
  {
   "ip": "misc",
@@ -5010,7 +4956,31 @@ window.APPS = [
   "added_at": "2026-12-15 10:59:58",
   "icon": "images/bleach/gp_com.mover.twqyfhl/icon.jpg",
   "shots": [],
-  "_idx": 169
+  "_idx": 167
+ },
+ {
+  "ip": "misc",
+  "ip_zh": "杂项",
+  "platform": "Google Play",
+  "name": "異界三國：死神契約",
+  "id": "com.mover.twqyfhl",
+  "url": "https://play.google.com/store/apps/details?id=com.mover.twqyfhl",
+  "regions": [
+   "香港"
+  ],
+  "release_date": "",
+  "sort_key": "",
+  "developer": "Mover Games Limited",
+  "rating": 4.63,
+  "rating_count": "7593",
+  "price": "Free",
+  "is_official": false,
+  "link_dead": false,
+  "tags": [],
+  "added_at": "2026-12-16 08:13:00",
+  "icon": "images/bleach/gp_com.mover.twqyfhl/icon.jpg",
+  "shots": [],
+  "_idx": 168
  },
  {
   "ip": "dragon_ball",
@@ -5040,7 +5010,7 @@ window.APPS = [
    "images/dragon_ball/gp_com.gdbw.auel/shot4.jpg",
    "images/dragon_ball/gp_com.gdbw.auel/shot5.jpg"
   ],
-  "_idx": 170
+  "_idx": 169
  },
  {
   "ip": "one_piece",
@@ -5064,7 +5034,7 @@ window.APPS = [
   "added_at": "2026-12-15 10:59:45",
   "icon": "images/one_piece/gp_com.mfeurtv.psndygr/icon.jpg",
   "shots": [],
-  "_idx": 171
+  "_idx": 170
  },
  {
   "ip": "one_piece",
@@ -5094,7 +5064,7 @@ window.APPS = [
    "images/one_piece/gp_com.zsagamge.alsrgsh/shot4.jpg",
    "images/one_piece/gp_com.zsagamge.alsrgsh/shot5.jpg"
   ],
-  "_idx": 172
+  "_idx": 171
  },
  {
   "ip": "demon_slayer",
@@ -5118,6 +5088,6 @@ window.APPS = [
   "added_at": "2026-12-16 08:10:48",
   "icon": "images/demon_slayer/gp_com.aniplex.kimetsu.ww/icon.jpg",
   "shots": [],
-  "_idx": 173
+  "_idx": 172
  }
 ];
